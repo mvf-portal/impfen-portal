@@ -2450,62 +2450,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Pril (Makedon Akad Nauk Umet Odd Med Nauki)", year:"2026", pmid:"43124147",
-    author:"Bukovetz J et al.", pubdate:"01.11.2026",
+    journal:"Front Public Health", year:"2026", pmid:"43129184",
+    author:"Goiana-da-Silva F et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Grippe-Impfquote in Portugal: Apotheken erreichen 70 %, doch Activation Gaps bleiben",
+    sum:"Portugiesische Studie untersuchte, warum Apotheken-Integration (3.500 Impfstellen) die Influenza-Impfquote bei ≥65 Jahren nicht auf WHO-Ziel (75 %) hob, obwohl 2023–24 rund 70 % der Dosen in Apotheken gegeben wurden.",
+    result:"Influenza-Impfquote bei ≥65 Jahren lag 2024–25 bei 70,5 % und 2025–26 bei 73,0 % — unter dem 75%-Ziel. Dosisverteilung verschob sich von Apotheken (46 % 2025–26) zu SNS-Einrichtungen, bei stabiler Gesamtmenge (2,41–2,56 Mio. Dosen/Saison). Autorenteam schlägt randomisierte Vergleichsstudie vor: Standardrecall vs. Recall + strukturierter Dialog vs. Recall + KI-Dialog als Intervention.",
+    transfer:"Portugal, vergleichbares Registersystem; Apotheken-Modell ab 2022 auch in Deutschland gültig."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43128418",
+    author:"Barbas Del Buey JF et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Nirsevimab-Effektivität im zweiten RSV-Jahr deutlich schwächer als im ersten",
+    sum:"Spanische Self-Controlled-Case-Series-Studie verglich RSV-assoziierte Hospitalisierungen von Neugeborenen zwischen zwei RSV-Saisons vor und nach Nirsevimab-Immunisierung in der ersten Saison.",
+    result:"Bei 1.152 Hospitalisierungen: Im zweiten RSV-Saison stieg die Hospitalisierungsrate bei geimpften Kindern um das 7,99-Fache (95%-KI: 5,80–11,02) im adjustierten Modell. PICU-Aufnahmen erhöhten sich 2,14-fach, aber Konfidenzintervall überschloss Null. Kein Residualeffekt der Nirsevimab-Immunisierung beobachtet. Altersbedingte Reduktion des Hospitalisierungsrisikos in der zweiten Saison war insuffizient.",
+    transfer:"Spanische Hospitalisierungsdaten; Ergebnis widerspricht bisherigem Vertrauen in Langzeitschutz und erfordert Politikneubewertung."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43128408",
+    author:"Waszkiewicz M et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"Polnische Apotheker: 95 % unterstützen Impfungen, aber nur 28 % selbst geimpft",
+    sum:"Querschnittsstudie unter 743 polnischen Apothekern (Antwortquote 64,8 %), die neu autorisiert wurden, Influenza- und Pneumokokken-Impfstoffe zu geben, erfasste persönliche Impfbereitschaft, Wissen und Empfehlungsverhalten.",
+    result:"27,6 % hatten 2023/24 Grippe-Impfung erhalten, 14,9 % je Pneumokokken-Impfung. Trotzdem: 95,6 % befürworteten Impfungen in Apotheken, 83 % empfahlen Grippe- und 52,4 % Pneumokokken-Vakzine Patienten. Farmapolitie's persönliches Impfhistorie (Grippe) war mit OR 7,49 (95%-KI: 3,57–15,72) assoziiert mit Empfehlungen an Angehörige. Selbsteingeschätztes Wissen: moderat.",
+    transfer:"Polen, neuer Zugangsweg (Apotheke) seit 2024; Befund zur Lücke zwischen Einstellung und Eigenverhalten relevant für Deutschland."
+  },
+  {
+    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43129468",
+    author:"Ullah A et al.", pubdate:"18.11.2026",
+    added:"03.12.2026",
+    title:"SFTSV-Impfstoff-Entwicklung stockt: Immune-Evasion und fehlende Schutzkorrelate blockieren klinische Translation",
+    sum:"Narrative Übersichtsarbeit analysiert, warum SFTSV-Vakzine (Fallsterblichkeit 4,8–30 %) trotz WHO-Priorisierung (2017) nicht genehmigt sind und wieso ein mRNA-Kandidat (Phase I/II ab 2025) scheitern könnte — gelänge nicht die Überwindung von Virusevasionsmechanismen.",
+    result:"NSs-Protein sequestiert TBK1, IRF3, STAT1/STAT2; NP induziert Autophagie-Degradation von cGAS und MAVS → Typ-I-Interferon-Dämpfung, B/T-Zell-Immunität beeinträchtigt, dysregulierter Zytokin-Sturm. Favipiravir (einziger autorisierter Antiviral, Japan 2024) hat fraglichen klinischen Nutzen. Autorenteam identifiziert Hürden: fehlende Korrelate der Protektion, immundefiziente Tiermodelle, Reassortment-bedingte Antigenvariabilität.",
+    transfer:"Global-Health-Perspektive; Impfstoff-Entwicklungshindernisse und mechanistische Erkenntnisse für Plattform-Design relevant."
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43127525",
+    author:"Fang H et al.", pubdate:"11.09.2026",
     added:"02.12.2026",
-    title:"Impfzeitlichkeit bei Kindern: Wahrnehmung versus dokumentierte Realität",
-    sum:"Querschnittsstudie mit 398 Eltern-Kind-Paaren in Nordmazedonien zur Frage, ob geimpfte Kinder den Impfkalender einhielten.",
-    result:"51,8 % der Eltern hielten ihr Kind für pünktlich geimpft, aber nur 22,9 % war dies dokumentiert. Timeliness für R-1 7,3 %, Hexaxim 20,8 %, MMR 21,4 %. Häufigste Verzögerungsgründe: andere medizinische Bedingungen (25,6 %), akute Infektionen (19,1 %). Wahrgenommener sozialer Druck assoziiert mit berichteter Verspätung (p=0,011).",
-    transfer:"Südosteuropa, vergleichbar mit Ländern mit schwächerem Impfregister-System."
+    title:"HPV-Impfung in China: Ärzte-Empfehlung und Schulimpfung heben Nachfrage um 55 %, Anreize um 20 %",
+    sum:"Discrete-Choice-Experiment unter 301 chinesischen Betreuern von ungeimpften Mädchen (9–18 J.) in Jiangsu/Zhejiang erhob Vorlieben für Impfstoff-Attribute und Service-Delivery-Modelle.",
+    result:"Schutz vor Gebärmutterhalskrebs wichtigster Faktor (RI 25,2 %), gefolgt von Nebenwirkungsrisiko (RI 21,3 %), Genitalwarzen-Prävention (RI 20,3 %), Kosten (RI 11,9 %), Herkunft (RI 11,6 %). Bei Service-Delivery: Arztempfehlung dominiert (RI 35,3 %), dann Anreize (19,5 %), Ort (17,5 %). Simulierte Uptake-Steigerung um 54,5 % durch Kombination Arztempfehlung + Schulimpfung + altruistische Anreize; Uptake-Zunahme um 40,8 % bei erhöhter Schutzbotschaft (90 %).",
+    transfer:"China; Discrete-Choice-Methoden für deutsche Impfprogramm-Gestaltung adaptierbar."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43120471",
-    author:"Mayerhöfer M et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"Impfabsicht und Impfwirklichkeit bei Fachpersonal: Influenza und COVID-19 in Würzburg",
-    sum:"Deutsche Kohortenstudie mit 424 Fachpersonen aus Universitätskliniken, die ihre Impfabsicht im Oktober 2024 meldeten und tatsächliche Impfung bis April 2025 dokumentierten.",
-    result:"Influenza-Impfquote 50,9 %, COVID-19 50,9 % (13,2 % Real-Impfquote). 47,0 % setzten COVID-19-Impfabsicht nicht um, 18,5 % bei Influenza. Ärzte zeigten signifikant höhere Umsetzungsquoten (p&lt;0,05). Erhebliche Lücke zwischen Empfehlung, Absicht und Realverhalten dokumentiert.",
-    transfer:"Deutsche Klinikdaten, direkt auf deutsches Versorgungssystem übertragbar."
-  },
-  {
-    journal:"J Prim Care Community Health", year:"2026", pmid:"43116859",
-    author:"Chen R et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"HPV-Impfbarrieren aus Stakeholder-Perspektive in Texas: Misinformation, Stigma, Zugangshürden",
-    sum:"Querschnittsumfrage unter 40 von 166 erreichbaren Stakeholdern (24,1 % Responsquote) der Texas HPV Coalition zu Prioritäten, Barrieren und Unterstützungsbedarfen für HPV-Impfprävention.",
-    result:"HPV-Impfung war Top-Priorität (98 % für kollektive Maßnahmen). Häufigste Barrieren: Impfmisinformation/Skepsis (95 %), mangelndes Bewusstsein (73 %), HPV-bezogenes Stigma (55 %). 60 % befassten sich mit Gesundheitserziehung, 80 % dienten Jugendlichen 9–17 Jahre, 68 % ethnischen Minderheiten, 65 % unterversorgter/unversicherter Population. 88 % fanden Koalition wertvoll für HPV-Prävention in Texas.",
-    transfer:"USA-Perspektive, aber Barrieren-Analyse (Misinformation, Stigma) relevant für Deutschland."
-  },
-  {
-    journal:"J Epidemiol Glob Health", year:"2026", pmid:"43111721",
-    author:"Dagnaw M et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Hepatitis-B-Impfquoten bei Neugeborenen in Äthiopien: geografische Ungleichheit und Determinanten",
-    sum:"Sekundäranalyse der Äthiopischen Demografischen und Gesundheitsumfrage 2019 mit Daten zu 39,7 % Hepatitis-B-Impfquote (24 Stunden bis 59 Monate).",
-    result:"Hepatitis-B-Impfquote 39,7 % mit erheblicher geografischer Variation. Auf Individualebene: weibliches Geschlecht (AOR 2,12), Stillen (AOR 1,12), Mehrparität (AOR 1,16), Medienexposition (AOR 1,12) assoziiert mit Impfung. Auf Gemeindeebene: hohe Frauenbildung (AOR 2,43) signifikant mit höherer Quote.",
-    transfer:"Subsahara-Afrika, relevante Erkenntnisse zu Erreichbarkeitshürden auch für Deutschland mit Migranten-Hintergrund."
-  },
-  {
-    journal:"Front Immunol", year:"2026", pmid:"43121813",
-    author:"Rossi G et al.", pubdate:"17.11.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43127372",
+    author:"Thawani A et al.", pubdate:"08.08.2026",
     added:"02.12.2026",
-    title:"Neoepitop-Impfstoffe beim HPV-negativen Kopf-Hals-Karzinom: Evidenzlücken und klinische Perspektiven",
-    sum:"Narrative Übersichtsarbeit zu personalisierten Neoepitop-Impfstoffen bei HPV-negativem Plattenepithel-Karzinom des Kopf-Hals-Bereichs, mit Schwerpunkt auf TG4050-Studie und Transferierbarkeit von Cross-Tumor-Daten.",
-    result:"TG4050-Phase-I-Studie mit 33 Patienten nach Resektion: Machbarkeit und Immunogenität demonstriert, aber kleine Stichprobe, wenige Rezidive und Per-Protokoll-Analyse limitieren Effizianzaussagen. Adjuvante Standard-Therapie noch ungetestet. Cross-Tumor-Evidenz zu Antigenauswahl und Kombinationsstrategien zeigt unsichere Übertragbarkeit.",
-    transfer:"Präklinisch-translational, keine klinischen Versorgungsdaten verfügbar, Standardisierung erforderlich."
+    title:"Null-Impf-Kinder in Malawi: Räumlich geclustert in Remote-Zonen, Nachverfolgung hob Quote um 68 %",
+    sum:"Geografische Kartierungs-Studie in Malawi identifizierte Zero-Dose-Kinder (DTP1) in drei High-Burden-Gemeinden mittels PIRI-Kampagne (Juli 2024), folgte 135 Fällen und untersuchte Faktoren für nachfolgende Impfung.",
+    result:"Zero-Dose-Cluster in räumlich abgelegenen Zonen mit Reisezeit &gt;2 h zu nächster Impfstation (Moran I = 0,0405, p = 0,035, statistisch signifikant). Follow-up-Impfquote: 68,1 % (92/135). Unabhängige Faktoren: höheres Haushaltseinkommen (OR 6,80), Nutzung motorisierter Transportmittel (OR 8,89), Betreuerkenntnis erforderlicher Besuchszahl (OR 8,07). Reisezeit-Modellierung plus Hotspot-Analyse identifiziert Mikro-Planungs-Orte.",
+    transfer:"Malawi, Subsahara; Methoden der Geo-Kartierung und Travel-Time-Modellierung übertragbar auf ländliche Deutsche Regionen."
   },
   {
-    journal:"Enferm Infecc Microbiol Clin (Engl Ed)", year:"2026", pmid:"42888089",
-    author:"Reques L et al.", pubdate:"17.10.2026",
-    added:"16.10.2026",
-    title:"Herpes zoster bei Älteren: Impfung senkt Hospitalisierungen in Madrid",
-    sum:"Bevölkerungsstudie in der Autonomen Gemeinschaft Madrid mit Primärversorgungsdaten und Krankenhausmindestdatensatz, um Herpes-zoster-Trends vor und nach Einführung der Impfung 2022 zu vergleichen.",
-    result:"Jährliche Inzidenz stabil (500 Fälle, 13 Hospitalisierungen pro 100.000 Einwohner). Nach Impfeinführung (2023–2025) sank Inzidenz bei &lt;15-Jährigen (RR 0,40; 95%-KI 0,33–0,48), 15–29-Jährigen (RR 0,74; 0,70–0,78) und 65–80-Jährigen (RR 0,81; 0,78–0,84). Hospitalisierungen sanken bei 50–64-Jährigen (RR 0,82), 65–80-Jährigen (RR 0,69) und ≥80-Jährigen (RR 0,80).",
-    transfer:"Spanien, europäisches Register-System, vergleichbar mit deutschem Versorgungssystem."
+    journal:"BMC Public Health", year:"2026", pmid:"43127350",
+    author:"Chen J et al.", pubdate:"25.07.2026",
+    added:"02.12.2026",
+    title:"HPV-Impfung bei Frauen 18–45 Jahren in China: 40,6 % geimpft, Bildung und Selbstwirksamkeit Hauptfaktoren",
+    sum:"Chinesische Querschnittsstudie unter 653 Frauen (18–45 J.) in Jingzhou, Hubei, nutzte Information-Motivation-Behavioral-Skills-Modell zur Analyse von HPV-Vakzinierungsfaktoren.",
+    result:"Impfquote: 40,6 %. Hierarchische logistische Regression identifizierte unabhängige Faktoren: Vaterbildung ≥Associate Degree (OR 2,12), Medizin-Schulung (OR 1,68), Postgraduales Studium (OR 2,32), Monatseinkommen ≥2.000 Yuan (OR 1,87), sexuelle Aktivität (OR 1,84). IMB-Modell-Dimensionen: wahrgenommene Schwere (OR 0,88, p&lt;0,001), wahrgenommene Barrieren (OR 1,12, p&lt;0,001), soziale Motivation (OR 1,18, p&lt;0,001), Selbstwirksamkeit (OR 1,06, p=0,005). Modellverbesserung durch IMB: ΔNagelkerke-R²=0,145.",
+    transfer:"China; Altersgruppe 18–45 J. widerspricht deutschem Fokus auf Adoleszente, aber Barrieren-/Motivationsanalyse methodisch relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2516,7 +2525,7 @@ const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2530,7 +2539,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "03.12.2026";
+const NEWS_STAND = "04.12.2026";
 const NEWS = [
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
   {titel:"13,72 Euro Nutzen je Euro Impfung: OHE-Studie für Pharma Deutschland", datum:"2026-11-10", url:"https://www.monitor-versorgungsforschung.de/news/1372-euro-nutzen-je-euro-impfung-ohe-studie-fuer-pharma-deutschland/"},
@@ -2548,7 +2557,7 @@ const PRESSE = [
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
-  {titel:"Heilmittel-Richtlinie: Überprüfung der Regelungen zur Krankengymnastik zur Behandlung von ZNS-Erkrankungen (KG-ZNS und KG-ZNS-Kinder)", datum:"2026-11-19", url:"/beschluesse/8129/", quelle:"G-BA"},
+  {titel:"Schutzimpfungs-Richtlinie: Umsetzung „STIKO-Empfehlung zur zoonotischen Influenza-A(H5)-Impfung“", datum:"2026-12-03", url:"/beschluesse/8167/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 
