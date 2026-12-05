@@ -2450,7 +2450,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2463,13 +2463,13 @@ const STUDIES = [
     transfer:"Asien-Pazifik; Befunde zu Governance und Finanzierungshürden teilweise auf deutsche Versorgungsstrukturen übertragbar, aber unterschiedliche Ausgangslage bei Infrastruktur und Versicherungssystemen."
   },
   {
-    journal:"BMC Infect Dis", year:"2026", pmid:"43127342",
-    author:"Lu W et al.", pubdate:"11.09.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43127423",
+    author:"Simuzingili M et al.", pubdate:"27.08.2026",
     added:"02.12.2026",
-    title:"Sabin-basierter Polioimpfstoff zeigt hohe Schutzrate und gute Sicherheit bei Säuglingen",
-    sum:"Randomisierte, doppelblinde Studie zur Sicherheit und Immunogenität eines neuen Sabin-Stamm-basierten inaktivierten Poliovirus-Impfstoffs (sIPV) bei 300 Zweimonate alten Säuglingen mit 10 epidemiologisch relevanten Virusstämmen.",
-    result:"Serokonversionsraten gegen 10 Poliostämme lagen bei 91,58–100,0 % (Test-sIPV), geometrische mittlere Antikörpertiter 40,24–2876,29. Sicherheitsprofil war akzeptabel; Fieber war häufigste systemische Reaktion. Test-sIPV zeigte höhere Antikörpertiter gegen die meisten Wildtyp-Stämme als Kontrolle-sIPV, aber niedrigere als Kontrolle-wIPV.",
-    transfer:"China; Übertragung auf Deutschland begrenzt auf Vergleich inaktivierter Polioimpfstoffe und Transitionen von OPV zu IPV in Ländern mit ähnlichen Ressourcen."
+    title:"PCV21 verhindert mehr Pneumokokken-Erkrankungen als PCV20 – Kosten-Nutzen-Analyse für Spanien",
+    sum:"Modellbasierte Vergleichsstudie, die die Krankheitslast und Kosten von Pneumokokkenerkrankungen unter PCV21 versus PCV20 bei Erwachsenen ≥45 Jahren in Spanien schätzt.",
+    result:"PCV21-Serotypen verursachten 17–20 % mehr Fälle und Todesfälle als PCV20-Serotypen; die direkten Kosten waren um 14–20 % höher (€291 Mio. vs. €255 Mio. in der Altersgruppe 45–64 Jahre). Die acht PCV21-spezifischen Serotypen machten 29.501 Fälle, 6.059 Todesfälle und über €97 Mio. an Kosten aus. Dies unterstützt die Integration von PCV21 in nationale Impfkalender.",
+    transfer:"Modellbasiert mit europäischen Daten; Übertragung auf deutsches System hängt an Altersindikationen und Kostenrahmen des deutschen Impfkalenders."
   },
   {
     journal:"BMC Gastroenterol", year:"2026", pmid:"43127401",
@@ -2481,13 +2481,13 @@ const STUDIES = [
     transfer:"China; Befunde zu Effekt von Gesundheitsbildung auf Impfakzeptanz übertragbar, aber Datenbasis von Hochschulkliniken begrenzt auf spezialisierte Patientenpopulation."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43127423",
-    author:"Simuzingili M et al.", pubdate:"27.08.2026",
+    journal:"BMC Infect Dis", year:"2026", pmid:"43127342",
+    author:"Lu W et al.", pubdate:"11.09.2026",
     added:"02.12.2026",
-    title:"PCV21 verhindert mehr Pneumokokken-Erkrankungen als PCV20 – Kosten-Nutzen-Analyse für Spanien",
-    sum:"Modellbasierte Vergleichsstudie, die die Krankheitslast und Kosten von Pneumokokkenerkrankungen unter PCV21 versus PCV20 bei Erwachsenen ≥45 Jahren in Spanien schätzt.",
-    result:"PCV21-Serotypen verursachten 17–20 % mehr Fälle und Todesfälle als PCV20-Serotypen; die direkten Kosten waren um 14–20 % höher (€291 Mio. vs. €255 Mio. in der Altersgruppe 45–64 Jahre). Die acht PCV21-spezifischen Serotypen machten 29.501 Fälle, 6.059 Todesfälle und über €97 Mio. an Kosten aus. Dies unterstützt die Integration von PCV21 in nationale Impfkalender.",
-    transfer:"Modellbasiert mit europäischen Daten; Übertragung auf deutsches System hängt an Altersindikationen und Kostenrahmen des deutschen Impfkalenders."
+    title:"Sabin-basierter Polioimpfstoff zeigt hohe Schutzrate und gute Sicherheit bei Säuglingen",
+    sum:"Randomisierte, doppelblinde Studie zur Sicherheit und Immunogenität eines neuen Sabin-Stamm-basierten inaktivierten Poliovirus-Impfstoffs (sIPV) bei 300 Zweimonate alten Säuglingen mit 10 epidemiologisch relevanten Virusstämmen.",
+    result:"Serokonversionsraten gegen 10 Poliostämme lagen bei 91,58–100,0 % (Test-sIPV), geometrische mittlere Antikörpertiter 40,24–2876,29. Sicherheitsprofil war akzeptabel; Fieber war häufigste systemische Reaktion. Test-sIPV zeigte höhere Antikörpertiter gegen die meisten Wildtyp-Stämme als Kontrolle-sIPV, aber niedrigere als Kontrolle-wIPV.",
+    transfer:"China; Übertragung auf Deutschland begrenzt auf Vergleich inaktivierter Polioimpfstoffe und Transitionen von OPV zu IPV in Ländern mit ähnlichen Ressourcen."
   },
   {
     journal:"Influenza Other Respir Viruses", year:"2026", pmid:"43113328",
@@ -2497,6 +2497,15 @@ const STUDIES = [
     sum:"Sekundäranalyse einer Cluster-randomisierten Studie in 46 Hutterite-Kolonien (n=3273) mit acht verschiedenen Fallkriterien zur Bestimmung von Influenza-Impfwirksamkeit (direkt, indirekt, gesamt).",
     result:"Influenza-Erkrankungsklassifizierung reichte von 4,9 % bis 56,0 % je nach Fallkriterium. Signifikante Gesamtschutzwirkung unter 5 Definitionen (OR 0,51–0,61) und direkter Schutz unter 5 Definitionen (OR 0,32–0,43); indirekter Schutz nur unter den zwei breitesten Definitionen (OR 0,55–0,59). Kein Kriterium war über alle drei Maßnahmen konsistent. Ergebnis: Standardisierung ist essentiell für valide Vergleiche zwischen Studien.",
     transfer:"Kanada (Hutterite-Gemeinschaften); methodische Befunde zur Falldefinitionsstabilität übertragbar auf deutsche und europäische Influenza-Surveillance, aber ethnisch spezifische Datenbasis."
+  },
+  {
+    journal:"Aging Clin Exp Res", year:"2026", pmid:"43106282",
+    author:"Fluit RC et al.", pubdate:"04.10.2026",
+    added:"28.11.2026",
+    title:"Impfungen gegen RSV, Influenza und SARS-CoV-2 senken Hospitalisierung und Sterblichkeit bei älteren Erwachsenen",
+    sum:"Narratives Review zur Rolle von Impfungen (Influenza, RSV, SARS-CoV-2) bei älteren Menschen unter Berücksichtigung von Immunoseneszenz, Multimorbidität und Frailty als Prädiktoren für schwere respiratorische Virusinfektionen.",
+    result:"Impfung bietet den stärksten und konsistentesten Schutz vor schwerem Verlauf, Hospitalisierung und Mortalität, während die Effekte auf Infektion und andere Endpunkte je nach Erreger, Impfstoff und Population variieren. Zusätzliche Evidenz deutet auf potenzielle Vorteile jenseits akuter respiratorischer Folgen hin, einschließlich Reduktion kardiorespirativer Komplikationen und Destabilisierung chronischer Erkrankungen.",
+    transfer:"Niederlande/Skandinavien, vergleichbares Versicherungssystem, europäische Versorgungsrealität"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2511,7 +2520,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "04.12.2026";
+const ZUL_STAND = "05.12.2026";
 const ZUL_EIGENE = 6;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 3;
