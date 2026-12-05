@@ -2450,71 +2450,53 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Front Public Health", year:"2026", pmid:"43129184",
-    author:"Goiana-da-Silva F et al.", pubdate:"18.11.2026",
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43127726",
+    author:"Agampodi S et al.", pubdate:"02.12.2026",
     added:"03.12.2026",
-    title:"Grippe-Impfquote in Portugal: Apotheken erreichen 70 %, doch Activation Gaps bleiben",
-    sum:"Portugiesische Studie untersuchte, warum Apotheken-Integration (3.500 Impfstellen) die Influenza-Impfquote bei ≥65 Jahren nicht auf WHO-Ziel (75 %) hob, obwohl 2023–24 rund 70 % der Dosen in Apotheken gegeben wurden.",
-    result:"Influenza-Impfquote bei ≥65 Jahren lag 2024–25 bei 70,5 % und 2025–26 bei 73,0 % — unter dem 75%-Ziel. Dosisverteilung verschob sich von Apotheken (46 % 2025–26) zu SNS-Einrichtungen, bei stabiler Gesamtmenge (2,41–2,56 Mio. Dosen/Saison). Autorenteam schlägt randomisierte Vergleichsstudie vor: Standardrecall vs. Recall + strukturierter Dialog vs. Recall + KI-Dialog als Intervention.",
-    transfer:"Portugal, vergleichbares Registersystem; Apotheken-Modell ab 2022 auch in Deutschland gültig."
+    title:"Erwachsenenimpfungen in Asien-Pazifik: Lücken in Governance und Finanzierung schränken Uptake ein",
+    sum:"Qualitative Analyse von Barrieren für Erwachsenenimpfungen in der Asien-Pazifik-Region basierend auf Fachgesprächen und Länderbeispielen zu Governance, Finanzierung, Zugangsplattformen und Nachfragesteuerung.",
+    result:"Kernbefunde: Erwachsenenimpfungen erfordern messbare Abdeckungsziele, transparente Wege von Zulassung bis finanzierter Versorgung sowie Integration in Routineprimarversorgung, Apotheken und Langzeitpflege. Region zeigt hohes Alter mit begrenzter Impfabdeckung trotz verfügbarer Impfstoffe gegen wichtige respiratorische und altersassoziierte Infektionen.",
+    transfer:"Asien-Pazifik; Befunde zu Governance und Finanzierungshürden teilweise auf deutsche Versorgungsstrukturen übertragbar, aber unterschiedliche Ausgangslage bei Infrastruktur und Versicherungssystemen."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43128418",
-    author:"Barbas Del Buey JF et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"Nirsevimab-Effektivität im zweiten RSV-Jahr deutlich schwächer als im ersten",
-    sum:"Spanische Self-Controlled-Case-Series-Studie verglich RSV-assoziierte Hospitalisierungen von Neugeborenen zwischen zwei RSV-Saisons vor und nach Nirsevimab-Immunisierung in der ersten Saison.",
-    result:"Bei 1.152 Hospitalisierungen: Im zweiten RSV-Saison stieg die Hospitalisierungsrate bei geimpften Kindern um das 7,99-Fache (95%-KI: 5,80–11,02) im adjustierten Modell. PICU-Aufnahmen erhöhten sich 2,14-fach, aber Konfidenzintervall überschloss Null. Kein Residualeffekt der Nirsevimab-Immunisierung beobachtet. Altersbedingte Reduktion des Hospitalisierungsrisikos in der zweiten Saison war insuffizient.",
-    transfer:"Spanische Hospitalisierungsdaten; Ergebnis widerspricht bisherigem Vertrauen in Langzeitschutz und erfordert Politikneubewertung."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43128408",
-    author:"Waszkiewicz M et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"Polnische Apotheker: 95 % unterstützen Impfungen, aber nur 28 % selbst geimpft",
-    sum:"Querschnittsstudie unter 743 polnischen Apothekern (Antwortquote 64,8 %), die neu autorisiert wurden, Influenza- und Pneumokokken-Impfstoffe zu geben, erfasste persönliche Impfbereitschaft, Wissen und Empfehlungsverhalten.",
-    result:"27,6 % hatten 2023/24 Grippe-Impfung erhalten, 14,9 % je Pneumokokken-Impfung. Trotzdem: 95,6 % befürworteten Impfungen in Apotheken, 83 % empfahlen Grippe- und 52,4 % Pneumokokken-Vakzine Patienten. Farmapolitie's persönliches Impfhistorie (Grippe) war mit OR 7,49 (95%-KI: 3,57–15,72) assoziiert mit Empfehlungen an Angehörige. Selbsteingeschätztes Wissen: moderat.",
-    transfer:"Polen, neuer Zugangsweg (Apotheke) seit 2024; Befund zur Lücke zwischen Einstellung und Eigenverhalten relevant für Deutschland."
-  },
-  {
-    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43129468",
-    author:"Ullah A et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"SFTSV-Impfstoff-Entwicklung stockt: Immune-Evasion und fehlende Schutzkorrelate blockieren klinische Translation",
-    sum:"Narrative Übersichtsarbeit analysiert, warum SFTSV-Vakzine (Fallsterblichkeit 4,8–30 %) trotz WHO-Priorisierung (2017) nicht genehmigt sind und wieso ein mRNA-Kandidat (Phase I/II ab 2025) scheitern könnte — gelänge nicht die Überwindung von Virusevasionsmechanismen.",
-    result:"NSs-Protein sequestiert TBK1, IRF3, STAT1/STAT2; NP induziert Autophagie-Degradation von cGAS und MAVS → Typ-I-Interferon-Dämpfung, B/T-Zell-Immunität beeinträchtigt, dysregulierter Zytokin-Sturm. Favipiravir (einziger autorisierter Antiviral, Japan 2024) hat fraglichen klinischen Nutzen. Autorenteam identifiziert Hürden: fehlende Korrelate der Protektion, immundefiziente Tiermodelle, Reassortment-bedingte Antigenvariabilität.",
-    transfer:"Global-Health-Perspektive; Impfstoff-Entwicklungshindernisse und mechanistische Erkenntnisse für Plattform-Design relevant."
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43127525",
-    author:"Fang H et al.", pubdate:"11.09.2026",
+    journal:"BMC Infect Dis", year:"2026", pmid:"43127342",
+    author:"Lu W et al.", pubdate:"11.09.2026",
     added:"02.12.2026",
-    title:"HPV-Impfung in China: Ärzte-Empfehlung und Schulimpfung heben Nachfrage um 55 %, Anreize um 20 %",
-    sum:"Discrete-Choice-Experiment unter 301 chinesischen Betreuern von ungeimpften Mädchen (9–18 J.) in Jiangsu/Zhejiang erhob Vorlieben für Impfstoff-Attribute und Service-Delivery-Modelle.",
-    result:"Schutz vor Gebärmutterhalskrebs wichtigster Faktor (RI 25,2 %), gefolgt von Nebenwirkungsrisiko (RI 21,3 %), Genitalwarzen-Prävention (RI 20,3 %), Kosten (RI 11,9 %), Herkunft (RI 11,6 %). Bei Service-Delivery: Arztempfehlung dominiert (RI 35,3 %), dann Anreize (19,5 %), Ort (17,5 %). Simulierte Uptake-Steigerung um 54,5 % durch Kombination Arztempfehlung + Schulimpfung + altruistische Anreize; Uptake-Zunahme um 40,8 % bei erhöhter Schutzbotschaft (90 %).",
-    transfer:"China; Discrete-Choice-Methoden für deutsche Impfprogramm-Gestaltung adaptierbar."
+    title:"Sabin-basierter Polioimpfstoff zeigt hohe Schutzrate und gute Sicherheit bei Säuglingen",
+    sum:"Randomisierte, doppelblinde Studie zur Sicherheit und Immunogenität eines neuen Sabin-Stamm-basierten inaktivierten Poliovirus-Impfstoffs (sIPV) bei 300 Zweimonate alten Säuglingen mit 10 epidemiologisch relevanten Virusstämmen.",
+    result:"Serokonversionsraten gegen 10 Poliostämme lagen bei 91,58–100,0 % (Test-sIPV), geometrische mittlere Antikörpertiter 40,24–2876,29. Sicherheitsprofil war akzeptabel; Fieber war häufigste systemische Reaktion. Test-sIPV zeigte höhere Antikörpertiter gegen die meisten Wildtyp-Stämme als Kontrolle-sIPV, aber niedrigere als Kontrolle-wIPV.",
+    transfer:"China; Übertragung auf Deutschland begrenzt auf Vergleich inaktivierter Polioimpfstoffe und Transitionen von OPV zu IPV in Ländern mit ähnlichen Ressourcen."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43127372",
-    author:"Thawani A et al.", pubdate:"08.08.2026",
+    journal:"BMC Gastroenterol", year:"2026", pmid:"43127401",
+    author:"Luo M et al.", pubdate:"11.09.2026",
     added:"02.12.2026",
-    title:"Null-Impf-Kinder in Malawi: Räumlich geclustert in Remote-Zonen, Nachverfolgung hob Quote um 68 %",
-    sum:"Geografische Kartierungs-Studie in Malawi identifizierte Zero-Dose-Kinder (DTP1) in drei High-Burden-Gemeinden mittels PIRI-Kampagne (Juli 2024), folgte 135 Fällen und untersuchte Faktoren für nachfolgende Impfung.",
-    result:"Zero-Dose-Cluster in räumlich abgelegenen Zonen mit Reisezeit &gt;2 h zu nächster Impfstation (Moran I = 0,0405, p = 0,035, statistisch signifikant). Follow-up-Impfquote: 68,1 % (92/135). Unabhängige Faktoren: höheres Haushaltseinkommen (OR 6,80), Nutzung motorisierter Transportmittel (OR 8,89), Betreuerkenntnis erforderlicher Besuchszahl (OR 8,07). Reisezeit-Modellierung plus Hotspot-Analyse identifiziert Mikro-Planungs-Orte.",
-    transfer:"Malawi, Subsahara; Methoden der Geo-Kartierung und Travel-Time-Modellierung übertragbar auf ländliche Deutsche Regionen."
+    title:"Hepatitis-E-Impfbereitschaft bei Lebererkrankten niedrig – Wissenslücken zu Übertragungswegen blockieren Prävention",
+    sum:"Querschnittstudie mit 504 ambulanten Patienten mit chronischer Lebererkrankung in China zur Hepatitis-E-Wissenslücke und Impfbereitschaft; untersucht Assoziationen zwischen Wissen, Gesundheitsbildung und Impfzustimmung.",
+    result:"Nur 17,5 % hatten von Hepatitis E gehört, 19,8 % wussten von einem Impfstoff, 17,3 % kannten das erhöhte Risiko; 60 % des Wissensschwelle erreichten nur 19,0 %. Trotzdem 56,2 % Impfbereitschaft bei Zahlung und 67,9 % bei kostenlos. Gesundheitsbildung zu Lebererkrankungen assoziiert mit höherer Impfbereitschaft (aOR 2,26 bei Zahlung, aOR 2,86 bei kostenlos). Wissen zur Transmissionsprävention war Prädiktor für Testbereitschaft.",
+    transfer:"China; Befunde zu Effekt von Gesundheitsbildung auf Impfakzeptanz übertragbar, aber Datenbasis von Hochschulkliniken begrenzt auf spezialisierte Patientenpopulation."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43127350",
-    author:"Chen J et al.", pubdate:"25.07.2026",
+    journal:"BMC Public Health", year:"2026", pmid:"43127423",
+    author:"Simuzingili M et al.", pubdate:"27.08.2026",
     added:"02.12.2026",
-    title:"HPV-Impfung bei Frauen 18–45 Jahren in China: 40,6 % geimpft, Bildung und Selbstwirksamkeit Hauptfaktoren",
-    sum:"Chinesische Querschnittsstudie unter 653 Frauen (18–45 J.) in Jingzhou, Hubei, nutzte Information-Motivation-Behavioral-Skills-Modell zur Analyse von HPV-Vakzinierungsfaktoren.",
-    result:"Impfquote: 40,6 %. Hierarchische logistische Regression identifizierte unabhängige Faktoren: Vaterbildung ≥Associate Degree (OR 2,12), Medizin-Schulung (OR 1,68), Postgraduales Studium (OR 2,32), Monatseinkommen ≥2.000 Yuan (OR 1,87), sexuelle Aktivität (OR 1,84). IMB-Modell-Dimensionen: wahrgenommene Schwere (OR 0,88, p&lt;0,001), wahrgenommene Barrieren (OR 1,12, p&lt;0,001), soziale Motivation (OR 1,18, p&lt;0,001), Selbstwirksamkeit (OR 1,06, p=0,005). Modellverbesserung durch IMB: ΔNagelkerke-R²=0,145.",
-    transfer:"China; Altersgruppe 18–45 J. widerspricht deutschem Fokus auf Adoleszente, aber Barrieren-/Motivationsanalyse methodisch relevant."
+    title:"PCV21 verhindert mehr Pneumokokken-Erkrankungen als PCV20 – Kosten-Nutzen-Analyse für Spanien",
+    sum:"Modellbasierte Vergleichsstudie, die die Krankheitslast und Kosten von Pneumokokkenerkrankungen unter PCV21 versus PCV20 bei Erwachsenen ≥45 Jahren in Spanien schätzt.",
+    result:"PCV21-Serotypen verursachten 17–20 % mehr Fälle und Todesfälle als PCV20-Serotypen; die direkten Kosten waren um 14–20 % höher (€291 Mio. vs. €255 Mio. in der Altersgruppe 45–64 Jahre). Die acht PCV21-spezifischen Serotypen machten 29.501 Fälle, 6.059 Todesfälle und über €97 Mio. an Kosten aus. Dies unterstützt die Integration von PCV21 in nationale Impfkalender.",
+    transfer:"Modellbasiert mit europäischen Daten; Übertragung auf deutsches System hängt an Altersindikationen und Kostenrahmen des deutschen Impfkalenders."
+  },
+  {
+    journal:"Influenza Other Respir Viruses", year:"2026", pmid:"43113328",
+    author:"Brunetto D et al.", pubdate:"2026",
+    added:"30.11.2026",
+    title:"Symptom-Fallkriterien beeinflussen Impfwirksamkeitsschätzung erheblich – Standardisierung ist erforderlich",
+    sum:"Sekundäranalyse einer Cluster-randomisierten Studie in 46 Hutterite-Kolonien (n=3273) mit acht verschiedenen Fallkriterien zur Bestimmung von Influenza-Impfwirksamkeit (direkt, indirekt, gesamt).",
+    result:"Influenza-Erkrankungsklassifizierung reichte von 4,9 % bis 56,0 % je nach Fallkriterium. Signifikante Gesamtschutzwirkung unter 5 Definitionen (OR 0,51–0,61) und direkter Schutz unter 5 Definitionen (OR 0,32–0,43); indirekter Schutz nur unter den zwei breitesten Definitionen (OR 0,55–0,59). Kein Kriterium war über alle drei Maßnahmen konsistent. Ergebnis: Standardisierung ist essentiell für valide Vergleiche zwischen Studien.",
+    transfer:"Kanada (Hutterite-Gemeinschaften); methodische Befunde zur Falldefinitionsstabilität übertragbar auf deutsche und europäische Influenza-Surveillance, aber ethnisch spezifische Datenbasis."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2539,7 +2521,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
   {titel:"13,72 Euro Nutzen je Euro Impfung: OHE-Studie für Pharma Deutschland", datum:"2026-11-10", url:"https://www.monitor-versorgungsforschung.de/news/1372-euro-nutzen-je-euro-impfung-ohe-studie-fuer-pharma-deutschland/"},
