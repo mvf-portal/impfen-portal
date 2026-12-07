@@ -2450,17 +2450,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "7. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Epidemiol Glob Health", year:"2026", pmid:"43130867",
-    author:"Namasambi S et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Masern-Röteln-Impfquote bei Kindern in Uganda: Faktoren für Zweitdosis-Uptake",
-    sum:"Querschnittshaushaltsumfrage in Uganda mit Datengrundlage Impfkarten zur Identifikation von Faktoren, die die dokumentierte MR2-Impfquote und ihre regionale Varianz beeinflussen.",
-    result:"Dokumentierte MR2-Abdeckung 32,0 % (95%-KI: 25,5–38,7 %) mit regionaler Schwankung von 22,0 % (Osten) bis 41,4 % (Norden). Erstkinder hatten höhere Uptake-Chancen (aPR 1,71; p=0,017), ebenso Haushalte mit ≥2 Kindern (aPR 2,42; p=0,002). Elternberichte zu Nebenwirkungen (aPR 0,41; p&lt;0,001) und Diensteunzufriedenheit (aPR 0,18; p&lt;0,001) waren mit niedriger Uptake assoziiert. Jeder Monat zusätzliches Alter erhöhte Uptake um ~9 %.",
-    transfer:"Subsahara-Kontext, aber Methode (BeSD-Rahmen, Kartifikation) auf deutsche Register-Systeme übertragbar."
+    journal:"BMC Public Health", year:"2026", pmid:"43133398",
+    author:"Ghadei S et al.", pubdate:"15.09.2026",
+    added:"04.12.2026",
+    title:"Schulbasierte HPV-Impfprogramme: Unterstützungsbedarfe von Lehrern und Gesundheitspersonal",
+    sum:"Qualitative Fokusgruppen- und Leitfadeninterview-Studie mit 76 Lehrern und 65 Gesundheitsfachkräften in drei indischen Bundesstaaten zur Identifikation von Bedingungen für erfolgreiche schulgestützte HPV-Impfprogramme.",
+    result:"Beide Gruppen zeigten Bereitschaft, aber spezifische Unterstützungsbedarfe: Klare Verantwortungsverteilung zwischen Bildungs- und Gesundheitsministerium, mehrsprachige Schulungsmaterialien, Kapazität zur Elternkommunikation, Koordination zwischen Institutionen, psychosoziale Unterstützung für Mädchen, Bewältigung privater Schulen mit niedriger elterlicher Akzeptanz. Erfolg hängt von gemeinsamer Planung, Mythosbekämpfung durch Training und Einbindung privater Schulen ab.",
+    transfer:"Indien – ähnliche Multiplikatoren-Strukturen, aber dezentralere Umsetzung als Deutschland; Erkenntnisse zu Schul-Barrieren relevant."
   },
   {
     journal:"Nat Commun", year:"2026", pmid:"43132781",
@@ -2481,6 +2481,15 @@ const STUDIES = [
     transfer:"Spanien, deutsche Partnerinstitutionen vorhanden – Datenqualität und Klassifikation (ASTCT-Graden) vergleichbar mit deutschem Versorgungssystem."
   },
   {
+    journal:"J Epidemiol Glob Health", year:"2026", pmid:"43130867",
+    author:"Namasambi S et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Masern-Röteln-Impfquote bei Kindern in Uganda: Faktoren für Zweitdosis-Uptake",
+    sum:"Querschnittshaushaltsumfrage in Uganda mit Datengrundlage Impfkarten zur Identifikation von Faktoren, die die dokumentierte MR2-Impfquote und ihre regionale Varianz beeinflussen.",
+    result:"Dokumentierte MR2-Abdeckung 32,0 % (95%-KI: 25,5–38,7 %) mit regionaler Schwankung von 22,0 % (Osten) bis 41,4 % (Norden). Erstkinder hatten höhere Uptake-Chancen (aPR 1,71; p=0,017), ebenso Haushalte mit ≥2 Kindern (aPR 2,42; p=0,002). Elternberichte zu Nebenwirkungen (aPR 0,41; p&lt;0,001) und Diensteunzufriedenheit (aPR 0,18; p&lt;0,001) waren mit niedriger Uptake assoziiert. Jeder Monat zusätzliches Alter erhöhte Uptake um ~9 %.",
+    transfer:"Subsahara-Kontext, aber Methode (BeSD-Rahmen, Kartifikation) auf deutsche Register-Systeme übertragbar."
+  },
+  {
     journal:"Rev Lat Am Enfermagem", year:"2026", pmid:"43130187",
     author:"Souza LA et al.", pubdate:"27.11.2026",
     added:"03.12.2026",
@@ -2490,28 +2499,28 @@ const STUDIES = [
     transfer:"Globale Erkenntnisse (Länder nicht spezifiziert) – Strategien (mobile Stellen, Reduktion von Barrieren) auf marginalisierte Gruppen in Deutschland anwendbar."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43133398",
-    author:"Ghadei S et al.", pubdate:"15.09.2026",
-    added:"04.12.2026",
-    title:"Schulbasierte HPV-Impfprogramme: Unterstützungsbedarfe von Lehrern und Gesundheitspersonal",
-    sum:"Qualitative Fokusgruppen- und Leitfadeninterview-Studie mit 76 Lehrern und 65 Gesundheitsfachkräften in drei indischen Bundesstaaten zur Identifikation von Bedingungen für erfolgreiche schulgestützte HPV-Impfprogramme.",
-    result:"Beide Gruppen zeigten Bereitschaft, aber spezifische Unterstützungsbedarfe: Klare Verantwortungsverteilung zwischen Bildungs- und Gesundheitsministerium, mehrsprachige Schulungsmaterialien, Kapazität zur Elternkommunikation, Koordination zwischen Institutionen, psychosoziale Unterstützung für Mädchen, Bewältigung privater Schulen mit niedriger elterlicher Akzeptanz. Erfolg hängt von gemeinsamer Planung, Mythosbekämpfung durch Training und Einbindung privater Schulen ab.",
-    transfer:"Indien – ähnliche Multiplikatoren-Strukturen, aber dezentralere Umsetzung als Deutschland; Erkenntnisse zu Schul-Barrieren relevant."
+    journal:"Lancet Haematol", year:"2026", pmid:"43132070",
+    author:"Mohan M et al.", pubdate:"Dez. 2026",
+    added:"03.12.2026",
+    title:"Infektionsprävention bei T-Zell-Therapien: Impfstrategien und Prophylaxe für Myelom-Patienten",
+    sum:"Expertenkonsensus zu Infektionsrisiken und Impfempfehlungen bei Patienten unter Bispecific Antibodies und CAR-T-Zell-Therapien für multiples Myelom.",
+    result:"Hypogammaglobulinämie, CMV-Reaktivierung und infektionsassoziierte Mortalität sind häufige Komplikationen. Die Autoren empfehlen individualisierte Impfstrategien vor oder nach T-Zell-Therapie, betonen aber, dass prospektive Daten fehlen und Impfantworten imprediktabel sind.",
+    transfer:"Deutschland: Versorgungsrelevant für Hämato-Onkologen; orientiert an Best-Practice-Erfahrungen ohne Registerdaten"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "03.12.2026";
+const RADAR_STAND = "07.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-07", "2027-01-11", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "06.12.2026";
+const ZUL_STAND = "07.12.2026";
 const ZUL_EIGENE = 6;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 3;
