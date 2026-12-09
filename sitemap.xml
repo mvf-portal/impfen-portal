@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://impfen.m-vf.de/</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://impfen.m-vf.de/studie/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://impfen.m-vf.de/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://impfen.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://impfen.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://impfen.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://impfen.m-vf.de/studie/43147558/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/43142735/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/43140880/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/43140057/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/43133365/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://impfen.m-vf.de/studie/43078110/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://impfen.m-vf.de/studie/43145837/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://impfen.m-vf.de/studie/43145355/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://impfen.m-vf.de/studie/43143561/</loc><lastmod>2026-12-08</lastmod></url>
