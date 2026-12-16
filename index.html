@@ -2450,62 +2450,35 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "15. Dez. 2026, 02:31 Uhr";
+const SNAP_DATE = "16. Dez. 2026, 03:17 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Cad Saude Publica", year:"2026", pmid:"43171610",
-    author:"Patiño P et al.", pubdate:"07.12.2026",
+    journal:"Int J Equity Health", year:"2026", pmid:"43173465",
+    author:"Al-Shoteri SA et al.", pubdate:"23.09.2026",
     added:"11.12.2026",
-    title:"SARS-CoV-2-Antikörper fielen in Risikogruppen, Booster halfen",
-    sum:"Serologische Längsschnittstudie (n=1.958 institutionalisierte Risikogruppen Juni 2022–Dezember 2023) zur Antikörper-Persistenz nach Primärserie und erstem Booster.",
-    result:"Geometrischer Mittelwert sank von 1.768,7 BAU/mL auf 1.228,8 BAU/mL (n=561). Antikörperverlust signifikant in allen Gruppen, stärker bei Älteren (84,7% nach Primärserie). Mindestens ein Booster war mit 52,7% höheren Antikörperspiegeln assoziiert (β=0,42; 95%-KI: 0,05; 0,79). In Risikogruppen erforderlich: Booster-Motivation, neue Präventionsstrategien, Immunantwort-Monitoring.",
-    transfer:"Lateinamerika, aber Booster-Effektivität ist weltweit konsistent; begrenzte Übertragung auf deutsche Impfstoff-Plattformen."
+    title:"Impfquoten bei Masern und Polio in Jemen trotz Konflikt verdoppelt – aber von niedrigem Niveau",
+    sum:"Analyse der Umsetzung der WHO Big Catch-Up Initiative zur Schließung von Impflücken in südlich gelegenem Jemen 2024–2025 anhand von Administrativdaten, Key-Informant-Interviews und Vakzinator-Befragungen.",
+    result:"Nach 10 Monaten erreichte die Initiative national nur 7 % der Pentavalent-Erstdosen und 7,6 % der Masern-Erstdosen gegenüber Jahresziele; südlich waren Quoten noch niedriger. Mangelnde Vorbereitung (veraltete Zensus 2004, unzureichende Demand-Generation, schwache Supervision, Ausbruchsbekämpfung parallel), Zugangsbarrieren (Distanz, Transportkosten, Mobilitätsrestriktionen für Frauen) und Skepsis vor Nebenwirkungen bremsten Impfakzeptanz. Der Befund zeigt: externe Finanzierung ohne Stärkung der Routineversorgung und primären Gesundheitswesen scheitert in fragilen Systemen.",
+    transfer:"Yemen-Daten für D nicht übertragbar; methodisches Muster relevant für Impfkampagnen."
   },
   {
-    journal:"Int J Urol", year:"2026", pmid:"43155453",
-    author:"Inoue K et al.", pubdate:"Dez. 2026",
+    journal:"Malar J", year:"2026", pmid:"43161846",
+    author:"Masandawa L et al.", pubdate:"18.09.2026",
+    added:"10.12.2026",
+    title:"Malaria-Elimination bis 2030: Modelle zeigen – Impfungen allein reichen nicht aus",
+    sum:"Systematische Übersicht von 23 agentenbasierten Modellierungsstudien (2022–2025) zur Ausrichtung von Malaria-Kontrollinterventionen einschließlich Vakzinen auf WHO-Ziele.",
+    result:"Chemotherapie war häufigste modellierte Intervention (52 %). Nur drei Studien integrierten Impfkomponenten; diese berichteten, dass die 90%-Reduktions-Zielmarke der WHO fast erreichbar war – aber nur in Kombination mit anderen Maßnahmen. Externe Validierungen gegen unabhängige Daten fehlten bei 83 % der Studien; nur 17 % berichteten explizite GTS-Ausrichtung. Klare generalisierbare Implementierungspfade fehlen.",
+    transfer:"Modellierungsübersicht; Malariakontext außereuropäisch, aber Methodenmuster für Impfprogramm-Evaluation nutzbar."
+  },
+  {
+    journal:"BMC Med Ethics", year:"2026", pmid:"43155633",
+    author:"Yun S", pubdate:"12.09.2026",
     added:"09.12.2026",
-    title:"BCG-Versager-Blasenkrebs: Gentherapie zeigte Vollremissionen",
-    sum:"Japanische Phase-3-Studie zur intravesikalen Gentherapie mit Nadofaragene Firadenovec bei High-Grade-BCG-Versagern.",
-    result:"Von 20 Patienten mit CIS erreichten 15 (75%) Komplettremission (alle Monat 3); 4 (26,7%) blieben bis Monat 12 rezidivfrei. Mediane CR-Dauer 8,0 Monate (95%-KI 4,1-9,7). Im Gesamtkollektiv (n=25) 24% hochgradig rezidivfrei bei 12 Monaten; 32% erhielten Zystektomie. Häufigste AEs: Pyrexie (44%), Instillationsstellen-Ausfluss (32%), alle Grad ≤2.",
-    transfer:"Japan, aber BCG-Immunotherapie ist weltweit Standard; Übertragbarkeit für Deutschland gegeben."
-  },
-  {
-    journal:"Signal Transduct Target Ther", year:"2026", pmid:"43073246",
-    author:"Zhai Y et al.", pubdate:"24.11.2026",
-    added:"23.11.2026",
-    title:"CAR-T-Zellen gegen Hirntumore zeigten Sicherheit, aber kurze Wirkdauer",
-    sum:"Erste-am-Menschen Phase-I-Studie (n=10 Patienten) zur lokoregionalen Infusion von CD44/CD133-bifunktionalen CAR-T-Zellen mit IL-7Rα-Domäne bei rezidiviertem Glioblastom.",
-    result:"Mediane Gesamtüberlebung nach erstem CAR-T 465 Tage. Keine dosislimitierenden Toxizitäten, keine Grad ≥2 CRS. Drei Patienten (30%) erreichten Partial Response. Single-Cell-RNA-Seq zeigte Makrophagen-assoziierte Signaturen (Interferon, Antigen-Präsentation) mit unterschiedlichen klinischen Outcomes unabhängig von IDH-Status. Praktikabilität und Sicherheit demonstriert, aber Inter-Patienten-Heterogenität warnt vor Verallgemeinerung.",
-    transfer:"China, aber CAR-T-Plattform-Eigenschaften sind technologie-unabhängig anwendbar."
-  },
-  {
-    journal:"BMC Cancer", year:"2026", pmid:"43106628",
-    author:"Strauch H et al.", pubdate:"12.11.2026",
-    added:"28.11.2026",
-    title:"CIK-Zelltherapie bei Brust-, Eierstock- und Gebärmutterhalskrebs",
-    sum:"Systematische Übersicht von 14 klinischen Studien (n=2.650 Patienten) zur adoptiven CIK-Immuntherapie, kombiniert mit Standardtherapien, in Gynäkologie-Onkologie.",
-    result:"CIK-Therapie, besonders kombiniert, war assoziiert mit verbesserten Überlebensergebnissen und Immunantworten. Überwiegend retrospektive Evidenzbasis mit milden, beherrschbaren Nebenwirkungen. Brustkrebs stellt größte Evidenzbasis dar. Weitere prospektive Studien zur Optimierung erforderlich.",
-    transfer:"Internationale Daten; als Zelltherapie-Plattform noch nicht in Deutschland im Routinebetrieb etabliert."
-  },
-  {
-    journal:"Gynecol Oncol", year:"2026", pmid:"42966333",
-    author:"Farolfi A et al.", pubdate:"31.10.2026",
-    added:"31.10.2026",
-    title:"HPV-Impfung nach Zervixdysplasie senkte Zervixkarzinom-Risiko",
-    sum:"Vergleichende Kohortenstudie mit Propensity-Score-Matching, wie HPV-Impfung nach CIN die Rate invasiver Zervixkarzinome beeinflusst.",
-    result:"Bei 7.194 geimpften vs. 7.233 ungeimpften Patienten mit CIN-Diagnose 2020-2022 traten invasive Karzinome auf bei 47 vs. 92 Fällen (HR 0,56; 95%-KI 0,39-0,79; p=0,001). Der Effekt war in der CIN3-Gruppe signifikant (HR 0,32; 95%-KI 0,20-0,53; p&lt;0,001), nicht jedoch in CIN1-2 (HR 0,98; p=0,96). Die Assoziation deutet auf einen protektiven Effekt hin, Confounding bleibt jedoch eine Limitation.",
-    transfer:"USA-Daten; Übertragbarkeit auf Deutschland begrenzt durch andere Screening-Strukturen und Impfkalender-Unterschiede."
-  },
-  {
-    journal:"Front Immunol", year:"2026", pmid:"43010892",
-    author:"Bremm M et al.", pubdate:"27.10.2026",
-    added:"11.11.2026",
-    title:"T-Zell-Fitness vor Leukapherese sagte Produktionsfehlschlag voraus",
-    sum:"Multizentrische Kohortenstudie (n=27 Kinder) zur Identifikation von Prä-Leukapherese-Parametern, die Herstellungs-Noncompliance bei Kymriah-CAR-T-Produktion vorhersagen.",
-    result:"Schlechte T-Zell-Proliferation (Fraction Diluted, DIL &lt;80%) war mit Out-of-Specification-Ereignissen korreliert: alle 4 OOS-Patienten hatten DIL &lt;80%, alle anderen Patienten DIL ≥84,9%. DIL war stärkster Parameter für Herstellungs-Compliance und als einfaches funktionelles Maß für Prä-Apherese-T-Zell-Fitness verwertbar.",
-    transfer:"Deutschland und Österreich, vergleichbare CAR-T-Zentren und Zulassungsanforderungen."
+    title:"Impfpflicht durch Zertifikat: Vertrauen erodiert, Ausgrenzung verstärkt sich",
+    sum:"Qualitative Studie mit 70 leitfadengestützten Interviews in Südkorea 2022–2023 zu Impfentscheidungen und Wahrnehmung der Impfpflicht durch Zertifikat.",
+    result:"Hauptmotiv für Impfung war soziale Teilhabe und Nachteilsvermeidung, nicht Immunschutz. Die Impfpflicht erzeugte Sorgen um Menschenrechte, Stigma, Diskriminierung, Überwachung und Vertrauenserosion; Befragte empfanden staatlichen Zwang. Das Zertifikat fungierte als digitale Bürgerschaft basierend auf Impfstatus. Neu vulnerable Gruppen entstanden durch Ausschluss. Schlussfolgerung: Auch in Krisen braucht es öffentliche Deliberation und Ansprache ethischer Probleme.",
+    transfer:"Südkorea, anderes Kontext; Befunde zu Vertrauen und Stigma für europäische Policy relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2530,7 +2503,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "15.12.2026";
+const NEWS_STAND = "16.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
@@ -2540,8 +2513,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"EU-Regulierung gefährdet lebenswichtige Labordiagnostik", datum:"2026-12-15", url:"http://idw-online.de/de/news882774", quelle:"idw"},
   {titel:"Severe cases of RSV: Researchers uncover the role of certain genes", datum:"2026-12-14", url:"http://idw-online.de/de/news882683", quelle:"idw"},
-  {titel:"Schwere RSV-Verläufe: Forschende entschlüsseln die Rolle bestimmter Gene", datum:"2026-12-14", url:"http://idw-online.de/de/news882681", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
