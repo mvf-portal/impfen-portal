@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43194955",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Grechukha Y et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.3389/fpubh.2026.2019939",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ukraine ähnlich deutschem Versorgungsauftrag, aber schwächere Infrastruktur; Befund zu Praxis-Wissens-Lücke ist übertragbar.",
+  "title": "Influenzaimpfquote bei Gesundheitspersonal in der Ukraine nur 52 Prozent trotz guter Wissenswerte",
+  "sum": "Bundesweit bevölkerungsbasierte Querschnittsumfrage unter 1.030 Gesundheitsarbeitern aus allen Regionen der Ukraine untersuchte Wissen, Einstellungen und Praktiken zur saisonalen Influenzaimpfung während der COVID-19-Pandemie.",
+  "result": "Influenzaimpfquote in der Saison 2020–2021: 52,0%. 84,6% beurteilten den Impfstoff als wirksam, aber nur 32,1% zeigten praktisches Wissen. In der multivariablen Analyse waren mittleres und gutes praktisches Wissen unabhängig assoziiert mit höherer Impfwahrscheinlichkeit. Ärzte wurden häufiger geimpft als Schwestern (höhere Quote). Hauptgründe für Nichtimpfung: persönliche Wahl (36%), Impfstoffmangel und Sorge vor Immunüberbelastung. Zuverlässige Informationen, verbesserte Zugänglichkeit und Ausbildung könnten Quoten heben.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43159520",
+  "journal": "PLoS Med",
+  "year": "2026",
+  "author": "Keeling MJ et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.1371/journal.pmed.1004991",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, vergleichbares Gesundheitssystem zu Deutschland; Modellierung übertragbar auf deutsche Kalkulationen.",
+  "title": "PCV20-Impfung bei Kindern und Älteren in England bleibt kosteneffektiv",
+  "sum": "Modellbasierte Kosten-Nutzen-Bewertung für England untersuchte die Wirtschaftlichkeit von Pneumokokken-Konjugatimpfstoffen (PCV7, PCV13, PCV20) bei Kindern und älteren Erwachsenen unter Berücksichtigung von Serotyp-Verschiebungen über 23 Jahre englischer Surveillance-Daten (2000–2023).",
+  "result": "Einführung von Säuglings-PCV7 (2006): niedriger Schwellenwert (£11–£20 pro Dosis); PCV13 (2010) und PCV20 (geplant 2026) beide kosteneffektiv bei bestehenden Listenpreisen. Wechsel von PPV23 auf PCV20 bei ≥65-Jährigen kosteneffektiv bei hinreichend niedriger Impfstoffpreis. Direkter Nutzen: Vermeidung von etwa 68.159 Hospitalisierungen und 6.250 RSV-Todesfällen (im Modell für ältere Erwachsene). Limitation: wenige Daten zu Trägerstatus älterer Menschen; Unsicherheit bei angenommener Impfeffektivität.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43126713",
+  "journal": "An Pediatr (Engl Ed)",
+  "year": "2026",
+  "author": "Garrido Rodríguez M et al.",
+  "pubdate": "02.12.2026",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.anpede.2026.504376",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanien, südeuropäisches Versicherungssystem; Routinedaten und Impfkalender ähnlich vergleichbar zu Deutschland wie Niederlande.",
+  "title": "Öffentliche PCV13-Finanzierung in Spanien reduzierte invasive Pneumokokken-Infektionen um 69 Prozent",
+  "sum": "Retrospektive Registeranalyse in Spanien verglich die Verteilung von Pneumokokken-Serotypen bei Kindern mit Bakteriämie vor und nach Einführung der öffentlichen Finanzierung der 13-wertigen Pneumokokken-Konjugatimpfung (PCV13) in 2016.",
+  "result": "Vor PCV13-Finanzierung (2011–2016): Impfstoff-Serotypen 19A, 1, 14 dominierten (25,9% der Fälle). Nach Finanzierung (2017–2022): häufigste Serotypen 10A, 24, 8 (22,7%), nicht in PCV13 enthalten. Anteil Bakteriämien durch Impfstoff-Serotypen sank um 68,5% (37,2% auf 11,7%, p<0,001). Gesamthäufigkeit unerwünschter Ergebnisse ähnlich, aber niedrigerer Anteil schwerer invasiver Infektionen in der Finanzierungsphase, keine Todesfälle. Befund: Serotyp-Verschiebung nach Impfeinführung, aber insgesamt Reduktion der Krankheitsschwere.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43125870",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Johnson K et al.",
+  "pubdate": "25.01.2027",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.vaccine.2026.129427",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, skandinavisches Versicherungssystem ähnlich Deutschland; Befund zu zeitabhängigen Disparitäten bei Empfehlungswechseln wichtig für deutsche Politikplanung.",
+  "title": "COVID-19-Impfung in der Schwangerschaft: Soziale Disparitäten verschärften sich",
+  "sum": "Nationale Kohortenstudie in Schweden (328.543 Schwangerschaften) untersuchte, wie sich die mit der Impfung assoziierten Merkmale über vier unterschiedliche Empfehlungsphasen (2021–2025) veränderten.",
+  "result": "Soziodemografische Unterschiede verbreiterten sich erheblich: Höhere Schulbildung wurde progressiv stärker mit Impfung assoziiert. Rauchen und außernordische Geburt zeigten zunehmend negative Assoziationen. Klinische und schwangerschaftsspezifische Merkmale blieben stabil und schwach assoziiert. Befund: Die Zusammensetzung geimpfter Frauen änderte sich über Empfehlungsphasen hinweg erheblich und führte zu wachsender soziodemografischer Differenzierung.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43112623",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Moustsen-Helms IR et al.",
+  "pubdate": "25.01.2027",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.vaccine.2026.129369",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, Impfregister und Versicherungsdaten hochgradig übertragbar auf deutsches System mit vergleichbarem Versorgungsauftrag.",
+  "title": "RSV-Mütterimpfung reduzierte Hospitalisierungen bei Säuglingen um 78 Prozent",
+  "sum": "Register-gestützte Kohortenstudie in Dänemark untersuchte die Wirksamkeit der Mütter-RSV-Impfung gegen RSV-Hospitalisierungen bei Säuglingen und die Effekte auf Bevölkerungsebene nach Einführung eines Impfprogramms im Oktober 2025.",
+  "result": "Bei 22.593 Neugeborenen von November 2025 bis März 2026: bereinigte Impfeffektivität 77,9% (95%-KI 69,5–84,0), höher bei Säuglingen 0–90 Tage (82,6%) als bei 91–180 Tagen (56,8%). RSV-Hospitalisierungen bei Säuglingen von geimpften Müttern: 1,20 pro 1.000 Personenmonate vs. 4,73 (ungeimpft). Auf Bevölkerungsebene: 70,4% Reduktion der RSV-Hospitalisierungen unter Neugeborenen 0–90 Tage im Vergleich zum Vorjahr. Dänemark, nationales Impfregister mit vollständiger Erfassung.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43110951",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Prazuck T et al.",
+  "pubdate": "25.01.2027",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.vaccine.2026.129316",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, Schulsystem und soziale Struktur vergleichbar, wichtig für Praxismodelle außerhalb von Praxen und Apotheken.",
+  "title": "Elternakzeptanz für Nasenimpfstoff-Influenza erreichte nur 44 Prozent",
+  "sum": "Querschnittsumfrage unter Eltern in französischen Schulen untersuchte die Akzeptanz der intranasalen, nadelfreien Lebendimpfstoff-Influenza-Vakzine (LAIV) und welche Faktoren die Bereitschaft zur Schulimpfung beeinflussen.",
+  "result": "Von 13.770 auswertbaren Antworten waren 6.124 (44,5%) gegenüber der Nasenimpfung positiv eingestellt. Durchgemachte Influenza in der Familie war der stärkste Prädiktor (aOR 1,43 für gelegentliche Influenza, aOR 3,51 für jährliche Influenza gegenüber keine Erfahrung). Akzeptanz sank mit sozialem Abstieg (aOR 0,37 für Arbeitslose vs. Managementberufe). Unter befürwortenden Eltern nannten 50,2% die Schule als bevorzugten Impfort, gegenüber 41,5% Hausarzt und 16,4% Apotheke.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43181690",
   "journal": "BMC Infect Dis",
   "year": "2026",
