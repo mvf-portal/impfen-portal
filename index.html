@@ -2450,68 +2450,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS Med", year:"2026", pmid:"43159520",
-    author:"Keeling MJ et al.", pubdate:"09.12.2026",
-    added:"09.12.2026", doi:"10.1371/journal.pmed.1004991",
-    pubtype:["Journal Article"], errata:[],
-    title:"PCV20-Impfung bei Kindern und Älteren in England bleibt kosteneffektiv",
-    sum:"Modellbasierte Kosten-Nutzen-Bewertung für England untersuchte die Wirtschaftlichkeit von Pneumokokken-Konjugatimpfstoffen (PCV7, PCV13, PCV20) bei Kindern und älteren Erwachsenen unter Berücksichtigung von Serotyp-Verschiebungen über 23 Jahre englischer Surveillance-Daten (2000–2023).",
-    result:"Einführung von Säuglings-PCV7 (2006): niedriger Schwellenwert (£11–£20 pro Dosis); PCV13 (2010) und PCV20 (geplant 2026) beide kosteneffektiv bei bestehenden Listenpreisen. Wechsel von PPV23 auf PCV20 bei ≥65-Jährigen kosteneffektiv bei hinreichend niedriger Impfstoffpreis. Direkter Nutzen: Vermeidung von etwa 68.159 Hospitalisierungen und 6.250 RSV-Todesfällen (im Modell für ältere Erwachsene). Limitation: wenige Daten zu Trägerstatus älterer Menschen; Unsicherheit bei angenommener Impfeffektivität.",
-    transfer:"England, vergleichbares Gesundheitssystem zu Deutschland; Modellierung übertragbar auf deutsche Kalkulationen."
+    journal:"Rev Esp Salud Publica", year:"2026", pmid:"43202578",
+    author:"Reques Sastre L et al.", pubdate:"16.12.2026",
+    added:"17.12.2026", doi:"",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Varizellaimpfung in Madrid: Inzidenz sank um 90 % nach Programmeintritt",
+    sum:"Retrospektive Analyse der Auswirkungen des Varizellaimpfprogramms auf Inzidenz und Hospitalisierungen in Madrid über 15 Jahre, stratifiziert nach Altersgruppen und Impfstatus.",
+    result:"Kumulative Inzidenz sank von 204,2 auf 20,6 Fälle pro 100.000 Personenjahre (2009–2024). Hospitalisierungen: Rückgang von 2,49 auf 0,81 pro 100.000 (90% Reduktion). Nach Entzug der 15-Monats-Dosis 2014–2016 Anstieg auf 159,6 Fälle/100.000, zeigt kritische Rolle der Impfquote.",
+    transfer:"Spanien, südeuropäischer Kontext; Routineüberwachungsdaten"
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43125870",
-    author:"Johnson K et al.", pubdate:"25.01.2027",
-    added:"02.12.2026", doi:"10.1016/j.vaccine.2026.129427",
+    journal:"Euro Surveill", year:"2026", pmid:"43207615",
+    author:"McCabe R et al.", pubdate:"Dez. 2026",
+    added:"18.12.2026", doi:"10.2807/1560-7917.ES.2026.31.50.2601076",
     pubtype:["Journal Article"], errata:[],
-    title:"COVID-19-Impfung in der Schwangerschaft: Soziale Disparitäten verschärften sich",
-    sum:"Nationale Kohortenstudie in Schweden (328.543 Schwangerschaften) untersuchte, wie sich die mit der Impfung assoziierten Merkmale über vier unterschiedliche Empfehlungsphasen (2021–2025) veränderten.",
-    result:"Soziodemografische Unterschiede verbreiterten sich erheblich: Höhere Schulbildung wurde progressiv stärker mit Impfung assoziiert. Rauchen und außernordische Geburt zeigten zunehmend negative Assoziationen. Klinische und schwangerschaftsspezifische Merkmale blieben stabil und schwach assoziiert. Befund: Die Zusammensetzung geimpfter Frauen änderte sich über Empfehlungsphasen hinweg erheblich und führte zu wachsender soziodemografischer Differenzierung.",
-    transfer:"Schweden, skandinavisches Versicherungssystem ähnlich Deutschland; Befund zu zeitabhängigen Disparitäten bei Empfehlungswechseln wichtig für deutsche Politikplanung."
+    title:"Influenzaimpfung bei drifted H1N1-Variante: moderate Effektivität in England 2026",
+    sum:"Prospektive Kohortenstudie zur Impfeffektivität gegen Influenza A(H1N1)pdm09 unter Feldbedingungen in England während der Saison 2026/27.",
+    result:"Impfeffektivität gegen Influenza-bedingte Notaufnahmebesuche und Hospitalisierungen: 43–50 % bei 2–17-Jährigen, 34–37 % bei 18–64-Jährigen, 22–25 % bei ≥65-Jährigen. Trotz antigener Drifts bietet die Impfung moderaten Schutz vor klinisch relevanten Outcomes.",
+    transfer:"England, vergleichbares Gesundheitssystem; Daten aus Routineversorgung"
   },
   {
-    journal:"An Pediatr (Engl Ed)", year:"2026", pmid:"43126713",
-    author:"Garrido Rodríguez M et al.", pubdate:"02.12.2026",
-    added:"02.12.2026", doi:"10.1016/j.anpede.2026.504376",
+    journal:"Vaccine", year:"2027", pmid:"43118658",
+    author:"Arnim S et al.", pubdate:"25.01.2027",
+    added:"01.12.2026", doi:"10.1016/j.vaccine.2026.129411",
+    pubtype:["Journal Article"], errata:[],
+    title:"Deutsche Erwachsene: höheres Impfwissen korreliert mit Impfbereitschaft",
+    sum:"Online-Befragung von 402 Erwachsenen in Deutschland zur Impfkompetenz, Vaccine Hesitancy und deren Assoziationen mit Impfabsicht sowie soziodemografischen Faktoren.",
+    result:"Mittlere bis hohe Impfkompetenz. Höheres Impfwissen (Wissensquiz ≥7 vs. &lt;7) assoziiert mit höherer Impfabsicht (aOR pro Quiz-Punkt 1,42, 95%-KI: 1,30–1,55) und höherer Impfquote (aOR 1,48). Frühere Impfverweigerung mit niedriger aktueller Absicht (4,4 vs. 6,4 auf Skala). Jüngere und nicht-deutsche Muttersprachler mit niedrigerer Kompetenz.",
+    transfer:"Deutschland; nicht-repräsentative Online-Stichprobe, aber nationale Daten"
+  },
+  {
+    journal:"Vaccine", year:"2027", pmid:"43085011",
+    author:"Croche-Santander B et al.", pubdate:"25.01.2027",
+    added:"25.11.2026", doi:"10.1016/j.vaccine.2026.129377",
     pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Öffentliche PCV13-Finanzierung in Spanien reduzierte invasive Pneumokokken-Infektionen um 69 Prozent",
-    sum:"Retrospektive Registeranalyse in Spanien verglich die Verteilung von Pneumokokken-Serotypen bei Kindern mit Bakteriämie vor und nach Einführung der öffentlichen Finanzierung der 13-wertigen Pneumokokken-Konjugatimpfung (PCV13) in 2016.",
-    result:"Vor PCV13-Finanzierung (2011–2016): Impfstoff-Serotypen 19A, 1, 14 dominierten (25,9% der Fälle). Nach Finanzierung (2017–2022): häufigste Serotypen 10A, 24, 8 (22,7%), nicht in PCV13 enthalten. Anteil Bakteriämien durch Impfstoff-Serotypen sank um 68,5% (37,2% auf 11,7%, p&lt;0,001). Gesamthäufigkeit unerwünschter Ergebnisse ähnlich, aber niedrigerer Anteil schwerer invasiver Infektionen in der Finanzierungsphase, keine Todesfälle. Befund: Serotyp-Verschiebung nach Impfeinführung, aber insgesamt Reduktion der Krankheitsschwere.",
-    transfer:"Spanien, südeuropäisches Versicherungssystem; Routinedaten und Impfkalender ähnlich vergleichbar zu Deutschland wie Niederlande."
+    title:"Influenzaimpfung bei Kleinkindern: intranasal wirksamer als inaktiviert",
+    sum:"Multicenter-Fallkontrollstudie zur Effektivität der Influenzaimpfung gegen PCR-bestätigte Hospitalisierungen bei Kleinkindern in Andalusien während der driftigen A(H3N2) K-Saison 2025–26.",
+    result:"Gesamteffektivität 47,8 % (95%-KI: 34,0–61,5). Intranasal (LAIV): 73,5 % (60,7–86,2). Inaktiviert: 43,7 % (26,2–61,3). Bei &lt;24 Monaten Inaktiviert nur 37,2 %, bei ≥24 Monaten Intranasal 67,2 %. Keine Todesfälle.",
+    transfer:"Spanien, südeuropäisch; Laborkonfirmation mit Fallerfassung in Krankenhäusern"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43194955",
-    author:"Grechukha Y et al.", pubdate:"01.12.2026",
-    added:"16.12.2026", doi:"10.3389/fpubh.2026.2019939",
+    journal:"Int J Equity Health", year:"2026", pmid:"43206949",
+    author:"Agu IC et al.", pubdate:"29.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12939-026-03046-z",
     pubtype:["Journal Article"], errata:[],
-    title:"Influenzaimpfquote bei Gesundheitspersonal in der Ukraine nur 52 Prozent trotz guter Wissenswerte",
-    sum:"Bundesweit bevölkerungsbasierte Querschnittsumfrage unter 1.030 Gesundheitsarbeitern aus allen Regionen der Ukraine untersuchte Wissen, Einstellungen und Praktiken zur saisonalen Influenzaimpfung während der COVID-19-Pandemie.",
-    result:"Influenzaimpfquote in der Saison 2020–2021: 52,0%. 84,6% beurteilten den Impfstoff als wirksam, aber nur 32,1% zeigten praktisches Wissen. In der multivariablen Analyse waren mittleres und gutes praktisches Wissen unabhängig assoziiert mit höherer Impfwahrscheinlichkeit. Ärzte wurden häufiger geimpft als Schwestern (höhere Quote). Hauptgründe für Nichtimpfung: persönliche Wahl (36%), Impfstoffmangel und Sorge vor Immunüberbelastung. Zuverlässige Informationen, verbesserte Zugänglichkeit und Ausbildung könnten Quoten heben.",
-    transfer:"Ukraine ähnlich deutschem Versorgungsauftrag, aber schwächere Infrastruktur; Befund zu Praxis-Wissens-Lücke ist übertragbar."
+    title:"Nigeria: reichere Haushalte haben 1,5-fach besseren Zugang zu Kinderimpfungen",
+    sum:"Querschnittstudie mit 1.734 Betreuungspersonen in sechs nigerianischen Bundesstaaten zur sozioökonomischen Ungleichheit beim Zugang zu Kinderimpfungen und Unterimpfung.",
+    result:"Sehr einfacher Zugang (reichstes Quintil 75,6 % vs. ärmstes 56,8 %). Erschwinglichkeit (reichstes 68 % vs. ärmstes 49,6 %). Unterimpfte Kinder: ärmste Quintile 26,0 % vs. reichste 14,6 %. Konzentrationsindizes bestätigen signifikante pro-reiche Ungleichheiten (p&lt;0,001) und Unterimpfung bei Armen (p=0,005).",
+    transfer:"Nigeria/LMIC; zeigt globale Muster von Zugangsungleichheit"
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43112623",
-    author:"Moustsen-Helms IR et al.", pubdate:"25.01.2027",
-    added:"30.11.2026", doi:"10.1016/j.vaccine.2026.129369",
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43181781",
+    author:"Obeng MA et al.", pubdate:"23.09.2026",
+    added:"13.12.2026", doi:"10.1186/s12913-026-15678-6",
     pubtype:["Journal Article"], errata:[],
-    title:"RSV-Mütterimpfung reduzierte Hospitalisierungen bei Säuglingen um 78 Prozent",
-    sum:"Register-gestützte Kohortenstudie in Dänemark untersuchte die Wirksamkeit der Mütter-RSV-Impfung gegen RSV-Hospitalisierungen bei Säuglingen und die Effekte auf Bevölkerungsebene nach Einführung eines Impfprogramms im Oktober 2025.",
-    result:"Bei 22.593 Neugeborenen von November 2025 bis März 2026: bereinigte Impfeffektivität 77,9% (95%-KI 69,5–84,0), höher bei Säuglingen 0–90 Tage (82,6%) als bei 91–180 Tagen (56,8%). RSV-Hospitalisierungen bei Säuglingen von geimpften Müttern: 1,20 pro 1.000 Personenmonate vs. 4,73 (ungeimpft). Auf Bevölkerungsebene: 70,4% Reduktion der RSV-Hospitalisierungen unter Neugeborenen 0–90 Tage im Vergleich zum Vorjahr. Dänemark, nationales Impfregister mit vollständiger Erfassung.",
-    transfer:"Skandinavien, Impfregister und Versicherungsdaten hochgradig übertragbar auf deutsches System mit vergleichbarem Versorgungsauftrag."
+    title:"Hepatitis-B-Impfquote bei Pflegekräften in Ghana nur 61 %, Post-Impf-Tests bei 15 %",
+    sum:"Querschnittstudie mit 625 Gesundheitsfachleuten in Krankenhäusern zur Impfquote, Compliance mit Post-Impf-Tests und Nadelstichverletzungen trotz bekannter Infektionsrisiken.",
+    result:"Vollständig geimpft (≥3 Dosen): 61,6 %. Post-Impf-Antikörper-Tests unter vollständig Geimpften: nur 15,2 %. Nadelstichverletzungen: 34,9 %. Kliniker häufiger betroffen (aOR 8,97, 95%-KI: 3,52–22,85) und besser informiert über Post-Impf-Tests (aOR 7,06).",
+    transfer:"Ghana, niedriges Einkommenssetting; weist auf globale Zugangshürden hin"
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43110951",
-    author:"Prazuck T et al.", pubdate:"25.01.2027",
-    added:"30.11.2026", doi:"10.1016/j.vaccine.2026.129316",
+    journal:"BMC Public Health", year:"2026", pmid:"43206847",
+    author:"Cruz A et al.", pubdate:"27.08.2026",
+    added:"17.12.2026", doi:"10.1186/s12889-026-29017-1",
     pubtype:["Journal Article"], errata:[],
-    title:"Elternakzeptanz für Nasenimpfstoff-Influenza erreichte nur 44 Prozent",
-    sum:"Querschnittsumfrage unter Eltern in französischen Schulen untersuchte die Akzeptanz der intranasalen, nadelfreien Lebendimpfstoff-Influenza-Vakzine (LAIV) und welche Faktoren die Bereitschaft zur Schulimpfung beeinflussen.",
-    result:"Von 13.770 auswertbaren Antworten waren 6.124 (44,5%) gegenüber der Nasenimpfung positiv eingestellt. Durchgemachte Influenza in der Familie war der stärkste Prädiktor (aOR 1,43 für gelegentliche Influenza, aOR 3,51 für jährliche Influenza gegenüber keine Erfahrung). Akzeptanz sank mit sozialem Abstieg (aOR 0,37 für Arbeitslose vs. Managementberufe). Unter befürwortenden Eltern nannten 50,2% die Schule als bevorzugten Impfort, gegenüber 41,5% Hausarzt und 16,4% Apotheke.",
-    transfer:"Frankreich, Schulsystem und soziale Struktur vergleichbar, wichtig für Praxismodelle außerhalb von Praxen und Apotheken."
+    title:"Chilen: Impfzwang führt zu Compliance ohne Vertrauen bei selektiven Eltern",
+    sum:"Qualitative Studie mit 74 Eltern aus drei Regionen Chiles (Fokusgruppen, Interviews) zu Entscheidungsfaktoren bei Kinderimpfungen im Post-COVID-Kontext.",
+    result:"Sechs Schlüsselfaktoren identifiziert: (1) Expertise von Fachpersonen, (2) institutionelle Mandate, (3) soziale Einflüsse, (4) Informationsumgebung, (5) Erfahrung/Emotionen, (6) strukturelle Barrieren. Wichtige Erkenntnis: Compliance mit Pflichtimpfstoffen bedeutet nicht Vertrauen; selektive Eltern folgen pragmatisch Regeln, nicht aus voller Überzeugung. Keine Eltern lehnten alle Impfungen ab.",
+    transfer:"Chile, Lateinamerika; qualitatives Design zeigt universelle Spannungen zwischen Zwang und Vertrauen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2536,7 +2546,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},

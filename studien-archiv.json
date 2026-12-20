@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43207615",
+  "journal": "Euro Surveill",
+  "year": "2026",
+  "author": "McCabe R et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.2807/1560-7917.ES.2026.31.50.2601076",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, vergleichbares Gesundheitssystem; Daten aus Routineversorgung",
+  "title": "Influenzaimpfung bei drifted H1N1-Variante: moderate Effektivität in England 2026",
+  "sum": "Prospektive Kohortenstudie zur Impfeffektivität gegen Influenza A(H1N1)pdm09 unter Feldbedingungen in England während der Saison 2026/27.",
+  "result": "Impfeffektivität gegen Influenza-bedingte Notaufnahmebesuche und Hospitalisierungen: 43–50 % bei 2–17-Jährigen, 34–37 % bei 18–64-Jährigen, 22–25 % bei ≥65-Jährigen. Trotz antigener Drifts bietet die Impfung moderaten Schutz vor klinisch relevanten Outcomes.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206949",
+  "journal": "Int J Equity Health",
+  "year": "2026",
+  "author": "Agu IC et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12939-026-03046-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nigeria/LMIC; zeigt globale Muster von Zugangsungleichheit",
+  "title": "Nigeria: reichere Haushalte haben 1,5-fach besseren Zugang zu Kinderimpfungen",
+  "sum": "Querschnittstudie mit 1.734 Betreuungspersonen in sechs nigerianischen Bundesstaaten zur sozioökonomischen Ungleichheit beim Zugang zu Kinderimpfungen und Unterimpfung.",
+  "result": "Sehr einfacher Zugang (reichstes Quintil 75,6 % vs. ärmstes 56,8 %). Erschwinglichkeit (reichstes 68 % vs. ärmstes 49,6 %). Unterimpfte Kinder: ärmste Quintile 26,0 % vs. reichste 14,6 %. Konzentrationsindizes bestätigen signifikante pro-reiche Ungleichheiten (p<0,001) und Unterimpfung bei Armen (p=0,005).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206847",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Cruz A et al.",
+  "pubdate": "27.08.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12889-026-29017-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chile, Lateinamerika; qualitatives Design zeigt universelle Spannungen zwischen Zwang und Vertrauen",
+  "title": "Chilen: Impfzwang führt zu Compliance ohne Vertrauen bei selektiven Eltern",
+  "sum": "Qualitative Studie mit 74 Eltern aus drei Regionen Chiles (Fokusgruppen, Interviews) zu Entscheidungsfaktoren bei Kinderimpfungen im Post-COVID-Kontext.",
+  "result": "Sechs Schlüsselfaktoren identifiziert: (1) Expertise von Fachpersonen, (2) institutionelle Mandate, (3) soziale Einflüsse, (4) Informationsumgebung, (5) Erfahrung/Emotionen, (6) strukturelle Barrieren. Wichtige Erkenntnis: Compliance mit Pflichtimpfstoffen bedeutet nicht Vertrauen; selektive Eltern folgen pragmatisch Regeln, nicht aus voller Überzeugung. Keine Eltern lehnten alle Impfungen ab.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43202578",
+  "journal": "Rev Esp Salud Publica",
+  "year": "2026",
+  "author": "Reques Sastre L et al.",
+  "pubdate": "16.12.2026",
+  "added": "17.12.2026",
+  "doi": "",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, südeuropäischer Kontext; Routineüberwachungsdaten",
+  "title": "Varizellaimpfung in Madrid: Inzidenz sank um 90 % nach Programmeintritt",
+  "sum": "Retrospektive Analyse der Auswirkungen des Varizellaimpfprogramms auf Inzidenz und Hospitalisierungen in Madrid über 15 Jahre, stratifiziert nach Altersgruppen und Impfstatus.",
+  "result": "Kumulative Inzidenz sank von 204,2 auf 20,6 Fälle pro 100.000 Personenjahre (2009–2024). Hospitalisierungen: Rückgang von 2,49 auf 0,81 pro 100.000 (90% Reduktion). Nach Entzug der 15-Monats-Dosis 2014–2016 Anstieg auf 159,6 Fälle/100.000, zeigt kritische Rolle der Impfquote.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43181781",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Obeng MA et al.",
+  "pubdate": "23.09.2026",
+  "added": "13.12.2026",
+  "doi": "10.1186/s12913-026-15678-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ghana, niedriges Einkommenssetting; weist auf globale Zugangshürden hin",
+  "title": "Hepatitis-B-Impfquote bei Pflegekräften in Ghana nur 61 %, Post-Impf-Tests bei 15 %",
+  "sum": "Querschnittstudie mit 625 Gesundheitsfachleuten in Krankenhäusern zur Impfquote, Compliance mit Post-Impf-Tests und Nadelstichverletzungen trotz bekannter Infektionsrisiken.",
+  "result": "Vollständig geimpft (≥3 Dosen): 61,6 %. Post-Impf-Antikörper-Tests unter vollständig Geimpften: nur 15,2 %. Nadelstichverletzungen: 34,9 %. Kliniker häufiger betroffen (aOR 8,97, 95%-KI: 3,52–22,85) und besser informiert über Post-Impf-Tests (aOR 7,06).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43118658",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Arnim S et al.",
+  "pubdate": "25.01.2027",
+  "added": "01.12.2026",
+  "doi": "10.1016/j.vaccine.2026.129411",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland; nicht-repräsentative Online-Stichprobe, aber nationale Daten",
+  "title": "Deutsche Erwachsene: höheres Impfwissen korreliert mit Impfbereitschaft",
+  "sum": "Online-Befragung von 402 Erwachsenen in Deutschland zur Impfkompetenz, Vaccine Hesitancy und deren Assoziationen mit Impfabsicht sowie soziodemografischen Faktoren.",
+  "result": "Mittlere bis hohe Impfkompetenz. Höheres Impfwissen (Wissensquiz ≥7 vs. <7) assoziiert mit höherer Impfabsicht (aOR pro Quiz-Punkt 1,42, 95%-KI: 1,30–1,55) und höherer Impfquote (aOR 1,48). Frühere Impfverweigerung mit niedriger aktueller Absicht (4,4 vs. 6,4 auf Skala). Jüngere und nicht-deutsche Muttersprachler mit niedrigerer Kompetenz.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43085011",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Croche-Santander B et al.",
+  "pubdate": "25.01.2027",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.vaccine.2026.129377",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanien, südeuropäisch; Laborkonfirmation mit Fallerfassung in Krankenhäusern",
+  "title": "Influenzaimpfung bei Kleinkindern: intranasal wirksamer als inaktiviert",
+  "sum": "Multicenter-Fallkontrollstudie zur Effektivität der Influenzaimpfung gegen PCR-bestätigte Hospitalisierungen bei Kleinkindern in Andalusien während der driftigen A(H3N2) K-Saison 2025–26.",
+  "result": "Gesamteffektivität 47,8 % (95%-KI: 34,0–61,5). Intranasal (LAIV): 73,5 % (60,7–86,2). Inaktiviert: 43,7 % (26,2–61,3). Bei <24 Monaten Inaktiviert nur 37,2 %, bei ≥24 Monaten Intranasal 67,2 %. Keine Todesfälle.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43194955",
   "journal": "Front Public Health",
   "year": "2026",
