@@ -2450,78 +2450,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Rev Esp Salud Publica", year:"2026", pmid:"43202578",
-    author:"Reques Sastre L et al.", pubdate:"16.12.2026",
-    added:"17.12.2026", doi:"",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Varizellaimpfung in Madrid: Inzidenz sank um 90 % nach Programmeintritt",
-    sum:"Retrospektive Analyse der Auswirkungen des Varizellaimpfprogramms auf Inzidenz und Hospitalisierungen in Madrid über 15 Jahre, stratifiziert nach Altersgruppen und Impfstatus.",
-    result:"Kumulative Inzidenz sank von 204,2 auf 20,6 Fälle pro 100.000 Personenjahre (2009–2024). Hospitalisierungen: Rückgang von 2,49 auf 0,81 pro 100.000 (90% Reduktion). Nach Entzug der 15-Monats-Dosis 2014–2016 Anstieg auf 159,6 Fälle/100.000, zeigt kritische Rolle der Impfquote.",
-    transfer:"Spanien, südeuropäischer Kontext; Routineüberwachungsdaten"
-  },
-  {
-    journal:"Euro Surveill", year:"2026", pmid:"43207615",
-    author:"McCabe R et al.", pubdate:"Dez. 2026",
-    added:"18.12.2026", doi:"10.2807/1560-7917.ES.2026.31.50.2601076",
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43206376",
+    author:"Redondo Margüello E et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1080/14760584.2026.2778212",
     pubtype:["Journal Article"], errata:[],
-    title:"Influenzaimpfung bei drifted H1N1-Variante: moderate Effektivität in England 2026",
-    sum:"Prospektive Kohortenstudie zur Impfeffektivität gegen Influenza A(H1N1)pdm09 unter Feldbedingungen in England während der Saison 2026/27.",
-    result:"Impfeffektivität gegen Influenza-bedingte Notaufnahmebesuche und Hospitalisierungen: 43–50 % bei 2–17-Jährigen, 34–37 % bei 18–64-Jährigen, 22–25 % bei ≥65-Jährigen. Trotz antigener Drifts bietet die Impfung moderaten Schutz vor klinisch relevanten Outcomes.",
-    transfer:"England, vergleichbares Gesundheitssystem; Daten aus Routineversorgung"
+    title:"RSV-Impfung bei Älteren in Spanien: Kosten-Nutzen-Analyse mit realen Effektivitätsdaten",
+    sum:"Modellierung der Kosteneffektivität einer RSV-Impfung (RSVpreF) für Personen ≥75 Jahre in Spanien auf Grundlage von Daten zur echten Impfeffektivität aus Kaiser Permanente Southern California.",
+    result:"Die Impfung könnte 68.159 Hospitalisierungen, 88.903 ambulante Fälle und 6.250 RSV-bedingte Todesfälle pro Kohorte verhindern, mit einem inkrementellen Kosteneffektivitätsverhältnis (ICER) von 21.655 €/QALY unterhalb der spanischen Schwelle von 27.000 €/QALY. Im explorativen Szenario mit Kardiorespirations-Nutzen sank der ICER auf 4.080 €/QALY.",
+    transfer:"Spanische Gesundheitssystem-Perspektive mit Routinedaten; Annahmen zu Schwellwerten sind national unterschiedlich."
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43118658",
-    author:"Arnim S et al.", pubdate:"25.01.2027",
-    added:"01.12.2026", doi:"10.1016/j.vaccine.2026.129411",
+    journal:"Int J Public Health", year:"2026", pmid:"43201148",
+    author:"Yitayew YA et al.", pubdate:"02.12.2026",
+    added:"17.12.2026", doi:"10.3389/ijph.2026.1610028",
     pubtype:["Journal Article"], errata:[],
-    title:"Deutsche Erwachsene: höheres Impfwissen korreliert mit Impfbereitschaft",
-    sum:"Online-Befragung von 402 Erwachsenen in Deutschland zur Impfkompetenz, Vaccine Hesitancy und deren Assoziationen mit Impfabsicht sowie soziodemografischen Faktoren.",
-    result:"Mittlere bis hohe Impfkompetenz. Höheres Impfwissen (Wissensquiz ≥7 vs. &lt;7) assoziiert mit höherer Impfabsicht (aOR pro Quiz-Punkt 1,42, 95%-KI: 1,30–1,55) und höherer Impfquote (aOR 1,48). Frühere Impfverweigerung mit niedriger aktueller Absicht (4,4 vs. 6,4 auf Skala). Jüngere und nicht-deutsche Muttersprachler mit niedrigerer Kompetenz.",
-    transfer:"Deutschland; nicht-repräsentative Online-Stichprobe, aber nationale Daten"
+    title:"Äthiopien: 15,3 % ungeimpfte Kinder – Risikofaktoren sind Hausgeburt und Armut",
+    sum:"Sekundäranalyse einer nationalen Kohortenstudie (PMA Ethiopia II, 2021–2023) zur Prävalenz und zu Faktoren im Zusammenhang mit Zero-Dose-Kindern (kein Impfstoff erhalten) mit Bayesscher Multilevel-Analyse.",
+    result:"Marginale Prävalenz von Zero-Dose (Bayessches Modell mit informativem Prior): 15,3 % (95%-KrI: 12,5–18,4 %), Truly-Zero-Dose 10,2 % (95%-KrI: 8,0–12,7 %). Hausgeburt (aOR 1,91), Nicht-Nutzung postpartaler Familienplanung (aOR 1,58), Mütteralter 15–24 Jahre (aOR 1,87), armer Haushaltswohlstand (aOR 1,97) assoziiert mit Zero-Dose.",
+    transfer:"Äthiopien, bevölkerungsbasierte Daten; Strukturen zu Zugang und Müttergesundheit unterscheiden sich von Deutschland."
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43085011",
-    author:"Croche-Santander B et al.", pubdate:"25.01.2027",
-    added:"25.11.2026", doi:"10.1016/j.vaccine.2026.129377",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Influenzaimpfung bei Kleinkindern: intranasal wirksamer als inaktiviert",
-    sum:"Multicenter-Fallkontrollstudie zur Effektivität der Influenzaimpfung gegen PCR-bestätigte Hospitalisierungen bei Kleinkindern in Andalusien während der driftigen A(H3N2) K-Saison 2025–26.",
-    result:"Gesamteffektivität 47,8 % (95%-KI: 34,0–61,5). Intranasal (LAIV): 73,5 % (60,7–86,2). Inaktiviert: 43,7 % (26,2–61,3). Bei &lt;24 Monaten Inaktiviert nur 37,2 %, bei ≥24 Monaten Intranasal 67,2 %. Keine Todesfälle.",
-    transfer:"Spanien, südeuropäisch; Laborkonfirmation mit Fallerfassung in Krankenhäusern"
+    journal:"J Infect", year:"2026", pmid:"43110262",
+    author:"Christensen J et al.", pubdate:"30.11.2026",
+    added:"30.11.2026", doi:"10.1016/j.jinf.2026.106906",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Pragmatic Clinical Trial"], errata:[],
+    title:"Hochdosis-Grippeimpfstoff bei Älteren: Größerer Schutz vor Hospitalisierung unabhängig von Impfzeit",
+    sum:"Sekundäranalyse der DANFLU-2-Studie zur Effektivität von Hochdosis- versus Standarddosis-Influenzaimpfstoff (inaktiviert) in Dänemark, 2022-2025, bei ≥65 Jahren; Prüfung von Unterschieden nach Tageszeit der Impfung.",
+    result:"Von 332.438 randomisierten Teilnehmern wurden 171.739 (51,7 %) vor Mittag und 160.690 (48,3 %) nach Mittag geimpft. Hochdosis- versus Standarddosis-Impfstoff blieb mit reduzierter Hospitalisierung assoziiert (Cardiorespiratory disease, Influenza, Herzinsuffizienz; alle p&gt;0,05 für Interaktion mit Tageszeit). Frühere Impfzeit war mit niedrigeren Hospitalisierungsraten assoziiert.",
+    transfer:"Dänische Routinedaten und pragmatische RCT; hochgradig übertragbar auf deutsches Versorgungssystem."
   },
   {
-    journal:"Int J Equity Health", year:"2026", pmid:"43206949",
-    author:"Agu IC et al.", pubdate:"29.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12939-026-03046-z",
+    journal:"Front Immunol", year:"2026", pmid:"43162556",
+    author:"Hiller S et al.", pubdate:"25.11.2026",
+    added:"10.12.2026", doi:"10.3389/fimmu.2026.1953370",
+    pubtype:["Journal Article", "Research Support, Non-U.S. Gov't"], errata:[],
+    title:"Malaria-Impfung: IgA-Antworten stärker bei Impfnaiven als bei vormals Exponierten",
+    sum:"Untersuchung der systemischen IgA-Antworten nach einer vollständig rekombinanten Malariaimpfung (MSP1-Protein mit GLA-SE-Adjuvans) bei Malaria-naiven und semimmunen Erwachsenen sowie in einer endemischen Kohorte.",
+    result:"Malaria-naive Personen zeigten robuste MSP1-spezifische IgA-Antworten (Höhepunkt 4 Wochen nach zweiter Dosis), während semimun exponierte Teilnehmer signifikant niedrigere IgA-Titer aufwiesen. IgA-angereicherte Präparate induzierten starke neutrophile antibody-dependent respiratory burst (ADRB) und verstärkte Monozyten-Phagozytose; die Größenordnung und funktionellen Eigenschaften wurden durch vorherige Malariaexposition moduliert.",
+    transfer:"Experimentelle Vakzin-Immunologie; Übertragbarkeit auf deutsche Versorgung begrenzt."
+  },
+  {
+    journal:"Vaccine", year:"2027", pmid:"43085010",
+    author:"Laura S et al.", pubdate:"25.01.2027",
+    added:"25.11.2026", doi:"10.1016/j.vaccine.2026.129305",
     pubtype:["Journal Article"], errata:[],
-    title:"Nigeria: reichere Haushalte haben 1,5-fach besseren Zugang zu Kinderimpfungen",
-    sum:"Querschnittstudie mit 1.734 Betreuungspersonen in sechs nigerianischen Bundesstaaten zur sozioökonomischen Ungleichheit beim Zugang zu Kinderimpfungen und Unterimpfung.",
-    result:"Sehr einfacher Zugang (reichstes Quintil 75,6 % vs. ärmstes 56,8 %). Erschwinglichkeit (reichstes 68 % vs. ärmstes 49,6 %). Unterimpfte Kinder: ärmste Quintile 26,0 % vs. reichste 14,6 %. Konzentrationsindizes bestätigen signifikante pro-reiche Ungleichheiten (p&lt;0,001) und Unterimpfung bei Armen (p=0,005).",
-    transfer:"Nigeria/LMIC; zeigt globale Muster von Zugangsungleichheit"
+    title:"MMR-Impfung unter Natalizumab bei MS: 11 Fälle ohne Nebenwirkungen trotz Lebendimpfstoff",
+    sum:"Fallserie von MS-Patienten unter Natalizumab (Immunsuppressivum), die mit Lebend-MMR-Impfstoff geimpft wurden, angesichts steigender Masernfälle in Italien; Nachverfolgung auf Sicherheit.",
+    result:"11 Patienten erhielten MMR-Impfung während Natalizumab-Therapie (3 zusätzlich VZV-Impfstoff). Keine Impfstoff-assoziierten Nebenwirkungen oder VZV-Infektionen beobachtet. Die Fallserie deutet auf Verträglichkeit hin, erfordert aber größere Kohorten zur Bestätigung.",
+    transfer:"Italien, spezialisierter Kontext (MS-Zentrum); Vorsicht bei Immunsuppression, keine breite Anwendbarkeit."
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43181781",
-    author:"Obeng MA et al.", pubdate:"23.09.2026",
-    added:"13.12.2026", doi:"10.1186/s12913-026-15678-6",
+    journal:"BMC Public Health", year:"2026", pmid:"43206819",
+    author:"Williams SA et al.", pubdate:"09.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12889-026-29324-7",
     pubtype:["Journal Article"], errata:[],
-    title:"Hepatitis-B-Impfquote bei Pflegekräften in Ghana nur 61 %, Post-Impf-Tests bei 15 %",
-    sum:"Querschnittstudie mit 625 Gesundheitsfachleuten in Krankenhäusern zur Impfquote, Compliance mit Post-Impf-Tests und Nadelstichverletzungen trotz bekannter Infektionsrisiken.",
-    result:"Vollständig geimpft (≥3 Dosen): 61,6 %. Post-Impf-Antikörper-Tests unter vollständig Geimpften: nur 15,2 %. Nadelstichverletzungen: 34,9 %. Kliniker häufiger betroffen (aOR 8,97, 95%-KI: 3,52–22,85) und besser informiert über Post-Impf-Tests (aOR 7,06).",
-    transfer:"Ghana, niedriges Einkommenssetting; weist auf globale Zugangshürden hin"
-  },
-  {
-    journal:"BMC Public Health", year:"2026", pmid:"43206847",
-    author:"Cruz A et al.", pubdate:"27.08.2026",
-    added:"17.12.2026", doi:"10.1186/s12889-026-29017-1",
-    pubtype:["Journal Article"], errata:[],
-    title:"Chilen: Impfzwang führt zu Compliance ohne Vertrauen bei selektiven Eltern",
-    sum:"Qualitative Studie mit 74 Eltern aus drei Regionen Chiles (Fokusgruppen, Interviews) zu Entscheidungsfaktoren bei Kinderimpfungen im Post-COVID-Kontext.",
-    result:"Sechs Schlüsselfaktoren identifiziert: (1) Expertise von Fachpersonen, (2) institutionelle Mandate, (3) soziale Einflüsse, (4) Informationsumgebung, (5) Erfahrung/Emotionen, (6) strukturelle Barrieren. Wichtige Erkenntnis: Compliance mit Pflichtimpfstoffen bedeutet nicht Vertrauen; selektive Eltern folgen pragmatisch Regeln, nicht aus voller Überzeugung. Keine Eltern lehnten alle Impfungen ab.",
-    transfer:"Chile, Lateinamerika; qualitatives Design zeigt universelle Spannungen zwischen Zwang und Vertrauen"
+    title:"HPV-Kampagne in Sierra Leone: 94,8 % Impfquote durch Ressourcen und Schulbewusstsein",
+    sum:"Bewertung einer nationalen Kampagne zur Mehralter-HPV-Impfung bei 11–18-jährigen Mädchen in Sierra Leone 2025 in 10 Distrikten; Erfassung von Impfquote, Wissen und Haltungen bei Betreuungspersonen.",
+    result:"Impfquote 94,8 % (2.097/2.213; 95%-KI: 93,2–96,1). Verbundenes Wissen bei Betreuungspersonen von geimpften Mädchen 61 %, 57,3 % erkannten Zervixkrebsprävention. Positive Haltung zur Impfung (Mittelwert-Haltungsscore 4,0/5,0). Unabhängig assoziiert mit Impfstatus: Post-Kampagnen-Haltungsscore (aOR 1,060; p&lt;0,001), Kampagnenbewusstsein (aOR 1,057; p=0,011), Schulbesuch des Mädchens (aOR 1,193; p&lt;0,001).",
+    transfer:"Westafrika, Kampagnen-Setting; Lektionen für aufsuchende Strategien übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2546,7 +2536,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},

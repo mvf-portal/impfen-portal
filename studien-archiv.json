@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43206819",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Williams SA et al.",
+  "pubdate": "09.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12889-026-29324-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Westafrika, Kampagnen-Setting; Lektionen für aufsuchende Strategien übertragbar.",
+  "title": "HPV-Kampagne in Sierra Leone: 94,8 % Impfquote durch Ressourcen und Schulbewusstsein",
+  "sum": "Bewertung einer nationalen Kampagne zur Mehralter-HPV-Impfung bei 11–18-jährigen Mädchen in Sierra Leone 2025 in 10 Distrikten; Erfassung von Impfquote, Wissen und Haltungen bei Betreuungspersonen.",
+  "result": "Impfquote 94,8 % (2.097/2.213; 95%-KI: 93,2–96,1). Verbundenes Wissen bei Betreuungspersonen von geimpften Mädchen 61 %, 57,3 % erkannten Zervixkrebsprävention. Positive Haltung zur Impfung (Mittelwert-Haltungsscore 4,0/5,0). Unabhängig assoziiert mit Impfstatus: Post-Kampagnen-Haltungsscore (aOR 1,060; p<0,001), Kampagnenbewusstsein (aOR 1,057; p=0,011), Schulbesuch des Mädchens (aOR 1,193; p<0,001).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43206376",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Redondo Margüello E et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1080/14760584.2026.2778212",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanische Gesundheitssystem-Perspektive mit Routinedaten; Annahmen zu Schwellwerten sind national unterschiedlich.",
+  "title": "RSV-Impfung bei Älteren in Spanien: Kosten-Nutzen-Analyse mit realen Effektivitätsdaten",
+  "sum": "Modellierung der Kosteneffektivität einer RSV-Impfung (RSVpreF) für Personen ≥75 Jahre in Spanien auf Grundlage von Daten zur echten Impfeffektivität aus Kaiser Permanente Southern California.",
+  "result": "Die Impfung könnte 68.159 Hospitalisierungen, 88.903 ambulante Fälle und 6.250 RSV-bedingte Todesfälle pro Kohorte verhindern, mit einem inkrementellen Kosteneffektivitätsverhältnis (ICER) von 21.655 €/QALY unterhalb der spanischen Schwelle von 27.000 €/QALY. Im explorativen Szenario mit Kardiorespirations-Nutzen sank der ICER auf 4.080 €/QALY.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43201148",
+  "journal": "Int J Public Health",
+  "year": "2026",
+  "author": "Yitayew YA et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/ijph.2026.1610028",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien, bevölkerungsbasierte Daten; Strukturen zu Zugang und Müttergesundheit unterscheiden sich von Deutschland.",
+  "title": "Äthiopien: 15,3 % ungeimpfte Kinder – Risikofaktoren sind Hausgeburt und Armut",
+  "sum": "Sekundäranalyse einer nationalen Kohortenstudie (PMA Ethiopia II, 2021–2023) zur Prävalenz und zu Faktoren im Zusammenhang mit Zero-Dose-Kindern (kein Impfstoff erhalten) mit Bayesscher Multilevel-Analyse.",
+  "result": "Marginale Prävalenz von Zero-Dose (Bayessches Modell mit informativem Prior): 15,3 % (95%-KrI: 12,5–18,4 %), Truly-Zero-Dose 10,2 % (95%-KrI: 8,0–12,7 %). Hausgeburt (aOR 1,91), Nicht-Nutzung postpartaler Familienplanung (aOR 1,58), Mütteralter 15–24 Jahre (aOR 1,87), armer Haushaltswohlstand (aOR 1,97) assoziiert mit Zero-Dose.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43162556",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Hiller S et al.",
+  "pubdate": "25.11.2026",
+  "added": "10.12.2026",
+  "doi": "10.3389/fimmu.2026.1953370",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Experimentelle Vakzin-Immunologie; Übertragbarkeit auf deutsche Versorgung begrenzt.",
+  "title": "Malaria-Impfung: IgA-Antworten stärker bei Impfnaiven als bei vormals Exponierten",
+  "sum": "Untersuchung der systemischen IgA-Antworten nach einer vollständig rekombinanten Malariaimpfung (MSP1-Protein mit GLA-SE-Adjuvans) bei Malaria-naiven und semimmunen Erwachsenen sowie in einer endemischen Kohorte.",
+  "result": "Malaria-naive Personen zeigten robuste MSP1-spezifische IgA-Antworten (Höhepunkt 4 Wochen nach zweiter Dosis), während semimun exponierte Teilnehmer signifikant niedrigere IgA-Titer aufwiesen. IgA-angereicherte Präparate induzierten starke neutrophile antibody-dependent respiratory burst (ADRB) und verstärkte Monozyten-Phagozytose; die Größenordnung und funktionellen Eigenschaften wurden durch vorherige Malariaexposition moduliert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43110262",
+  "journal": "J Infect",
+  "year": "2026",
+  "author": "Christensen J et al.",
+  "pubdate": "30.11.2026",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.jinf.2026.106906",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Pragmatic Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Dänische Routinedaten und pragmatische RCT; hochgradig übertragbar auf deutsches Versorgungssystem.",
+  "title": "Hochdosis-Grippeimpfstoff bei Älteren: Größerer Schutz vor Hospitalisierung unabhängig von Impfzeit",
+  "sum": "Sekundäranalyse der DANFLU-2-Studie zur Effektivität von Hochdosis- versus Standarddosis-Influenzaimpfstoff (inaktiviert) in Dänemark, 2022-2025, bei ≥65 Jahren; Prüfung von Unterschieden nach Tageszeit der Impfung.",
+  "result": "Von 332.438 randomisierten Teilnehmern wurden 171.739 (51,7 %) vor Mittag und 160.690 (48,3 %) nach Mittag geimpft. Hochdosis- versus Standarddosis-Impfstoff blieb mit reduzierter Hospitalisierung assoziiert (Cardiorespiratory disease, Influenza, Herzinsuffizienz; alle p>0,05 für Interaktion mit Tageszeit). Frühere Impfzeit war mit niedrigeren Hospitalisierungsraten assoziiert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43085010",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Laura S et al.",
+  "pubdate": "25.01.2027",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.vaccine.2026.129305",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, spezialisierter Kontext (MS-Zentrum); Vorsicht bei Immunsuppression, keine breite Anwendbarkeit.",
+  "title": "MMR-Impfung unter Natalizumab bei MS: 11 Fälle ohne Nebenwirkungen trotz Lebendimpfstoff",
+  "sum": "Fallserie von MS-Patienten unter Natalizumab (Immunsuppressivum), die mit Lebend-MMR-Impfstoff geimpft wurden, angesichts steigender Masernfälle in Italien; Nachverfolgung auf Sicherheit.",
+  "result": "11 Patienten erhielten MMR-Impfung während Natalizumab-Therapie (3 zusätzlich VZV-Impfstoff). Keine Impfstoff-assoziierten Nebenwirkungen oder VZV-Infektionen beobachtet. Die Fallserie deutet auf Verträglichkeit hin, erfordert aber größere Kohorten zur Bestätigung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43207615",
   "journal": "Euro Surveill",
   "year": "2026",
