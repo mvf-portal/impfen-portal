@@ -1,31 +1,30 @@
 {
  "hub": "Knowledge-Hub Impfen & Prävention",
  "domain": "impfen.m-vf.de",
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "stand": "terminiert",
- "titel": "MVF Impf-Newsletter 22.12.2026",
- "betreff": "Neueste Studien - Impfen und Praevention – 22. Dezember 2026",
- "anzahl": 6,
+ "titel": "MVF Impf-Newsletter 23.12.2026",
+ "betreff": "Neueste Studien - Impfen und Praevention – 23. Dezember 2026",
+ "anzahl": 5,
  "pmids": [
-  "43218799",
-  "43218417",
-  "43213917",
-  "43207225",
-  "43110949",
-  "43077782"
+  "43224605",
+  "43224284",
+  "43222496",
+  "43219928",
+  "43210833"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100754",
- "termin_utc": "2026-12-22T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100779",
+ "termin_utc": "2026-12-23T09:00:00+00:00",
  "empfaenger": 27,
- "listengroesse": 5846,
+ "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
   "bekannt": 117,
-  "pool": 46,
-  "gewaehlt": 6,
-  "neu": 6
+  "pool": 45,
+  "gewaehlt": 5,
+  "neu": 5
  },
  "rubriken": {
   "news": "002f1fd3a08345be",

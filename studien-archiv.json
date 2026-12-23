@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43224605",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Burdet C et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1080/14760584.2026.2778176",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, europäisches Versicherungssystem, klinische Daten zur lokalen Serotyp-Epidemiologie.",
+  "title": "Pneumokokken-Serotypen bei hospitalisierten Erwachsenen in Frankreich",
+  "sum": "Prospektive Kohortenstudie bei 866 erwachsenen Patienten mit ambulant erworbener Pneumonie in Frankreich; Serotypidentifizierung durch Urinarantigen-Nachweisassays.",
+  "result": "Pneumokokken-Pneumonie trat in 20,1 % (174/866) der Fälle auf; PCV20 deckte 75,3 % der Pneumokokken-Pneumonien ab, PPV23 ebenfalls 75,9 %; Sterblichkeit bei Pneumokokken-Pneumonie lag bei 3,1 % (5/160), Morbidität mit 20,7 % ICU-Aufnahmen war erheblich. Hochvalente Pneumokokken-Konjugatimpfstoffe würden Serotyp-Abdeckung deutlich erhöhen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224284",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Song JY et al.",
+  "pubdate": "03.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29058-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Asiatisches Versicherungssystem mit Routinedaten, Kohorteneffekte und Surveillance-Veränderungen nicht völlig ausgeschlossen.",
+  "title": "PCV13 und Pneumokokkenerkrankungen bei Erwachsenen in Südkorea",
+  "sum": "Versorgungsforschung mit Daten aus Südkoreas Nationaler Gesundheitsinformationsdatenbank (2010–2019) zur Auswirkung der PCV13-Einführung in das Kinderimpfprogramm 2014 auf Pneumokokkenerkrankungen bei Erwachsenen.",
+  "result": "Invasive Pneumokokkenerkrankung: Inzidenz stabil (IRR 1,26, KI 0,99–1,59), kein signifikanter Anstieg oder Rückgang nach PCV13-Einführung. Pneumonie: Inzidenz stieg signifikant (IRR 1,92, KI 1,51–2,42), Kosten stiegen von 3,1 auf 4,1 Mio. Korean Won pro Fall. Fallletalität: 14,9 % (invasiv), 3,0 % (Pneumonie).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222496",
+  "journal": "JMIR Public Health Surveill",
+  "year": "2026",
+  "author": "Zhang E et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/98501",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Instrumente (BeSD, psychosoziale Risikoscores) international validiert und übertragbar.",
+  "title": "Soziale Faktoren und Influenza-Impfquote bei älteren Menschen in Shanghai",
+  "sum": "Querschnittstudie mit 3.430 älteren Menschen (≥60 Jahre) in Shanghai zur Assoziation zwischen psychosozialen Risikofaktoren und Influenza-Impfbereitschaft mittels validiertem Fragebogen zu Verhaltens- und sozialen Determinanten (BeSD).",
+  "result": "Impfquote: 7,1 % (242/3.430). Alle fünf BeSD-Domänen waren positiv mit Impfung assoziiert (OR 1,76–4,92 pro Punktanstieg). Psychosoziale Risikoscores zeigten variable Assoziationen und waren empfindlich gegenüber Zentrumseffekten. BeSD-Faktoren waren robuster mit Impfverhalten verknüpft als breite Risikosummen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43219928",
+  "journal": "Prim Health Care Res Dev",
+  "year": "2026",
+  "author": "Çiçek E et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1017/S1463423626102242",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, aber strukturelle Barrieren (finanzielle Zugangsregelungen, kulturelle Faktoren) ähneln heterogenen deutschen Populationen.",
+  "title": "Elternliche Impfskepsis bei Rotavirus- und Meningokokken-Impfungen in der Türkei",
+  "sum": "Mixed-Methods-Studie (328 Eltern quantitativ, 55 qualitativ) zur Impfhesitanz gegenüber selbst bezahlten Rotavirus- und Meningokokken-Impfungen für Kinder unter fünf Jahren in der Türkei.",
+  "result": "53,4 % der Kinder erhielten keine Impfung. Hesitanzscores waren signifikant höher bei arbeitslosen Müttern, Eltern ungeimpfter Kinder und bei gemeldeten Impfnebenwirkungen. Fünf Barrieren-Themen: Naturimmunitäts-Überzeugung, Nebenwirkungsangst, finanzielle Hürden, Impfstoff-Misstrauen, sozio-kulturelle Einflüsse (familiäre/religiöse Überzeugungen). Absicht zur Impfung stieg bei höherer Aufklärung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43210833",
+  "journal": "Womens Health (Lond)",
+  "year": "2026",
+  "author": "Ruiz-Ramos S et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/17455057261466294",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, europäisches System, Ergebnis zur Zielgruppenspezifik auf deutsche Versorgung übertragbar.",
+  "title": "HPV-Impfung und Bildungsintervention bei transgender Frauen in Spanien",
+  "sum": "Quasi-experimentelle Vorher-Nachher-Studie mit Bildungsintervention bei transgender Frauen und Mädchen (14–30 Jahre) zur HPV-Impfquote, Wissen und Impfbereitschaft (Januar 2023 – Dezember 2024).",
+  "result": "HPV-Impfquote stieg von 7 % auf 22 % (p=0,001). Bewusstsein und Wissen stiegen signifikant (p=0,001). Absicht zur Impfung stieg von 25,3 % auf 64,6 % (p=0,001). Teilnehmer mit Impfabsicht hatten höhere Wissenswerte (p<0,001) und Bewusstsein. Intervention korrigierte Mythen über HPV-Risiko bei transgender Frauen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43218799",
   "journal": "Expert Rev Vaccines",
   "year": "2026",

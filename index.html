@@ -2455,83 +2455,73 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:23 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Expert Rev Vaccines", year:"2026", pmid:"43218799",
-    author:"Yang J et al.", pubdate:"20.12.2026",
-    added:"20.12.2026", doi:"10.1080/14760584.2026.2781717",
-    pubtype:["Journal Article"], errata:[],
-    title:"Influenza-Impfeffektivität in Chongqing: Moderate Schutzwirkung mit Unterschieden nach Virustyp",
-    sum:"Bewertung der Impfeffektivität gegen medizinisch behandelte Influenza in zwei Saisons mit 5939 Teilnehmern mittels Test-Negativ-Design.",
-    result:"Gesamte adjustierte Impfeffektivität 35,7 % (95%-KI 23,8–45,7 %), gegen A(H1N1) 50,5 % (95%-KI 37,9–60,6 %), gegen B(Victoria) 51,9 % (95%-KI 36,1–63,8 %), gegen A(H3N2) nicht signifikant 4,6 % (95%-KI −18,9–23,4 %). Höchster Schutz 90–180 Tage nach Impfung.",
-    transfer:"China; vergleichbar mit anderen Ländern bei diagnostischer Testung und standardisierter Kasuserfassung."
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43224605",
+    author:"Burdet C et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1080/14760584.2026.2778176",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Pneumokokken-Serotypen bei hospitalisierten Erwachsenen in Frankreich",
+    sum:"Prospektive Kohortenstudie bei 866 erwachsenen Patienten mit ambulant erworbener Pneumonie in Frankreich; Serotypidentifizierung durch Urinarantigen-Nachweisassays.",
+    result:"Pneumokokken-Pneumonie trat in 20,1 % (174/866) der Fälle auf; PCV20 deckte 75,3 % der Pneumokokken-Pneumonien ab, PPV23 ebenfalls 75,9 %; Sterblichkeit bei Pneumokokken-Pneumonie lag bei 3,1 % (5/160), Morbidität mit 20,7 % ICU-Aufnahmen war erheblich. Hochvalente Pneumokokken-Konjugatimpfstoffe würden Serotyp-Abdeckung deutlich erhöhen.",
+    transfer:"Frankreich, europäisches Versicherungssystem, klinische Daten zur lokalen Serotyp-Epidemiologie."
   },
   {
-    journal:"Hum Vaccin Immunother", year:"2026", pmid:"43207225",
-    author:"Elias EH et al.", pubdate:"17.12.2026",
-    added:"18.12.2026", doi:"10.1080/21645515.2026.2769708",
+    journal:"JMIR Public Health Surveill", year:"2026", pmid:"43222496",
+    author:"Zhang E et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/98501",
     pubtype:["Journal Article"], errata:[],
-    title:"Impfbereitschaft von Eltern wird durch Gespräche mit Fachpersonen außerhalb der Praxis beeinflusst",
-    sum:"Online-Befragung von 1.315 US-Eltern zu Einfluss informeller Gespräche mit Gesundheitsfachpersonen auf Impfbereitschaft ihrer Kinder (Altersgruppe 9–12 Jahre), 2025.",
-    result:"42 % (n=551) der Eltern berichteten informelle Kommunikation mit Fachpersonen. 25 % erhöhte Impfbereitschaft danach, 12 % verminderte. Positive Informationen führten zu 38 % erhöhter Willingness (vs. 11 % bei neutralen; p&lt;0,01). Negative Informationen bei 11 % erhalten: 58 % zeigten verminderte Willingness (vs. 16 %; p&lt;0,01).",
-    transfer:"USA; aussagekräftig für Multiplikator-Effekte, aber US-Strukturen ohne Kassensystem."
+    title:"Soziale Faktoren und Influenza-Impfquote bei älteren Menschen in Shanghai",
+    sum:"Querschnittstudie mit 3.430 älteren Menschen (≥60 Jahre) in Shanghai zur Assoziation zwischen psychosozialen Risikofaktoren und Influenza-Impfbereitschaft mittels validiertem Fragebogen zu Verhaltens- und sozialen Determinanten (BeSD).",
+    result:"Impfquote: 7,1 % (242/3.430). Alle fünf BeSD-Domänen waren positiv mit Impfung assoziiert (OR 1,76–4,92 pro Punktanstieg). Psychosoziale Risikoscores zeigten variable Assoziationen und waren empfindlich gegenüber Zentrumseffekten. BeSD-Faktoren waren robuster mit Impfverhalten verknüpft als breite Risikosummen.",
+    transfer:"China, aber Instrumente (BeSD, psychosoziale Risikoscores) international validiert und übertragbar."
   },
   {
-    journal:"Front Immunol", year:"2026", pmid:"43213917",
-    author:"Yuan Q et al.", pubdate:"04.12.2026",
-    added:"19.12.2026", doi:"10.3389/fimmu.2026.1985148",
+    journal:"Prim Health Care Res Dev", year:"2026", pmid:"43219928",
+    author:"Çiçek E et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1017/S1463423626102242",
     pubtype:["Journal Article"], errata:[],
-    title:"Rotavirus-Impfquote in Peking: Co-Administration steigert Nutzung, Missed Opportunities bleiben hoch",
-    sum:"Retrospektive Kohortenstudie mit 1.072.588 Neugeborenen (2019–2024) zur Analyse von Muster, Missed Opportunities und Faktoren der Rotavirus-Vakzin-Co-Administration.",
-    result:"Von 349.831 RV5-Empfängern erhielten 51,8 % co-administriert. Trotz steigender Erst-Dosis-Quote: 56 % der neuesten Kohorte (Q2 2024) erlebten noch Missed Opportunities, 52 % ungeimpft. Co-Administration stark assoziiert mit RV5-Impfung (adjustierte OR 5,77, 95%-KI 5,67–5,86). Schätzung: 58.681 potenziell vermeidbare Besuche im 6–12-Wochen-Fenster.",
-    transfer:"China; Datengrundlage aus nominales Impfregister; Missed-Opportunities-Konzept übertragbar auf Impfpraxis."
+    title:"Elternliche Impfskepsis bei Rotavirus- und Meningokokken-Impfungen in der Türkei",
+    sum:"Mixed-Methods-Studie (328 Eltern quantitativ, 55 qualitativ) zur Impfhesitanz gegenüber selbst bezahlten Rotavirus- und Meningokokken-Impfungen für Kinder unter fünf Jahren in der Türkei.",
+    result:"53,4 % der Kinder erhielten keine Impfung. Hesitanzscores waren signifikant höher bei arbeitslosen Müttern, Eltern ungeimpfter Kinder und bei gemeldeten Impfnebenwirkungen. Fünf Barrieren-Themen: Naturimmunitäts-Überzeugung, Nebenwirkungsangst, finanzielle Hürden, Impfstoff-Misstrauen, sozio-kulturelle Einflüsse (familiäre/religiöse Überzeugungen). Absicht zur Impfung stieg bei höherer Aufklärung.",
+    transfer:"Türkei, aber strukturelle Barrieren (finanzielle Zugangsregelungen, kulturelle Faktoren) ähneln heterogenen deutschen Populationen."
   },
   {
-    journal:"Vaccine", year:"2027", pmid:"43110949",
-    author:"Coulaud PJ et al.", pubdate:"25.01.2027",
-    added:"30.11.2026", doi:"10.1016/j.vaccine.2026.129390",
+    journal:"Womens Health (Lond)", year:"2026", pmid:"43210833",
+    author:"Ruiz-Ramos S et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1177/17455057261466294",
     pubtype:["Journal Article"], errata:[],
-    title:"COVID-19-Impfhaltung beeinflusst allgemeine Impfbereitschaft bei jungen Erwachsenen",
-    sum:"Online-Querschnittsbefragung von 2.129 Kanadiern und 2.063 Franzosen (Alter 18–29) zu wechselseitiger Assoziation zwischen COVID-19- und allgemeiner Impfunterstützung, Juli–Dezember 2021.",
-    result:"Kanadier höhere Unterstützung für beide Impftypen als Franzosen. In beiden Ländern: höhere Unterstützung für allgemeine Impfung als COVID-19-Impfung. Wechselseitige Assoziation: allgemeine Impfunterstützung mit COVID-19-Unterstützung assoziiert; reziprok COVID-19-Unterstützung mit allgemeiner Unterstützung, aber schwächer. Ländereffekt signifikant (p-Wert nicht ausdrücklich genannt, aber deutlich in multivariater Analyse).",
-    transfer:"Kanada, Frankreich; europäisches und nordamerikanisches System, bedingt übertragbar für Momentum-Effekte."
+    title:"HPV-Impfung und Bildungsintervention bei transgender Frauen in Spanien",
+    sum:"Quasi-experimentelle Vorher-Nachher-Studie mit Bildungsintervention bei transgender Frauen und Mädchen (14–30 Jahre) zur HPV-Impfquote, Wissen und Impfbereitschaft (Januar 2023 – Dezember 2024).",
+    result:"HPV-Impfquote stieg von 7 % auf 22 % (p=0,001). Bewusstsein und Wissen stiegen signifikant (p=0,001). Absicht zur Impfung stieg von 25,3 % auf 64,6 % (p=0,001). Teilnehmer mit Impfabsicht hatten höhere Wissenswerte (p&lt;0,001) und Bewusstsein. Intervention korrigierte Mythen über HPV-Risiko bei transgender Frauen.",
+    transfer:"Spanien, europäisches System, Ergebnis zur Zielgruppenspezifik auf deutsche Versorgung übertragbar."
   },
   {
-    journal:"J Infect Public Health", year:"2026", pmid:"43077782",
-    author:"Rindi LV et al.", pubdate:"19.11.2026",
-    added:"24.11.2026", doi:"10.1016/j.jiph.2026.103420",
+    journal:"BMC Public Health", year:"2026", pmid:"43224284",
+    author:"Song JY et al.", pubdate:"03.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12889-026-29058-6",
     pubtype:["Journal Article"], errata:[],
-    title:"Hepatitis-B-Impfquoten nach Jahrgängen in Italien: Langzeitschutz trotz sinkender Antikörper",
-    sum:"Vergleichende Seroprävalenzanalyse von Anti-HBs-Titern in drei Altersgruppen, die unterschiedliche Impfpolitiken (pre-, adoleszent, universal) abbilden, mit 38.049 Teilnehmern über 2019–2024.",
-    result:"Anti-HBs ≥10 IU/L bei Gruppe A (pre-Impfpolitik) 14,07 %, Gruppe B (Jugendimpfung ab 1979) 76,89 %, Gruppe C (universelle Säuglingsimpfung ab 1991) 55,94 %. Mediane Anti-HBs-Titer in Gruppe B signifikant höher als Gruppe C (74,7 vs. 14,5; p&lt;0,001). Gruppe B hatte höhere odds für Schutz (OR 2,62, 95%-KI 2,37–2,89).",
-    transfer:"Italien, europäischer Sozialversicherungskontext, vergleichbare Impfkalender mit Deutschland."
-  },
-  {
-    journal:"BMC Public Health", year:"2026", pmid:"43218417",
-    author:"Obray AM et al.", pubdate:"01.10.2026",
-    added:"20.12.2026", doi:"10.1186/s12889-026-29627-9",
-    pubtype:["Journal Article"], errata:[],
-    title:"HPV-Impfskepsis und Vertrauen bei Tonganern: Generationelle Unterschiede und kulturelle Barrieren",
-    sum:"Qualitative Pilot-Fokusgruppen-Studie mit 19 Tonganer Erwachsenen zu Impf- und HPV-Impf-Wahrnehmung, durchgeführt in Utah Februar–März 2024.",
-    result:"78,9 % (n=15) unwissend über HPV-Impfung und ihre Präventivrolle. Generationale Unterschiede: unter 55 Jahren vertrauten primär auf soziale Medien, 56–65+ Jahren auf Fachpersonen. Auf Familienebene: Tonganische Frauen als primäre Gesundheitsentscheidungsträger. Systemische Lücken: mangelnde kulturell-sprachlich angepasste Informationen, unterrepräsentierte Tonganer unter Fachpersonen.",
-    transfer:"USA, Pacific Islander; Mechanismen der Hesitancy in marginalisierten Gemeinschaften erkennbar, aber US-spezifische Kontexte."
+    title:"PCV13 und Pneumokokkenerkrankungen bei Erwachsenen in Südkorea",
+    sum:"Versorgungsforschung mit Daten aus Südkoreas Nationaler Gesundheitsinformationsdatenbank (2010–2019) zur Auswirkung der PCV13-Einführung in das Kinderimpfprogramm 2014 auf Pneumokokkenerkrankungen bei Erwachsenen.",
+    result:"Invasive Pneumokokkenerkrankung: Inzidenz stabil (IRR 1,26, KI 0,99–1,59), kein signifikanter Anstieg oder Rückgang nach PCV13-Einführung. Pneumonie: Inzidenz stieg signifikant (IRR 1,92, KI 1,51–2,42), Kosten stiegen von 3,1 auf 4,1 Mio. Korean Won pro Fall. Fallletalität: 14,9 % (invasiv), 3,0 % (Pneumonie).",
+    transfer:"Asiatisches Versicherungssystem mit Routinedaten, Kohorteneffekte und Surveillance-Veränderungen nicht völlig ausgeschlossen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;
@@ -2541,7 +2531,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
@@ -2551,8 +2541,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"Neues Referenzgenom des Menschen für Diagnostik und Forschung", datum:"2026-12-22", url:"http://idw-online.de/de/news883156", quelle:"idw"},
   {titel:"Gesundheitsreform nur mit Diagnostik", datum:"2026-12-18", url:"http://idw-online.de/de/news883043", quelle:"idw"},
-  {titel:"Immune cells treated with mRNA produce antibodies against TBE virus", datum:"2026-12-17", url:"http://idw-online.de/de/news882961", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
