@@ -2455,7 +2455,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2467,6 +2467,16 @@ const STUDIES = [
     sum:"Prospektive Kohortenstudie bei 866 erwachsenen Patienten mit ambulant erworbener Pneumonie in Frankreich; Serotypidentifizierung durch Urinarantigen-Nachweisassays.",
     result:"Pneumokokken-Pneumonie trat in 20,1 % (174/866) der Fälle auf; PCV20 deckte 75,3 % der Pneumokokken-Pneumonien ab, PPV23 ebenfalls 75,9 %; Sterblichkeit bei Pneumokokken-Pneumonie lag bei 3,1 % (5/160), Morbidität mit 20,7 % ICU-Aufnahmen war erheblich. Hochvalente Pneumokokken-Konjugatimpfstoffe würden Serotyp-Abdeckung deutlich erhöhen.",
     transfer:"Frankreich, europäisches Versicherungssystem, klinische Daten zur lokalen Serotyp-Epidemiologie."
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43224284",
+    author:"Song JY et al.", pubdate:"03.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12889-026-29058-6",
+    pubtype:["Journal Article"], errata:[],
+    title:"PCV13 und Pneumokokkenerkrankungen bei Erwachsenen in Südkorea",
+    sum:"Versorgungsforschung mit Daten aus Südkoreas Nationaler Gesundheitsinformationsdatenbank (2010–2019) zur Auswirkung der PCV13-Einführung in das Kinderimpfprogramm 2014 auf Pneumokokkenerkrankungen bei Erwachsenen.",
+    result:"Invasive Pneumokokkenerkrankung: Inzidenz stabil (IRR 1,26, KI 0,99–1,59), kein signifikanter Anstieg oder Rückgang nach PCV13-Einführung. Pneumonie: Inzidenz stieg signifikant (IRR 1,92, KI 1,51–2,42), Kosten stiegen von 3,1 auf 4,1 Mio. Korean Won pro Fall. Fallletalität: 14,9 % (invasiv), 3,0 % (Pneumonie).",
+    transfer:"Asiatisches Versicherungssystem mit Routinedaten, Kohorteneffekte und Surveillance-Veränderungen nicht völlig ausgeschlossen."
   },
   {
     journal:"JMIR Public Health Surveill", year:"2026", pmid:"43222496",
@@ -2499,14 +2509,14 @@ const STUDIES = [
     transfer:"Spanien, europäisches System, Ergebnis zur Zielgruppenspezifik auf deutsche Versorgung übertragbar."
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43224284",
-    author:"Song JY et al.", pubdate:"03.10.2026",
-    added:"21.12.2026", doi:"10.1186/s12889-026-29058-6",
+    journal:"Hum Vaccin Immunother", year:"2026", pmid:"43225063",
+    author:"Kjær TT et al.", pubdate:"22.12.2026",
+    added:"22.12.2026", doi:"10.1080/21645515.2026.2780447",
     pubtype:["Journal Article"], errata:[],
-    title:"PCV13 und Pneumokokkenerkrankungen bei Erwachsenen in Südkorea",
-    sum:"Versorgungsforschung mit Daten aus Südkoreas Nationaler Gesundheitsinformationsdatenbank (2010–2019) zur Auswirkung der PCV13-Einführung in das Kinderimpfprogramm 2014 auf Pneumokokkenerkrankungen bei Erwachsenen.",
-    result:"Invasive Pneumokokkenerkrankung: Inzidenz stabil (IRR 1,26, KI 0,99–1,59), kein signifikanter Anstieg oder Rückgang nach PCV13-Einführung. Pneumonie: Inzidenz stieg signifikant (IRR 1,92, KI 1,51–2,42), Kosten stiegen von 3,1 auf 4,1 Mio. Korean Won pro Fall. Fallletalität: 14,9 % (invasiv), 3,0 % (Pneumonie).",
-    transfer:"Asiatisches Versicherungssystem mit Routinedaten, Kohorteneffekte und Surveillance-Veränderungen nicht völlig ausgeschlossen."
+    title:"Zellbasierter Influenza-Impfstoff spart Kosten in vier Ländern",
+    sum:"Modellierungsstudie zur Kosteneffektivität eines zellbasierten Influenza-Impfstoffs gegenüber Ei-basierten Impfstoffen in nordischen Ländern mit Alltagsbedingungen und nationalem Impfkalender.",
+    result:"Der zellbasierte Impfstoff (TIVc) ersparte Gesundheitssystemen 5,3–17,5 Mio. Euro pro Land und erhöhte qualitätsadjustierte Lebensjahre um 232–705; TIVc war kosteneffektiv über alle Altersgruppen (6 Monate–64 Jahre), mit größtem Nutzen bei Risikogruppen; Sensitivitätsanalysen bestätigten Robustheit der Ergebnisse.",
+    transfer:"Nordische Länder mit Versicherungssystemen vergleichbar zu Deutschland, aber mit Impfregistern—Quotendaten präziser."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2521,7 +2531,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-1
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "22.12.2026";
+const ZUL_STAND = "23.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;
