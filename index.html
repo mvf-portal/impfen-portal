@@ -2463,18 +2463,28 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "24. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Open", year:"2026", pmid:"43228417",
-    author:"Rahmatian S et al.", pubdate:"21.12.2026",
-    added:"22.12.2026", doi:"10.1136/bmjopen-2026-126260",
+    journal:"JAMA Health Forum", year:"2026", pmid:"43231493",
+    author:"Benzaken CL et al.", pubdate:"04.12.2026",
+    added:"23.12.2026", doi:"10.1001/jamahealthforum.2026.4846",
     pubtype:["Journal Article"], errata:[],
-    title:"Impfausgaben ohne linearen Effekt: Höhere Mittel, mehr Zero-Dose-Fälle",
-    sum:"Panelstudie von 52 Mitteleinkommensländern (2006–2023) zur Assoziation zwischen staatlichen Gesundheitsausgaben, Impfbudgets und Zero-Dose-Prävalenz (DTP1-Quote unter 95%).",
-    result:"Höhere Pro-Kopf-Routineimpfausgaben waren mit höherer Zero-Dose-Prävalenz assoziiert (β=3,56, 95% KI 3,07–4,06; p&lt;0,001) und niedrigerer DTP3-Abdeckung (β=−6,71, 95% KI −7,18 bis −6,23; p&lt;0,001). Ein höherer Regierungsanteil an Gesamt-Gesundheitsausgaben war mit niedrigerer Zero-Dose-Prävalenz verbunden (β=−0,052, p=0,044). Granger-Tests zeigten, dass höhere Zero-Dose-Prävalenz nachfolgend erhöhte Ausgaben vorhersagte, nicht umgekehrt.",
-    transfer:"Globale Daten, schlussfolgert reaktive statt proaktive Finanzierung"
+    title:"Religiöse Impfbefreiungen abgeschafft: Masernquoten stiegen um 7,7 Prozentpunkte",
+    sum:"Unterbrochene Zeitreihenanalyse in Connecticut und sechs Vergleichsstaaten (2012–2025) zur Auswirkung der Abschaffung religiöser Impfbefreiungen im Jahr 2021 auf Schuleingangsimpfquoten.",
+    result:"In Connecticut stiegen die Masernimpfquoten (MMR) nach Abschaffung der religiösen Ausnahmen um durchschnittlich 0,98 Prozentpunkte pro Jahr (von vorherig -0,19). Bei der Abschlussmessung 2024–2025 erreichte Connecticut 98,2% MMR-Quote, 7,68 Prozentpunkte über Vergleichsstaaten. Kumulativ wurden etwa 2579 zusätzliche Kindergartenkinder gegen Masern geimpft. Gewinne traten in öffentlichen und privaten Schulen auf, auch in Bezirken mit hoher Religiosität.",
+    transfer:"USA, aber Regelwerk und Effekt auf Versorgung sind universell relevant"
+  },
+  {
+    journal:"JAMA Netw Open", year:"2026", pmid:"43231485",
+    author:"Berenson AB et al.", pubdate:"01.12.2026",
+    added:"23.12.2026", doi:"10.1001/jamanetworkopen.2026.50249",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Equivalence Trial"], errata:[],
+    title:"HPV-Impfung: Zwei Dosen nicht unterlegen gegenüber drei bei jungen Frauen",
+    sum:"Randomisierte Nichtnferioritätsstudie bei US-amerikanischen Frauen (15–26 Jahre) mit 2-Dosis- versus 3-Dosis-Schema der 9vHPV-Impfung; Primärzielkriterium war Serokonversion sechs Monate nach letzter Dosis.",
+    result:"438 Frauen wurden randomisiert (217 Zwei-Dosis, 221 Drei-Dosis). Serokonversion war bei der 2-Dosis-Gruppe noninferior, Mindestdifferenz −0,82 Prozentpunkte für HPV-Typ 18. Von 9 HPV-Typen zeigten 8 (88,9%) noninferior GMT-Verhältnisse; nur HPV-45 (Ratio 0,64) verfehlte Noninferiorität. Die Ergebnisse deuten darauf hin, dass ein 2-Dosis-Schema ausreichenden Schutz bieten könnte, obwohl das minimale Schutzniveau unbekannt ist.",
+    transfer:"USA-Studie, aber Schema und Immunogenität gelten universal"
   },
   {
     journal:"Ups J Med Sci", year:"2026", pmid:"43230290",
@@ -2487,14 +2497,14 @@ const STUDIES = [
     transfer:"Schweden, vergleichbares Versicherungssystem, Routinedaten und Kohortenverfolgung"
   },
   {
-    journal:"JAMA Health Forum", year:"2026", pmid:"43231493",
-    author:"Benzaken CL et al.", pubdate:"04.12.2026",
-    added:"23.12.2026", doi:"10.1001/jamahealthforum.2026.4846",
+    journal:"BMJ Open", year:"2026", pmid:"43228417",
+    author:"Rahmatian S et al.", pubdate:"21.12.2026",
+    added:"22.12.2026", doi:"10.1136/bmjopen-2026-126260",
     pubtype:["Journal Article"], errata:[],
-    title:"Religiöse Impfbefreiungen abgeschafft: Masernquoten stiegen um 7,7 Prozentpunkte",
-    sum:"Unterbrochene Zeitreihenanalyse in Connecticut und sechs Vergleichsstaaten (2012–2025) zur Auswirkung der Abschaffung religiöser Impfbefreiungen im Jahr 2021 auf Schuleingangsimpfquoten.",
-    result:"In Connecticut stiegen die Masernimpfquoten (MMR) nach Abschaffung der religiösen Ausnahmen um durchschnittlich 0,98 Prozentpunkte pro Jahr (von vorherig -0,19). Bei der Abschlussmessung 2024–2025 erreichte Connecticut 98,2% MMR-Quote, 7,68 Prozentpunkte über Vergleichsstaaten. Kumulativ wurden etwa 2579 zusätzliche Kindergartenkinder gegen Masern geimpft. Gewinne traten in öffentlichen und privaten Schulen auf, auch in Bezirken mit hoher Religiosität.",
-    transfer:"USA, aber Regelwerk und Effekt auf Versorgung sind universell relevant"
+    title:"Impfausgaben ohne linearen Effekt: Höhere Mittel, mehr Zero-Dose-Fälle",
+    sum:"Panelstudie von 52 Mitteleinkommensländern (2006–2023) zur Assoziation zwischen staatlichen Gesundheitsausgaben, Impfbudgets und Zero-Dose-Prävalenz (DTP1-Quote unter 95%).",
+    result:"Höhere Pro-Kopf-Routineimpfausgaben waren mit höherer Zero-Dose-Prävalenz assoziiert (β=3,56, 95% KI 3,07–4,06; p&lt;0,001) und niedrigerer DTP3-Abdeckung (β=−6,71, 95% KI −7,18 bis −6,23; p&lt;0,001). Ein höherer Regierungsanteil an Gesamt-Gesundheitsausgaben war mit niedrigerer Zero-Dose-Prävalenz verbunden (β=−0,052, p=0,044). Granger-Tests zeigten, dass höhere Zero-Dose-Prävalenz nachfolgend erhöhte Ausgaben vorhersagte, nicht umgekehrt.",
+    transfer:"Globale Daten, schlussfolgert reaktive statt proaktive Finanzierung"
   },
   {
     journal:"Front Immunol", year:"2026", pmid:"43213874",
@@ -2507,29 +2517,29 @@ const STUDIES = [
     transfer:"China, aber Timing-Effekte und Durchbruchfälle sind für deutsche Surveillance relevant"
   },
   {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43231485",
-    author:"Berenson AB et al.", pubdate:"01.12.2026",
-    added:"23.12.2026", doi:"10.1001/jamanetworkopen.2026.50249",
-    pubtype:["Journal Article", "Randomized Controlled Trial", "Equivalence Trial"], errata:[],
-    title:"HPV-Impfung: Zwei Dosen nicht unterlegen gegenüber drei bei jungen Frauen",
-    sum:"Randomisierte Nichtnferioritätsstudie bei US-amerikanischen Frauen (15–26 Jahre) mit 2-Dosis- versus 3-Dosis-Schema der 9vHPV-Impfung; Primärzielkriterium war Serokonversion sechs Monate nach letzter Dosis.",
-    result:"438 Frauen wurden randomisiert (217 Zwei-Dosis, 221 Drei-Dosis). Serokonversion war bei der 2-Dosis-Gruppe noninferior, Mindestdifferenz −0,82 Prozentpunkte für HPV-Typ 18. Von 9 HPV-Typen zeigten 8 (88,9%) noninferior GMT-Verhältnisse; nur HPV-45 (Ratio 0,64) verfehlte Noninferiorität. Die Ergebnisse deuten darauf hin, dass ein 2-Dosis-Schema ausreichenden Schutz bieten könnte, obwohl das minimale Schutzniveau unbekannt ist.",
-    transfer:"USA-Studie, aber Schema und Immunogenität gelten universal"
+    journal:"BMC Infect Dis", year:"2026", pmid:"43218404",
+    author:"Xu H et al.", pubdate:"30.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12879-026-14553-3",
+    pubtype:["Journal Article"], errata:[],
+    title:"Influenza-Impfquoten bei chronisch Kranken in China: Welche Faktoren erhöhen die Compliance?",
+    sum:"Querschnittsstudie mit 547 Patienten mit chronischen Erkrankungen in China; es wurde untersucht, welche Faktoren mit der jährlichen Influenza-Impfung assoziiert sind.",
+    result:"Nur 19,6 % der Patienten erhielten eine jährliche Influenza-Impfung. Positive Faktoren waren: höheres Jahreseinkommen (≥150.000 Yuan, OR 6,62), ärztliche Empfehlung (OR 4,22) und besseres Impfwissen (OR 2,47). Trotz etablierter Arzt-Patient-Beziehung ist die Compliance deutlich suboptimal.",
+    transfer:"China, Routinedaten; vergleichbar für Länder ohne Impfregister"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "22.12.2026";
+const RADAR_STAND = "24.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2026-12-31", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-01-08"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "23.12.2026";
+const ZUL_STAND = "24.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;

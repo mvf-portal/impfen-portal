@@ -75,6 +75,24 @@
   "aufgenommen": "2026-12-24"
  },
  {
+  "pmid": "43218404",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Xu H et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12879-026-14553-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Routinedaten; vergleichbar für Länder ohne Impfregister",
+  "title": "Influenza-Impfquoten bei chronisch Kranken in China: Welche Faktoren erhöhen die Compliance?",
+  "sum": "Querschnittsstudie mit 547 Patienten mit chronischen Erkrankungen in China; es wurde untersucht, welche Faktoren mit der jährlichen Influenza-Impfung assoziiert sind.",
+  "result": "Nur 19,6 % der Patienten erhielten eine jährliche Influenza-Impfung. Positive Faktoren waren: höheres Jahreseinkommen (≥150.000 Yuan, OR 6,62), ärztliche Empfehlung (OR 4,22) und besseres Impfwissen (OR 2,47). Trotz etablierter Arzt-Patient-Beziehung ist die Compliance deutlich suboptimal.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43213874",
   "journal": "Front Immunol",
   "year": "2026",
