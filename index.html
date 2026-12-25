@@ -2463,19 +2463,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "25. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Expert Rev Vaccines", year:"2026", pmid:"43235812",
-    author:"Markowitz LE et al.", pubdate:"23.12.2026",
-    added:"24.12.2026", doi:"10.1080/14760584.2026.2764387",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"HPV-Impfung USA: 20 Jahre Programmentwicklung und Infektionsrückgang",
-    sum:"Rückblick auf das US-HPV-Impfprogramm seit 2006: Impfpolitik-Evolution, Abdeckung, Sicherheit und Auswirkungen auf Infektionsraten und Krebsvorstufen.",
-    result:"Seit 2006 Ausweitung auf Mädchen (2006) und Jungen (2011). Impfquoten stiegen graduell über 14 Jahre, plateauten dann während COVID-19. Post-Licensure-Daten zeigen 80–90 % Reduktion vakzintyp-spezifischer Infektionen und Zervixpräkanzerosen bei jungen Frauen; erste Belege für Zervixkrebsrückgang.",
-    transfer:"USA-System; Sicherheitsdaten übertragbar, Programm-Modell unterscheidet sich von Deutschland"
-  },
   {
     journal:"Adv Respir Med", year:"2026", pmid:"43237764",
     author:"Stavăr-Matei L et al.", pubdate:"18.12.2026",
@@ -2485,6 +2475,16 @@ const STUDIES = [
     sum:"Europäische Surveillance zeigte einen Rebound invasiver Pneumokokkenerkrankungen auf 6,8 pro 100.000 (2023), mit unterschiedlichen Serotyp-Mustern zwischen geimpften und ungeimpften Populationen.",
     result:"Nach Pandemie stieg IPD-Inzidenz von 2,7–2,8 pro 100.000 (2020–2021) auf 6,8 pro 100.000 (2023). Bei bekanntem Impfstatus traten etwa 71 % der erwachsenen IPD-Fälle bei Ungeimpften auf; Durchbrucherkrankungen bei Kindern wurden von Serotypen 3 und 19A dominiert. Höhervalente Konjugatimpfstoffe (PCV15, PCV20, PCV21) decken 47–80 % der adulten Erkrankungen ab.",
     transfer:"Europäische Surveillance; Impfstatus-Daten teilweise unvollständig, vergleichbar mit dt. Meldewesen"
+  },
+  {
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43235812",
+    author:"Markowitz LE et al.", pubdate:"23.12.2026",
+    added:"24.12.2026", doi:"10.1080/14760584.2026.2764387",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"HPV-Impfung USA: 20 Jahre Programmentwicklung und Infektionsrückgang",
+    sum:"Rückblick auf das US-HPV-Impfprogramm seit 2006: Impfpolitik-Evolution, Abdeckung, Sicherheit und Auswirkungen auf Infektionsraten und Krebsvorstufen.",
+    result:"Seit 2006 Ausweitung auf Mädchen (2006) und Jungen (2011). Impfquoten stiegen graduell über 14 Jahre, plateauten dann während COVID-19. Post-Licensure-Daten zeigen 80–90 % Reduktion vakzintyp-spezifischer Infektionen und Zervixpräkanzerosen bei jungen Frauen; erste Belege für Zervixkrebsrückgang.",
+    transfer:"USA-System; Sicherheitsdaten übertragbar, Programm-Modell unterscheidet sich von Deutschland"
   },
   {
     journal:"Zhonghua Liu Xing Bing Xue Za Zhi", year:"2026", pmid:"43235665",
@@ -2516,6 +2516,16 @@ const STUDIES = [
     result:"823 Patienten (76,7 % axicabtagene, 23,3 % lisocabtagene); Bridging-Dauer lisocabtagene länger (48,5 vs. 38,1 Tage), ICU-Aufnahmen seltener (2,1 % vs. 14,1 %), Tocilizumab-Einsatz (CRS-Proxy) 7,8 % vs. 48,3 %, 3-Monats-Rehospitalisierung 54,4 % vs. 78,1 %.",
     transfer:"Frankreich, Versicherungsdaten; ähnliches Versorgungssystem wie Deutschland"
   },
+  {
+    journal:"Front Immunol", year:"2026", pmid:"43236138",
+    author:"Feng G et al.", pubdate:"09.12.2026",
+    added:"24.12.2026", doi:"10.3389/fimmu.2026.1942611",
+    pubtype:["Journal Article", "Clinical Trial, Phase III", "Randomized Controlled Trial", "Equivalence Trial", "Multicenter Study", "Clinical Trial"], errata:[],
+    title:"Pneumokokken-Konjugatimpfstoff für Säuglinge erreicht Nichtunterlegenheitskriterien",
+    sum:"Vergleichende klinische Prüfung eines dualen Träger-PCV13-Impfstoffs mit Prevnar 13 bei 564 Säuglingen im Alter von 7–11 Monaten mit drei Dosen und Auffrischimpfung.",
+    result:"Bei 12 von 13 Serotypen wurden Nichtunterlegenheitskriterien nach der Primärserie erfüllt, bei allen 13 nach Auffrischimpfung. Lokale Reaktionen traten bei 12,91 % versus 8,74 % (p = 0,026) auf, schwerwiegende Nebenwirkungen wurden keine beobachtet. Die Immunogenität bleibt erhalten.",
+    transfer:"Vergleichbare Prüfbedingungen zu europäischen Zulassungsverfahren; Replikation in Zielalter für deutsche Impfkalender relevant."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2529,7 +2539,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "24.12.2026";
+const ZUL_STAND = "25.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;

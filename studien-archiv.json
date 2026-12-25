@@ -19,6 +19,29 @@
   "aufgenommen": "2026-12-25"
  },
  {
+  "pmid": "43236138",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Feng G et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fimmu.2026.1942611",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial, Phase III",
+   "Randomized Controlled Trial",
+   "Equivalence Trial",
+   "Multicenter Study",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Vergleichbare Prüfbedingungen zu europäischen Zulassungsverfahren; Replikation in Zielalter für deutsche Impfkalender relevant.",
+  "title": "Pneumokokken-Konjugatimpfstoff für Säuglinge erreicht Nichtunterlegenheitskriterien",
+  "sum": "Vergleichende klinische Prüfung eines dualen Träger-PCV13-Impfstoffs mit Prevnar 13 bei 564 Säuglingen im Alter von 7–11 Monaten mit drei Dosen und Auffrischimpfung.",
+  "result": "Bei 12 von 13 Serotypen wurden Nichtunterlegenheitskriterien nach der Primärserie erfüllt, bei allen 13 nach Auffrischimpfung. Lokale Reaktionen traten bei 12,91 % versus 8,74 % (p = 0,026) auf, schwerwiegende Nebenwirkungen wurden keine beobachtet. Die Immunogenität bleibt erhalten.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43235812",
   "journal": "Expert Rev Vaccines",
   "year": "2026",
