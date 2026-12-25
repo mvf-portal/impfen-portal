@@ -1,5 +1,98 @@
 [
  {
+  "pmid": "43237764",
+  "journal": "Adv Respir Med",
+  "year": "2026",
+  "author": "Stavăr-Matei L et al.",
+  "pubdate": "18.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/arm94060086",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Surveillance; Impfstatus-Daten teilweise unvollständig, vergleichbar mit dt. Meldewesen",
+  "title": "Pneumokokken-Epidemiologie nach COVID-19: Serotypenanstieg auch bei Geimpften",
+  "sum": "Europäische Surveillance zeigte einen Rebound invasiver Pneumokokkenerkrankungen auf 6,8 pro 100.000 (2023), mit unterschiedlichen Serotyp-Mustern zwischen geimpften und ungeimpften Populationen.",
+  "result": "Nach Pandemie stieg IPD-Inzidenz von 2,7–2,8 pro 100.000 (2020–2021) auf 6,8 pro 100.000 (2023). Bei bekanntem Impfstatus traten etwa 71 % der erwachsenen IPD-Fälle bei Ungeimpften auf; Durchbrucherkrankungen bei Kindern wurden von Serotypen 3 und 19A dominiert. Höhervalente Konjugatimpfstoffe (PCV15, PCV20, PCV21) decken 47–80 % der adulten Erkrankungen ab.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235812",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Markowitz LE et al.",
+  "pubdate": "23.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1080/14760584.2026.2764387",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA-System; Sicherheitsdaten übertragbar, Programm-Modell unterscheidet sich von Deutschland",
+  "title": "HPV-Impfung USA: 20 Jahre Programmentwicklung und Infektionsrückgang",
+  "sum": "Rückblick auf das US-HPV-Impfprogramm seit 2006: Impfpolitik-Evolution, Abdeckung, Sicherheit und Auswirkungen auf Infektionsraten und Krebsvorstufen.",
+  "result": "Seit 2006 Ausweitung auf Mädchen (2006) und Jungen (2011). Impfquoten stiegen graduell über 14 Jahre, plateauten dann während COVID-19. Post-Licensure-Daten zeigen 80–90 % Reduktion vakzintyp-spezifischer Infektionen und Zervixpräkanzerosen bei jungen Frauen; erste Belege für Zervixkrebsrückgang.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235665",
+  "journal": "Zhonghua Liu Xing Bing Xue Za Zhi",
+  "year": "2026",
+  "author": "Teng DJ et al.",
+  "pubdate": "10.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112338-20260509-00334",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Ausbruchsmuster und Serotyp-Verschiebung zeigt mögliche Dynamiken auch in anderen Settings",
+  "title": "Hand-Fuß-Mund-Krankheit Tianjin: Ausbruchsmuster vor und nach EV-A71-Impfung",
+  "sum": "Epidemiologische Analyse lokaler Ausbrüche in chinesischem Bundesland: Vergleich vor vs. nach EV-A71-Impfprogramm (ab 2016), räumliche Cluster, Risikofaktoren für Ausbruchsgröße.",
+  "result": "Nach EV-A71-Impfung: Inzidenz-Rückgang 8,33 %, mittlere Ausbruchsdauer -1 Tag, mittlere/große Ausbrüche um 10,45 % und 2,32 % gesunken, Ausbrüche in Kindereinrichtungen -19,05 %. EV-A71-Anteil unter Geimpften -14,62 %, aber Coxsackievirus A6-Anteil +36,20 %. Verzögerte Reaktion/Meldung erhöht Ausbruchsgröße um 23 % bzw. 8 % pro Tag.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "42998461",
+  "journal": "Health Policy",
+  "year": "2026",
+  "author": "Lampl BM",
+  "pubdate": "04.11.2026",
+  "added": "07.11.2026",
+  "doi": "10.1016/j.healthpol.2026.105816",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland; Daten zu Impfzugang und Versorgungsstruktur direkt anwendbar",
+  "title": "HPV-Impfung in Deutschland: Strukturelle Hürden statt individueller Skepsis",
+  "sum": "Analyse der Impfquoten-Lücken bei HPV-Prävention in Deutschland; untersucht, ob niedrige Quoten primär auf Vaccine Hesitancy oder auf Versorgungsstrukturen zurückgehen.",
+  "result": "Trotz hoher Impfstoff-Effektivität und internationaler Erfolge bleibt Uptake in Deutschland suboptimal. Hauptbarrieren sind opportunistische Impfmodelle (nicht systematisch), mangelnde Priorisierung von Prävention im Gesundheitssystem und schwache öffentliche Gesundheit – nicht primär wissenschaftliche Skepsis.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "42950111",
+  "journal": "Leuk Lymphoma",
+  "year": "2026",
+  "author": "Colrat F et al.",
+  "pubdate": "28.10.2026",
+  "added": "28.10.2026",
+  "doi": "10.1080/10428194.2026.2752787",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, Versicherungsdaten; ähnliches Versorgungssystem wie Deutschland",
+  "title": "CAR-T-Therapie bei Lymphomen: Versorgungspfade und Ressourcennutzung in Frankreich",
+  "sum": "Retrospektive Kohortenstudie mit französischen Krankenhausdaten zu Versorgungswegen, Bridging-Dauer und Krankenhausnutzung bei Patienten mit axicabtagene ciloleucel oder lisocabtagene maraleucel.",
+  "result": "823 Patienten (76,7 % axicabtagene, 23,3 % lisocabtagene); Bridging-Dauer lisocabtagene länger (48,5 vs. 38,1 Tage), ICU-Aufnahmen seltener (2,1 % vs. 14,1 %), Tocilizumab-Einsatz (CRS-Proxy) 7,8 % vs. 48,3 %, 3-Monats-Rehospitalisierung 54,4 % vs. 78,1 %.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231493",
   "journal": "JAMA Health Forum",
   "year": "2026",
