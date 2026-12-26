@@ -2463,68 +2463,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "25. Dez. 2026, 05:23 Uhr";
+const SNAP_DATE = "26. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Adv Respir Med", year:"2026", pmid:"43237764",
-    author:"Stavăr-Matei L et al.", pubdate:"18.12.2026",
-    added:"24.12.2026", doi:"10.3390/arm94060086",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Pneumokokken-Epidemiologie nach COVID-19: Serotypenanstieg auch bei Geimpften",
-    sum:"Europäische Surveillance zeigte einen Rebound invasiver Pneumokokkenerkrankungen auf 6,8 pro 100.000 (2023), mit unterschiedlichen Serotyp-Mustern zwischen geimpften und ungeimpften Populationen.",
-    result:"Nach Pandemie stieg IPD-Inzidenz von 2,7–2,8 pro 100.000 (2020–2021) auf 6,8 pro 100.000 (2023). Bei bekanntem Impfstatus traten etwa 71 % der erwachsenen IPD-Fälle bei Ungeimpften auf; Durchbrucherkrankungen bei Kindern wurden von Serotypen 3 und 19A dominiert. Höhervalente Konjugatimpfstoffe (PCV15, PCV20, PCV21) decken 47–80 % der adulten Erkrankungen ab.",
-    transfer:"Europäische Surveillance; Impfstatus-Daten teilweise unvollständig, vergleichbar mit dt. Meldewesen"
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43241287",
+    author:"Liu J et al.", pubdate:"24.12.2026",
+    added:"25.12.2026", doi:"10.1080/14760584.2026.2783917",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"mRNA-COVID-19-Booster bei Hybrid-Immunität: Immunogenität und Sicherheit in China",
+    sum:"Studie zur Immunogenität und Sicherheit einer Einzeldosis des mRNA-Impfstoffs SYS6006 bei 2.052 chinesischen Erwachsenen mit überwiegend hybrider Immunität (Impfung + Infektion), mit Immunogenitätsanalyse bei 60 Teilnehmern.",
+    result:"Am Tag 14 stiegen neutralisierende Antikörper gegen Wildtyp, BA.4/5 und XBB.1.16 signifikant an und erreichten ihren Höhepunkt; antigenspezifische IgG- und IgA-Antikörper wurden robust induziert. Die Spike-spezifischen T-Zell-Antworten zeigten keinen signifikanten Anstieg und sanken bis Monat 6 leicht ab. Es traten 8 schwerwiegende unerwünschte Ereignisse auf (0,39%), keines impfstoffbedingt. Das Sicherheitsprofil war akzeptabel bei breiter humoraler Immunantwort.",
+    transfer:"China mit direkt vergleichbaren Versicherungssystemen, Registerdaten verfügbar."
   },
   {
-    journal:"Expert Rev Vaccines", year:"2026", pmid:"43235812",
-    author:"Markowitz LE et al.", pubdate:"23.12.2026",
-    added:"24.12.2026", doi:"10.1080/14760584.2026.2764387",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"HPV-Impfung USA: 20 Jahre Programmentwicklung und Infektionsrückgang",
-    sum:"Rückblick auf das US-HPV-Impfprogramm seit 2006: Impfpolitik-Evolution, Abdeckung, Sicherheit und Auswirkungen auf Infektionsraten und Krebsvorstufen.",
-    result:"Seit 2006 Ausweitung auf Mädchen (2006) und Jungen (2011). Impfquoten stiegen graduell über 14 Jahre, plateauten dann während COVID-19. Post-Licensure-Daten zeigen 80–90 % Reduktion vakzintyp-spezifischer Infektionen und Zervixpräkanzerosen bei jungen Frauen; erste Belege für Zervixkrebsrückgang.",
-    transfer:"USA-System; Sicherheitsdaten übertragbar, Programm-Modell unterscheidet sich von Deutschland"
+    journal:"PLoS One", year:"2026", pmid:"43222342",
+    author:"van de Laar R et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1371/journal.pone.0364537",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Research Support, Non-U.S. Gov't"], errata:[],
+    title:"Adjuvante HPV-Impfung nach Dysplasie-Behandlung: kein Unterschied in Lebensqualität",
+    sum:"Randomisierte kontrollierte Studie (VACCIN-Studie) mit Frauen, die wegen zervikaler Dysplasie (CIN 2-3) behandelt wurden: Vergleich adjuvanter prophylaktischer HPV-Impfung versus Placebo anhand EQ-5D-5L Lebensqualitäts-Fragebogen zu Baseline, 2, 6 und 24 Monaten.",
+    result:"Es zeigten sich keine signifikanten Unterschiede in Lebensqualität zwischen Impf- und Placebo-Gruppe zu irgendeinem Zeitpunkt. Jüngere Frauen berichteten durchgehend höhere Angst und niedrigere Zufriedenheitswerte unabhängig von Behandlung und HPV-Status, was ihre erhöhte psychologische Anfälligkeit hervorhebt. Ergebnis befürwortet primäre präventive HPV-Impfung vor Erkrankungsbeginn.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem, Versorgungsforschung."
   },
   {
-    journal:"Zhonghua Liu Xing Bing Xue Za Zhi", year:"2026", pmid:"43235665",
-    author:"Teng DJ et al.", pubdate:"10.12.2026",
-    added:"24.12.2026", doi:"10.3760/cma.j.cn112338-20260509-00334",
+    journal:"Zhonghua Yu Fang Yi Xue Za Zhi", year:"2026", pmid:"43235649",
+    author:"Zuo ZP et al.", pubdate:"06.12.2026",
+    added:"24.12.2026", doi:"10.3760/cma.j.cn112150-20260325-00243",
     pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Hand-Fuß-Mund-Krankheit Tianjin: Ausbruchsmuster vor und nach EV-A71-Impfung",
-    sum:"Epidemiologische Analyse lokaler Ausbrüche in chinesischem Bundesland: Vergleich vor vs. nach EV-A71-Impfprogramm (ab 2016), räumliche Cluster, Risikofaktoren für Ausbruchsgröße.",
-    result:"Nach EV-A71-Impfung: Inzidenz-Rückgang 8,33 %, mittlere Ausbruchsdauer -1 Tag, mittlere/große Ausbrüche um 10,45 % und 2,32 % gesunken, Ausbrüche in Kindereinrichtungen -19,05 %. EV-A71-Anteil unter Geimpften -14,62 %, aber Coxsackievirus A6-Anteil +36,20 %. Verzögerte Reaktion/Meldung erhöht Ausbruchsgröße um 23 % bzw. 8 % pro Tag.",
-    transfer:"China; Ausbruchsmuster und Serotyp-Verschiebung zeigt mögliche Dynamiken auch in anderen Settings"
+    title:"Impf-Aufklärung in chinesischen Praxen: Bereitschaft, Hemmnisse, Schulungsbedarf",
+    sum:"Querschnittsbefragung von 4.383 Mitarbeitern in Familienärztlichen Teams in Baoding-Stadt zur Bereitschaft, Impf-Rezepte (strukturierte Aufklärung) auszustellen, und zu Lücken in Wissen, Kommunikation und digitalen Hilfsmitteln.",
+    result:"81,27% der Mitarbeiter zeigten Bereitschaft zur Ausstellung von Impf-Rezepten. Prädiktoren: frühere Immunisierungsarbeit (OR = 1,73; 95%-KI: 1,46–2,05) und pro Punkt höherer Impfwissens-Score (OR = 1,11; 95%-KI: 1,08–1,14). 89,33% führten proaktiv Impfaufklärung durch. Aber nur 32,01% fühlten sich vollständig kompetent zur Erklärung von Impfgründen; 81,95% sahen Lücken bei Impfstoffsicherheit und Nebenwirkungsmanagement.",
+    transfer:"China, aber Barrieren bei primärer Versorgung teilweise universal."
   },
   {
-    journal:"Health Policy", year:"2026", pmid:"42998461",
-    author:"Lampl BM", pubdate:"04.11.2026",
-    added:"07.11.2026", doi:"10.1016/j.healthpol.2026.105816",
+    journal:"Glob Health Res Policy", year:"2026", pmid:"43219596",
+    author:"Wang X et al.", pubdate:"01.12.2026",
+    added:"21.12.2026", doi:"10.1016/j.ghrp.2026.11.002",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Vertrauens-Framework für Impfungen bei älteren Erwachsenen validiert",
+    sum:"Psychometrische Validierungsstudie des 14-Item Chinese Vaccine Trust Framework (VTF-C) bei 476 Erwachsenen ab 60 Jahren in Shanghai zur Messung von Vertrauen in Gesundheitssystem, Impfdienstleistungen und Impfstoffe als Prädiktoren der Impfabsicht.",
+    result:"Das VTF-C zeigte gute strukturelle Validität (CFI = 0,983; RMSEA = 0,050), interne Konsistenz (Cronbachs α = 0,853), Test-Retest-Reliabilität (ICC = 0,880; 95%-KI: 0,818–0,923) und skalare Invarianz über Geschlecht und Alter. VTF-C-Werte waren positiv mit Impfabsicht assoziiert (Spearman ρ = 0,663). Nur 4,6% der Teilnehmer waren im Vorjahr geimpft.",
+    transfer:"China, aber Vertrauens-Messinstrument auf andere Länder übertragbar."
+  },
+  {
+    journal:"Expert Rev Pharmacoecon Outcomes Res", year:"2026", pmid:"42968591",
+    author:"Zarkadoulas E et al.", pubdate:"02.11.2026",
+    added:"02.11.2026", doi:"10.1080/14737167.2026.2753079",
     pubtype:["Journal Article"], errata:[],
-    title:"HPV-Impfung in Deutschland: Strukturelle Hürden statt individueller Skepsis",
-    sum:"Analyse der Impfquoten-Lücken bei HPV-Prävention in Deutschland; untersucht, ob niedrige Quoten primär auf Vaccine Hesitancy oder auf Versorgungsstrukturen zurückgehen.",
-    result:"Trotz hoher Impfstoff-Effektivität und internationaler Erfolge bleibt Uptake in Deutschland suboptimal. Hauptbarrieren sind opportunistische Impfmodelle (nicht systematisch), mangelnde Priorisierung von Prävention im Gesundheitssystem und schwache öffentliche Gesundheit – nicht primär wissenschaftliche Skepsis.",
-    transfer:"Deutschland; Daten zu Impfzugang und Versorgungsstruktur direkt anwendbar"
-  },
-  {
-    journal:"Leuk Lymphoma", year:"2026", pmid:"42950111",
-    author:"Colrat F et al.", pubdate:"28.10.2026",
-    added:"28.10.2026", doi:"10.1080/10428194.2026.2752787",
-    pubtype:["Journal Article"], errata:[],
-    title:"CAR-T-Therapie bei Lymphomen: Versorgungspfade und Ressourcennutzung in Frankreich",
-    sum:"Retrospektive Kohortenstudie mit französischen Krankenhausdaten zu Versorgungswegen, Bridging-Dauer und Krankenhausnutzung bei Patienten mit axicabtagene ciloleucel oder lisocabtagene maraleucel.",
-    result:"823 Patienten (76,7 % axicabtagene, 23,3 % lisocabtagene); Bridging-Dauer lisocabtagene länger (48,5 vs. 38,1 Tage), ICU-Aufnahmen seltener (2,1 % vs. 14,1 %), Tocilizumab-Einsatz (CRS-Proxy) 7,8 % vs. 48,3 %, 3-Monats-Rehospitalisierung 54,4 % vs. 78,1 %.",
-    transfer:"Frankreich, Versicherungsdaten; ähnliches Versorgungssystem wie Deutschland"
-  },
-  {
-    journal:"Front Immunol", year:"2026", pmid:"43236138",
-    author:"Feng G et al.", pubdate:"09.12.2026",
-    added:"24.12.2026", doi:"10.3389/fimmu.2026.1942611",
-    pubtype:["Journal Article", "Clinical Trial, Phase III", "Randomized Controlled Trial", "Equivalence Trial", "Multicenter Study", "Clinical Trial"], errata:[],
-    title:"Pneumokokken-Konjugatimpfstoff für Säuglinge erreicht Nichtunterlegenheitskriterien",
-    sum:"Vergleichende klinische Prüfung eines dualen Träger-PCV13-Impfstoffs mit Prevnar 13 bei 564 Säuglingen im Alter von 7–11 Monaten mit drei Dosen und Auffrischimpfung.",
-    result:"Bei 12 von 13 Serotypen wurden Nichtunterlegenheitskriterien nach der Primärserie erfüllt, bei allen 13 nach Auffrischimpfung. Lokale Reaktionen traten bei 12,91 % versus 8,74 % (p = 0,026) auf, schwerwiegende Nebenwirkungen wurden keine beobachtet. Die Immunogenität bleibt erhalten.",
-    transfer:"Vergleichbare Prüfbedingungen zu europäischen Zulassungsverfahren; Replikation in Zielalter für deutsche Impfkalender relevant."
+    title:"Herpes-Zoster-Impfung in Spanien: Kosten-Nutzen und Return on Investment",
+    sum:"Kosten-Nutzen-Analyse der Herpes-Zoster-Impfung mit rekombinantem Zoster-Impfstoff (RZV) in Spanien über 50 Jahre mit Modellierung von Versorgungskosten, vermiedenen Krankheitskosten, QALYs und Produktivitätsgewinnen.",
+    result:"Bei Impfung von 65-Jährigen als aktuelles Programm: 49.955 QALYs (€1.653,5 Millionen), €899,0 Millionen vermiedene Gesundheitskosten, €354,0 Millionen BIP-Gewinne. Benefit-Cost-Ratio (BCR) = 1,21, also positive Rendite. Szenarien mit Impfung ab 55 oder 60 Jahren zeigten höhere Renditen durch größere Produktivitätsgewinne (BCR 1,26).",
+    transfer:"Spanien mit europäischem Versicherungssystem, Methodik auf deutsches NIP übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2549,7 +2539,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "25.12.2026";
+const NEWS_STAND = "26.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
@@ -2560,7 +2550,6 @@ const NEWS = [
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
   {titel:"Neues Referenzgenom des Menschen für Diagnostik und Forschung", datum:"2026-12-22", url:"http://idw-online.de/de/news883156", quelle:"idw"},
-  {titel:"Gesundheitsreform nur mit Diagnostik", datum:"2026-12-18", url:"http://idw-online.de/de/news883043", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 

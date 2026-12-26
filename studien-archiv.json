@@ -1,5 +1,100 @@
 [
  {
+  "pmid": "43241287",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Liu J et al.",
+  "pubdate": "24.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1080/14760584.2026.2783917",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China mit direkt vergleichbaren Versicherungssystemen, Registerdaten verfügbar.",
+  "title": "mRNA-COVID-19-Booster bei Hybrid-Immunität: Immunogenität und Sicherheit in China",
+  "sum": "Studie zur Immunogenität und Sicherheit einer Einzeldosis des mRNA-Impfstoffs SYS6006 bei 2.052 chinesischen Erwachsenen mit überwiegend hybrider Immunität (Impfung + Infektion), mit Immunogenitätsanalyse bei 60 Teilnehmern.",
+  "result": "Am Tag 14 stiegen neutralisierende Antikörper gegen Wildtyp, BA.4/5 und XBB.1.16 signifikant an und erreichten ihren Höhepunkt; antigenspezifische IgG- und IgA-Antikörper wurden robust induziert. Die Spike-spezifischen T-Zell-Antworten zeigten keinen signifikanten Anstieg und sanken bis Monat 6 leicht ab. Es traten 8 schwerwiegende unerwünschte Ereignisse auf (0,39%), keines impfstoffbedingt. Das Sicherheitsprofil war akzeptabel bei breiter humoraler Immunantwort.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235649",
+  "journal": "Zhonghua Yu Fang Yi Xue Za Zhi",
+  "year": "2026",
+  "author": "Zuo ZP et al.",
+  "pubdate": "06.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112150-20260325-00243",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Barrieren bei primärer Versorgung teilweise universal.",
+  "title": "Impf-Aufklärung in chinesischen Praxen: Bereitschaft, Hemmnisse, Schulungsbedarf",
+  "sum": "Querschnittsbefragung von 4.383 Mitarbeitern in Familienärztlichen Teams in Baoding-Stadt zur Bereitschaft, Impf-Rezepte (strukturierte Aufklärung) auszustellen, und zu Lücken in Wissen, Kommunikation und digitalen Hilfsmitteln.",
+  "result": "81,27% der Mitarbeiter zeigten Bereitschaft zur Ausstellung von Impf-Rezepten. Prädiktoren: frühere Immunisierungsarbeit (OR = 1,73; 95%-KI: 1,46–2,05) und pro Punkt höherer Impfwissens-Score (OR = 1,11; 95%-KI: 1,08–1,14). 89,33% führten proaktiv Impfaufklärung durch. Aber nur 32,01% fühlten sich vollständig kompetent zur Erklärung von Impfgründen; 81,95% sahen Lücken bei Impfstoffsicherheit und Nebenwirkungsmanagement.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43222342",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "van de Laar R et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1371/journal.pone.0364537",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, Versorgungsforschung.",
+  "title": "Adjuvante HPV-Impfung nach Dysplasie-Behandlung: kein Unterschied in Lebensqualität",
+  "sum": "Randomisierte kontrollierte Studie (VACCIN-Studie) mit Frauen, die wegen zervikaler Dysplasie (CIN 2-3) behandelt wurden: Vergleich adjuvanter prophylaktischer HPV-Impfung versus Placebo anhand EQ-5D-5L Lebensqualitäts-Fragebogen zu Baseline, 2, 6 und 24 Monaten.",
+  "result": "Es zeigten sich keine signifikanten Unterschiede in Lebensqualität zwischen Impf- und Placebo-Gruppe zu irgendeinem Zeitpunkt. Jüngere Frauen berichteten durchgehend höhere Angst und niedrigere Zufriedenheitswerte unabhängig von Behandlung und HPV-Status, was ihre erhöhte psychologische Anfälligkeit hervorhebt. Ergebnis befürwortet primäre präventive HPV-Impfung vor Erkrankungsbeginn.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43219596",
+  "journal": "Glob Health Res Policy",
+  "year": "2026",
+  "author": "Wang X et al.",
+  "pubdate": "01.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.ghrp.2026.11.002",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China, aber Vertrauens-Messinstrument auf andere Länder übertragbar.",
+  "title": "Vertrauens-Framework für Impfungen bei älteren Erwachsenen validiert",
+  "sum": "Psychometrische Validierungsstudie des 14-Item Chinese Vaccine Trust Framework (VTF-C) bei 476 Erwachsenen ab 60 Jahren in Shanghai zur Messung von Vertrauen in Gesundheitssystem, Impfdienstleistungen und Impfstoffe als Prädiktoren der Impfabsicht.",
+  "result": "Das VTF-C zeigte gute strukturelle Validität (CFI = 0,983; RMSEA = 0,050), interne Konsistenz (Cronbachs α = 0,853), Test-Retest-Reliabilität (ICC = 0,880; 95%-KI: 0,818–0,923) und skalare Invarianz über Geschlecht und Alter. VTF-C-Werte waren positiv mit Impfabsicht assoziiert (Spearman ρ = 0,663). Nur 4,6% der Teilnehmer waren im Vorjahr geimpft.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "42968591",
+  "journal": "Expert Rev Pharmacoecon Outcomes Res",
+  "year": "2026",
+  "author": "Zarkadoulas E et al.",
+  "pubdate": "02.11.2026",
+  "added": "02.11.2026",
+  "doi": "10.1080/14737167.2026.2753079",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien mit europäischem Versicherungssystem, Methodik auf deutsches NIP übertragbar.",
+  "title": "Herpes-Zoster-Impfung in Spanien: Kosten-Nutzen und Return on Investment",
+  "sum": "Kosten-Nutzen-Analyse der Herpes-Zoster-Impfung mit rekombinantem Zoster-Impfstoff (RZV) in Spanien über 50 Jahre mit Modellierung von Versorgungskosten, vermiedenen Krankheitskosten, QALYs und Produktivitätsgewinnen.",
+  "result": "Bei Impfung von 65-Jährigen als aktuelles Programm: 49.955 QALYs (€1.653,5 Millionen), €899,0 Millionen vermiedene Gesundheitskosten, €354,0 Millionen BIP-Gewinne. Benefit-Cost-Ratio (BCR) = 1,21, also positive Rendite. Szenarien mit Impfung ab 55 oder 60 Jahren zeigten höhere Renditen durch größere Produktivitätsgewinne (BCR 1,26).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43237764",
   "journal": "Adv Respir Med",
   "year": "2026",
