@@ -2225,9 +2225,9 @@
            Wortlaut vom Herausgeber festgelegt (24.10.2026); er muss gleich
            lauten wie auf „Über die Knowledge-Hubs" und „Themen & Quellen". -->
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
-      <div class="studies-claim">Impfen &amp; Prävention — mit Bezug zu Deutschland ausgewählt</div>
+      <div class="studies-claim">Impfen &amp; Prävention, mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu Impfungen, Impfprogrammen, Impfquoten und Impfstoffsicherheit. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Ein Impfprogramm hängt am Gesundheitssystem, das es trägt — an Impfkalender, Abrechnungswegen und daran, wer impfen darf.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu Impfungen, Impfprogrammen, Impfquoten und Impfstoffsicherheit. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Ein Impfprogramm hängt am Gesundheitssystem, das es trägt, an Impfkalender, Abrechnungswegen und daran, wer impfen darf.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2326,12 +2326,12 @@ const CATS = [
   {id:"biblio", h:190, num:"02", name:"Bibliografische Datenbanken (international)"},
   {id:"evidenz", h:210, num:"03", name:"Systematische Reviews & Evidenzsynthesen"},
   {id:"surveillance", h:205, num:"04", name:"Impfquoten, Meldedaten & Surveillance",
-   hinweis:"Diese Quellen liefern Zahlen, keine Studien: Meldedaten, Impfquoten und Programmkennzahlen. Wer wissen will, wie hoch die Durchimpfung tatsächlich ist — bundesweit, im Kreis oder im europäischen Vergleich —, sucht hier zuerst."},
+   hinweis:"Diese Quellen liefern Zahlen, keine Studien: Meldedaten, Impfquoten und Programmkennzahlen. Wer wissen will, wie hoch die Durchimpfung tatsächlich ist, bundesweit, im Kreis oder im europäischen Vergleich , sucht hier zuerst."},
   {id:"sicherheit", h:355, num:"05", name:"Impfstoffsicherheit & Pharmakovigilanz",
-   hinweis:"Melderegister sind keine Studien. Ein Eintrag in VAERS oder EudraVigilance belegt einen zeitlichen Zusammenhang, keinen ursächlichen — beide Systeme sammeln Verdachtsfälle ohne Kausalitätsprüfung. Zur Einordnung gehören die Falldefinitionen der Brighton Collaboration daneben."},
+   hinweis:"Melderegister sind keine Studien. Ein Eintrag in VAERS oder EudraVigilance belegt einen zeitlichen Zusammenhang, keinen ursächlichen, beide Systeme sammeln Verdachtsfälle ohne Kausalitätsprüfung. Zur Einordnung gehören die Falldefinitionen der Brighton Collaboration daneben."},
   {id:"policy", h:338, num:"06", name:"Institutionen & Gesundheitspolitik (international)"},
   {id:"praevention", h:95, num:"07", name:"Prävention & Gesundheitsförderung",
-   hinweis:"Impfen ist der wirksamste Einzelbaustein der Primärprävention, aber nicht der einzige. Diese Rubrik stellt ihn in den Zusammenhang von Früherkennung, Gesundheitsförderung und Präventionsgesetz — für Fragen, bei denen die Impfung nur einer von mehreren Wegen ist."},
+   hinweis:"Impfen ist der wirksamste Einzelbaustein der Primärprävention, aber nicht der einzige. Diese Rubrik stellt ihn in den Zusammenhang von Früherkennung, Gesundheitsförderung und Präventionsgesetz, für Fragen, bei denen die Impfung nur einer von mehreren Wegen ist."},
   {id:"openaccess", h:150, num:"08", name:"Open Access & Discovery"},
   {id:"register", h:212, num:"09", name:"Studienregister & Preprints"},
   {id:"volltext", h:100, num:"10", name:"Volltext beschaffen"},
@@ -2342,8 +2342,8 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 01 — Deutschsprachig: Impfen & Prävention
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=impf-hub&utm_medium=referral&utm_campaign=impfen-portal", b:0},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=impf-hub&utm_medium=referral&utm_campaign=impfen-portal", b:0},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED).", t:"portal", u:"https://www.egms.de/"},
   {c:"deutsch", n:"Robert Koch-Institut (RKI)", de:1, d:"Zentrale Quelle für Impfempfehlungen, Meldedaten und Infektionsepidemiologie in Deutschland; enthält auch die STIKO-Empfehlungen.", t:"live", u:"https://www.rki.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?templateQueryString=%s"},
   {c:"deutsch", n:"Paul-Ehrlich-Institut (PEI)", de:1, d:"Bundesinstitut für Impfstoffe und biomedizinische Arzneimittel: Zulassung, Chargenprüfung und Sicherheitsbewertung.", t:"live", u:"https://www.pei.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?templateQueryString=%s"},
@@ -2359,7 +2359,7 @@ const DB = [
   {c:"deutsch", n:"Zentralinstitut für die kassenärztliche Versorgung (Zi)", de:1, d:"Auswertungen der vertragsärztlichen Abrechnungsdaten, darunter Impfleistungen.", t:"portal", u:"https://www.zi.de/suche"},
   {c:"deutsch", n:"Wissenschaftliches Institut der AOK (WIdO)", de:1, d:"Routinedatenanalysen der größten Kassenart; Reports zu Impfen und Prävention.", t:"portal", u:"https://www.wido.de/suche/"},
   {c:"deutsch", n:"Nationales Referenzzentrum für Masern, Mumps, Röteln", de:1, d:"Laborbestätigung und Genotypisierung; Grundlage der Eliminationsberichte an die WHO.", t:"portal", u:"https://www.rki.de/DE/Institut/Organisation/Abteilungen/Abteilung-1/FG12/nrz-mmr.html"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 02 — Bibliografische Datenbanken (international)
   {c:"biblio", n:"PubMed / MEDLINE", d:"Die zentrale biomedizinische Datenbank der US-Nationalbibliothek (NLM). >37 Mio. Nachweise.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s", b:1},
@@ -2375,26 +2375,26 @@ const DB = [
   {c:"biblio", n:"BMC Infectious Diseases", d:"Open-Access-Zeitschrift mit vielen Versorgungs- und Impfquotenstudien.", t:"portal", u:"https://bmcinfectdis.biomedcentral.com/search"},
 
   // 03 — Systematische Reviews & Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
   {c:"evidenz", n:"JBI EBP Database", d:"Evidenzsynthesen des Joanna Briggs Institute.", t:"portal", u:"https://jbi.global/ebp"},
-  {c:"evidenz", n:"Cochrane — Acute Respiratory Infections", d:"Cochrane-Gruppe für Atemwegsinfektionen - hier liegen die Influenza- und COVID-Impfreviews.", t:"portal", u:"https://ari.cochrane.org/"},
+  {c:"evidenz", n:"Cochrane, Acute Respiratory Infections", d:"Cochrane-Gruppe für Atemwegsinfektionen - hier liegen die Influenza- und COVID-Impfreviews.", t:"portal", u:"https://ari.cochrane.org/"},
 
   // 04 — Impfquoten, Meldedaten & Surveillance
   {c:"surveillance", n:"SurvStat@RKI 2.0", de:1, d:"Abfragewerkzeug für die Meldedaten nach Infektionsschutzgesetz - Fälle nach Zeit, Ort und Alter.", t:"portal", u:"https://survstat.rki.de/"},
-  {c:"surveillance", n:"RKI — Impfquoten (VacMap)", de:1, d:"Karten und Zeitreihen zur Durchimpfung in Deutschland, bis auf Kreisebene.", t:"portal", u:"https://public.data.rki.de/t/public/views/VacMap/Impfquoten"},
+  {c:"surveillance", n:"RKI, Impfquoten (VacMap)", de:1, d:"Karten und Zeitreihen zur Durchimpfung in Deutschland, bis auf Kreisebene.", t:"portal", u:"https://public.data.rki.de/t/public/views/VacMap/Impfquoten"},
   {c:"surveillance", n:"Epidemiologisches Bulletin (RKI)", de:1, d:"Wöchentliche Fachpublikation des RKI; hier stehen STIKO-Empfehlungen und Ausbruchsberichte zuerst.", t:"live", u:"https://www.rki.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?templateQueryString=%s&docId=Epidemiologisches+Bulletin"},
-  {c:"surveillance", n:"ECDC — Surveillance Atlas of Infectious Diseases", d:"Interaktiver Atlas der europäischen Meldedaten für impfpräventable Krankheiten.", t:"portal", u:"https://atlas.ecdc.europa.eu/public/index.aspx"},
+  {c:"surveillance", n:"ECDC, Surveillance Atlas of Infectious Diseases", d:"Interaktiver Atlas der europäischen Meldedaten für impfpräventable Krankheiten.", t:"portal", u:"https://atlas.ecdc.europa.eu/public/index.aspx"},
   {c:"surveillance", n:"ECDC Vaccine Scheduler", d:"Vergleich der nationalen Impfkalender aller EU- und EWR-Länder.", t:"portal", u:"https://vaccine-schedule.ecdc.europa.eu/"},
   {c:"surveillance", n:"WHO Immunization Data Portal", d:"Weltweite Impfquoten, Impfstoffeinführungen und Programmkennzahlen.", t:"portal", u:"https://immunizationdata.who.int/"},
   {c:"surveillance", n:"WHO/UNICEF Estimates (WUENIC)", d:"Die jährlich abgestimmten Schätzungen der nationalen Durchimpfung - der internationale Bezugswert.", t:"portal", u:"https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/who-unicef-estimates-of-national-immunization-coverage"},
   {c:"surveillance", n:"VIEW-hub (IVAC, Johns Hopkins)", d:"Karten und Daten zu Einführung, Wirkung und Abdeckung einzelner Impfstoffe.", t:"portal", u:"https://view-hub.org/"},
   {c:"surveillance", n:"Our World in Data", d:"Aufbereitete Zeitreihen zu Impfquoten und impfpräventablen Krankheiten, gut zitierbar.", t:"portal", u:"https://ourworldindata.org/search"},
   {c:"surveillance", n:"Gesundheitsberichterstattung des Bundes (GBE-Bund)", de:1, d:"Amtliche Gesundheitsindikatoren für Deutschland, auch Impf- und Früherkennungsraten.", t:"portal", u:"https://www.gbe-bund.de/"},
-  {c:"surveillance", n:"ECDC — Vaccine Preventable Diseases", d:"Übersichtsseiten des ECDC je impfpräventabler Krankheit, mit Fallzahlen, Empfehlungen und Ausbruchslage.", t:"portal", u:"https://www.ecdc.europa.eu/en/vaccine-preventable-diseases"},
-  {c:"surveillance", n:"Eurostat — Gesundheit", d:"Europäische Gesundheitsstatistik, darunter Früherkennung und Präventionsindikatoren.", t:"live", u:"https://ec.europa.eu/eurostat/search?p_auth=&text=%s"},
+  {c:"surveillance", n:"ECDC, Vaccine Preventable Diseases", d:"Übersichtsseiten des ECDC je impfpräventabler Krankheit, mit Fallzahlen, Empfehlungen und Ausbruchslage.", t:"portal", u:"https://www.ecdc.europa.eu/en/vaccine-preventable-diseases"},
+  {c:"surveillance", n:"Eurostat, Gesundheit", d:"Europäische Gesundheitsstatistik, darunter Früherkennung und Präventionsindikatoren.", t:"live", u:"https://ec.europa.eu/eurostat/search?p_auth=&text=%s"},
   {c:"surveillance", n:"Statistisches Bundesamt (Destatis)", de:1, d:"Amtliche Statistik zu Bevölkerung, Sterbefällen und Gesundheitsausgaben.", t:"live", u:"https://www.destatis.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?templateQueryString=%s"},
 
   // 05 — Impfstoffsicherheit & Pharmakovigilanz
@@ -2407,13 +2407,13 @@ const DB = [
   {c:"sicherheit", n:"CIOMS", d:"Internationale Arbeitsgruppen zu Definitionen und Methodik der Arzneimittelsicherheit.", t:"live", u:"https://cioms.ch/?s=%s"},
 
   // 06 — Institutionen & Gesundheitspolitik (international)
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
   {c:"policy", n:"ECDC", d:"Europäische Seuchenschutzbehörde: Lagebilder, Leitlinien und Programmbewertungen.", t:"live", u:"https://www.ecdc.europa.eu/en/search?s=%s"},
-  {c:"policy", n:"WHO — Immunization", d:"Globale Impfstrategie, Positionspapiere und Empfehlungen der WHO.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
+  {c:"policy", n:"WHO, Immunization", d:"Globale Impfstrategie, Positionspapiere und Empfehlungen der WHO.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
   {c:"policy", n:"Gavi, the Vaccine Alliance", d:"Impfallianz für Länder mit niedrigem Einkommen; Programmdaten und Evaluationen.", t:"live", u:"https://www.gavi.org/search?search=%s"},
-  {c:"policy", n:"US CDC — Vaccines & Immunizations", d:"US-Impfempfehlungen (ACIP), Schulungsmaterial und das Pink Book.", t:"portal", u:"https://search.cdc.gov/search/"},
+  {c:"policy", n:"US CDC, Vaccines & Immunizations", d:"US-Impfempfehlungen (ACIP), Schulungsmaterial und das Pink Book.", t:"portal", u:"https://search.cdc.gov/search/"},
   {c:"policy", n:"UK Health Security Agency (UKHSA)", d:"Britische Impf- und Surveillanceberichte, methodisch ausführlich dokumentiert.", t:"live", u:"https://www.gov.uk/search/all?keywords=%s&organisations%5B%5D=uk-health-security-agency"},
-  {c:"policy", n:"NICE — Guidance", d:"Britische Leitlinien zu Prävention und Impfprogrammen mit expliziter Kosten-Nutzen-Bewertung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
+  {c:"policy", n:"NICE, Guidance", d:"Britische Leitlinien zu Prävention und Impfprogrammen mit expliziter Kosten-Nutzen-Bewertung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
   {c:"policy", n:"AGES (Österreich)", de:1, d:"Österreichische Agentur für Gesundheit und Ernährungssicherheit; Impfplan und Meldedaten.", t:"live", u:"https://www.ages.at/suche?tx_solr%5Bq%5D=%s"},
   {c:"policy", n:"Sciensano (Belgien)", d:"Belgisches Institut für Gesundheit mit Surveillance- und Impfdaten.", t:"live", u:"https://www.sciensano.be/en/search?search_api_fulltext=%s"},
   {c:"policy", n:"RIVM (Niederlande)", d:"Niederländisches Reichsinstitut; das Rijksvaccinatieprogramma ist gut dokumentiert und methodisch vorbildlich.", t:"live", u:"https://www.rivm.nl/en/search?trefwoord=%s"},
@@ -2421,15 +2421,15 @@ const DB = [
   {c:"policy", n:"Santé publique France", d:"Französische Public-Health-Agentur mit Impfquoten und Kampagnenauswertungen.", t:"portal", u:"https://www.santepubliquefrance.fr/recherche/#search=%s"},
 
   // 07 — Prävention & Gesundheitsförderung
-  {c:"praevention", n:"USPSTF — Preventive Services Task Force", d:"Systematisch begründete Empfehlungen zu Früherkennung und Prävention - der internationale Maßstab.", t:"live", u:"https://www.uspreventiveservicestaskforce.org/uspstf/search_results?searchterm=%s"},
-  {c:"praevention", n:"BZgA — Leitbegriffe der Gesundheitsförderung", de:1, d:"Fachlexikon der Prävention und Gesundheitsförderung, deutschsprachig und begrifflich verlässlich.", t:"portal", u:"https://leitbegriffe.bzga.de/suche/"},
+  {c:"praevention", n:"USPSTF, Preventive Services Task Force", d:"Systematisch begründete Empfehlungen zu Früherkennung und Prävention - der internationale Maßstab.", t:"live", u:"https://www.uspreventiveservicestaskforce.org/uspstf/search_results?searchterm=%s"},
+  {c:"praevention", n:"BZgA, Leitbegriffe der Gesundheitsförderung", de:1, d:"Fachlexikon der Prävention und Gesundheitsförderung, deutschsprachig und begrifflich verlässlich.", t:"portal", u:"https://leitbegriffe.bzga.de/suche/"},
   {c:"praevention", n:"GKV-Bündnis für Gesundheit", de:1, d:"Projekte und Berichte der Krankenkassen zur Prävention in Lebenswelten nach Präventionsgesetz.", t:"portal", u:"https://www.gkv-buendnis.de/"},
   {c:"praevention", n:"Gesundheitliche Chancengleichheit", de:1, d:"Kooperationsverbund zu sozial bedingter Ungleichheit von Gesundheitschancen - relevant für Impflücken.", t:"portal", u:"https://www.gesundheitliche-chancengleichheit.de/"},
   {c:"praevention", n:"Nationale Präventionskonferenz", de:1, d:"Bundesrahmenempfehlungen und Präventionsberichte nach dem Präventionsgesetz.", t:"portal", u:"https://www.npk-info.de/"},
   {c:"praevention", n:"Gesundheitsziele.de", de:1, d:"Nationale Gesundheitsziele, darunter Impfen und Früherkennung.", t:"portal", u:"https://gesundheitsziele.de/"},
   {c:"praevention", n:"Zentrum für Krebsregisterdaten (RKI)", de:1, d:"Bundesweite Krebsregisterdaten - Bezugsgröße für HPV-Impfung und Früherkennung.", t:"portal", u:"https://www.krebsdaten.de/"},
   {c:"praevention", n:"Krebsinformationsdienst (DKFZ)", de:1, d:"Geprüftes Fachwissen zu Krebsfrüherkennung und HPV-Impfung, auch für die Beratung.", t:"live", u:"https://www.krebsinformationsdienst.de/suche?tx_solr%5Bq%5D=%s"},
-  {c:"praevention", n:"IARC — Internationale Krebsforschungsagentur", d:"WHO-Agentur für Krebsforschung; Handbücher zur Früherkennung und zur HPV-Prävention.", t:"portal", u:"https://www.iarc.who.int/"},
+  {c:"praevention", n:"IARC, Internationale Krebsforschungsagentur", d:"WHO-Agentur für Krebsforschung; Handbücher zur Früherkennung und zur HPV-Prävention.", t:"portal", u:"https://www.iarc.who.int/"},
   {c:"praevention", n:"Global Cancer Observatory (GLOBOCAN)", d:"Weltweite Krebsinzidenz und -mortalität als Bezugsgröße für Präventionsprogramme.", t:"portal", u:"https://gco.iarc.fr/"},
   {c:"praevention", n:"EPPI-Centre", d:"Systematische Übersichten zu Public Health und Gesundheitsförderung.", t:"live", u:"https://eppi.ioe.ac.uk/cms/Default.aspx?tabid=53&searchtext=%s"},
 
@@ -2437,27 +2437,27 @@ const DB = [
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 09 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
   // 10 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2696,7 +2696,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2750,7 +2750,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3228,7 +3228,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4406,7 +4406,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4448,13 +4448,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4692,7 +4692,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4901,7 +4901,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4912,11 +4912,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
