@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43241338",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Thomas HMM et al.",
+  "pubdate": "24.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1080/14760584.2026.2784078",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Australien/international; Perspektivenwechsel auf Impfziel-Setting relevant für Versorgung",
+  "title": "Impfprävention von Hautinfektionen: Schnittstelle Dermatologie und Impfprogramme",
+  "sum": "Narrative Übersicht zur Rolle von Impfungen bei drei Schutzmechanismen gegen hautassoziierte Infektionen: direkte Prävention von Hauterkrankung, Prävention von Sekundärkomplikationen und Prävention invasiver Komplikationen.",
+  "result": "Bestehende Impfstoffe wirken über drei komplementäre Pfade gegen Hautinfektionen. Lücken: Unsicherheit über gewebespezifische Immunität, Einfluss früherer Exposition und Unterscheidung zwischen Immunogenität und klinischem Schutz. Vielversprechende neue Ziele (GAS, S. aureus) identifiziert; Entwicklungsstand variiert von Antigen-Discovery bis zur klinischen Evaluation.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43240978",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Balaji NR et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjopen-2026-121395",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Indien; zeigt Versorgungslücke bei Erwachsenenimpfungen – qualitativ übertragbar, Impfkalender Deutschland unterscheidet sich",
+  "title": "Impfpräventable Erkrankungen bei Erwachsenen: Hospitalisierungsrisiko trotz verfügbarer Impfstoffe",
+  "sum": "Retrospektive Auswertung von 1166 stationären Patienten mit impfpräventablen Erkrankungen: Influenza-, Hepatitis-B- und Zervixkarzinom-Fälle als häufigste Diagnosen; Impfhistorie dokumentiert in nur 3,9%.",
+  "result": "Influenza (37,3%), Hepatitis B (27,5%), Zervixkrebs (10,5%) waren häufigste impfpräventable Erkrankungen; Mortalität 4,6% (54 Todesfälle), davon Influenza 57,4%, Hepatitis B 25,9%; männliches Geschlecht war unabhängig mit erhöhtem Mortalitätsrisiko assoziiert (aOR 1,99; 95% KI 1,09–3,63).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239847",
+  "journal": "Am J Case Rep",
+  "year": "2026",
+  "author": "Cárdenas de Luna MJ et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.12659/AJCR.954333",
+  "pubtype": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "errata": [],
+  "transfer": "Mexiko; zeigt Grenzen der Impfeffektivität im Einzelfall, aber kein systematisches Ergebnis",
+  "title": "Durchbruchmäsern bei vollständig geimpftem Arzt: Fallbericht aus Mexiko",
+  "sum": "Fallbericht eines 30-jährigen Kinderarztes mit zwei Masern-Dosen und Auffrischimpfung 2017, der nach beruflicher Exposition mit laborbestätigten Durchbruchmäsern mit respiratorischen Symptomen erkrankte.",
+  "result": "Patient entwickelte nach 6 Tagen Exposition Fieber und makulopapuläres Exanthem, gefolgt von Husten, Pharyngitis und milder Dyspnoe (O₂-Sättigung 92% an Raumluft). Masern-Virus-RNA mittels real-time RT-PCR in Rachenabstrich nachgewiesen. Nach 2 Tagen Hospitalisierung vollständige Genesung in 2 Wochen; keine Sekundärfälle unter Kontakten dokumentiert. Exakter Mechanismus des Impfversagens nicht geklärt (keine prä-Expositions-Serologie, keine Virusgenotypisierung).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43236181",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Jiang X et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fimmu.2026.2000806",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Immunogenität-Daten, aber keine klinischen Endpunkte – Mechanismus, nicht Effektivität",
+  "title": "Zoster-Impfung bei älteren Erwachsenen: Immunantwort über zwei Dosen und Altersunterschiede",
+  "sum": "Longitudinale Multimodal-Studie (Antikörper, Proteomik, single-cell RNA-seq) an 94 Erwachsenen (50–69 Jahre vs. ≥70 Jahre) zu zellulärer und systemischer Immunantwort auf zwei Dosen Recombinant Zoster Vaccine (RZV).",
+  "result": "Nach Dosis 1: prominentes klassisches Monozyten-Remodeling und breites Interferon-assoziiertes Programm. Nach Dosis 2: T-Zell-Aktivierung und Effektorgedächtnis-Differenzierung stiegen an; B-Zell-Aktivierungssignale ebenfalls. Ausgewählte zelluläre und Serum-Protein-Features unterschieden sich zwischen Altersgruppen, aber keine statistisch signifikanten Unterschiede in antigen-spezifischen Antikörpern oder gE-spezifischen CD4+-T-Zell-Antworten (p>0,05).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43233241",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Tahta T et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1371/journal.pone.0364636",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Türkei, Hochschulsetting; Rahmen-Effekte schwächer als erwartet – für Deutsche Hochschulen relevant",
+  "title": "Gewinn- vs. Verlustrahmen bei HPV-Impfung: Randomisierte Studie zu Risikowahrnehmung",
+  "sum": "Randomisierte Studie an 927 Studierenden zur Wirksamkeit von Gewinn- und Verlustrahmen-Botschaften auf HPV-Impfbereitschaft, Risikokompetenz und Impfabsicht.",
+  "result": "Verlustrahmen verringerten signifikant die Impfabsicht (aOR 0,51; 95% KI 0,35–0,74), während Gewinnrahmen sich nicht vom Kontrollgroup unterschieden (p=0,690 für Wissensscore; p=0,072 für Risikowahrnehmung). Verlustrahmen verstärkten eher Unsicherheit als Impfentschlossenheit.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43118659",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Postma MJ et al.",
+  "pubdate": "25.01.2027",
+  "added": "01.12.2026",
+  "doi": "10.1016/j.vaccine.2026.129415",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, Skandinavien, Finnland; hohe Übertragbarkeit für deutsche HTA-Prozesse",
+  "title": "Impfbewertung in vier Ländern: Barrieren bei Zugang und Zulassungsprozessen",
+  "sum": "Expertengremium aus vier nordeuropäischen Ländern identifizierte Barrieren in der Gesundheitstechnologiebewertung (HTA) von Impfstoffen und entwickelte Handlungsempfehlungen für Entscheidungsträger.",
+  "result": "Fünf Hauptbarrieren: Unterpriorisierung der Prävention, regulatorische Fragmentierung, unklare Verantwortlichkeiten, unzureichende Bewertung des Präventionsnutzens, Implementierungshürden nach Zulassung. Empfehlungen: gemeinsame Bewertungen fördern, frühe Dialoge formalisieren, Kosten-Nutzen-Rahmensysteme an Impfwert anpassen, Governance-Rollen klären, öffentliches Vertrauen stärken.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241287",
   "journal": "Expert Rev Vaccines",
   "year": "2026",

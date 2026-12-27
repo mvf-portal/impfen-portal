@@ -2463,58 +2463,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "26. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "27. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Expert Rev Vaccines", year:"2026", pmid:"43241287",
-    author:"Liu J et al.", pubdate:"24.12.2026",
-    added:"25.12.2026", doi:"10.1080/14760584.2026.2783917",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"mRNA-COVID-19-Booster bei Hybrid-Immunität: Immunogenität und Sicherheit in China",
-    sum:"Studie zur Immunogenität und Sicherheit einer Einzeldosis des mRNA-Impfstoffs SYS6006 bei 2.052 chinesischen Erwachsenen mit überwiegend hybrider Immunität (Impfung + Infektion), mit Immunogenitätsanalyse bei 60 Teilnehmern.",
-    result:"Am Tag 14 stiegen neutralisierende Antikörper gegen Wildtyp, BA.4/5 und XBB.1.16 signifikant an und erreichten ihren Höhepunkt; antigenspezifische IgG- und IgA-Antikörper wurden robust induziert. Die Spike-spezifischen T-Zell-Antworten zeigten keinen signifikanten Anstieg und sanken bis Monat 6 leicht ab. Es traten 8 schwerwiegende unerwünschte Ereignisse auf (0,39%), keines impfstoffbedingt. Das Sicherheitsprofil war akzeptabel bei breiter humoraler Immunantwort.",
-    transfer:"China mit direkt vergleichbaren Versicherungssystemen, Registerdaten verfügbar."
+    journal:"BMJ Open", year:"2026", pmid:"43240978",
+    author:"Balaji NR et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/bmjopen-2026-121395",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Impfpräventable Erkrankungen bei Erwachsenen: Hospitalisierungsrisiko trotz verfügbarer Impfstoffe",
+    sum:"Retrospektive Auswertung von 1166 stationären Patienten mit impfpräventablen Erkrankungen: Influenza-, Hepatitis-B- und Zervixkarzinom-Fälle als häufigste Diagnosen; Impfhistorie dokumentiert in nur 3,9%.",
+    result:"Influenza (37,3%), Hepatitis B (27,5%), Zervixkrebs (10,5%) waren häufigste impfpräventable Erkrankungen; Mortalität 4,6% (54 Todesfälle), davon Influenza 57,4%, Hepatitis B 25,9%; männliches Geschlecht war unabhängig mit erhöhtem Mortalitätsrisiko assoziiert (aOR 1,99; 95% KI 1,09–3,63).",
+    transfer:"Indien; zeigt Versorgungslücke bei Erwachsenenimpfungen – qualitativ übertragbar, Impfkalender Deutschland unterscheidet sich"
   },
   {
-    journal:"PLoS One", year:"2026", pmid:"43222342",
-    author:"van de Laar R et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.1371/journal.pone.0364537",
-    pubtype:["Journal Article", "Randomized Controlled Trial", "Research Support, Non-U.S. Gov't"], errata:[],
-    title:"Adjuvante HPV-Impfung nach Dysplasie-Behandlung: kein Unterschied in Lebensqualität",
-    sum:"Randomisierte kontrollierte Studie (VACCIN-Studie) mit Frauen, die wegen zervikaler Dysplasie (CIN 2-3) behandelt wurden: Vergleich adjuvanter prophylaktischer HPV-Impfung versus Placebo anhand EQ-5D-5L Lebensqualitäts-Fragebogen zu Baseline, 2, 6 und 24 Monaten.",
-    result:"Es zeigten sich keine signifikanten Unterschiede in Lebensqualität zwischen Impf- und Placebo-Gruppe zu irgendeinem Zeitpunkt. Jüngere Frauen berichteten durchgehend höhere Angst und niedrigere Zufriedenheitswerte unabhängig von Behandlung und HPV-Status, was ihre erhöhte psychologische Anfälligkeit hervorhebt. Ergebnis befürwortet primäre präventive HPV-Impfung vor Erkrankungsbeginn.",
-    transfer:"Niederlande, vergleichbares Versicherungssystem, Versorgungsforschung."
+    journal:"Expert Rev Vaccines", year:"2026", pmid:"43241338",
+    author:"Thomas HMM et al.", pubdate:"24.12.2026",
+    added:"25.12.2026", doi:"10.1080/14760584.2026.2784078",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Impfprävention von Hautinfektionen: Schnittstelle Dermatologie und Impfprogramme",
+    sum:"Narrative Übersicht zur Rolle von Impfungen bei drei Schutzmechanismen gegen hautassoziierte Infektionen: direkte Prävention von Hauterkrankung, Prävention von Sekundärkomplikationen und Prävention invasiver Komplikationen.",
+    result:"Bestehende Impfstoffe wirken über drei komplementäre Pfade gegen Hautinfektionen. Lücken: Unsicherheit über gewebespezifische Immunität, Einfluss früherer Exposition und Unterscheidung zwischen Immunogenität und klinischem Schutz. Vielversprechende neue Ziele (GAS, S. aureus) identifiziert; Entwicklungsstand variiert von Antigen-Discovery bis zur klinischen Evaluation.",
+    transfer:"Australien/international; Perspektivenwechsel auf Impfziel-Setting relevant für Versorgung"
   },
   {
-    journal:"Zhonghua Yu Fang Yi Xue Za Zhi", year:"2026", pmid:"43235649",
-    author:"Zuo ZP et al.", pubdate:"06.12.2026",
-    added:"24.12.2026", doi:"10.3760/cma.j.cn112150-20260325-00243",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Impf-Aufklärung in chinesischen Praxen: Bereitschaft, Hemmnisse, Schulungsbedarf",
-    sum:"Querschnittsbefragung von 4.383 Mitarbeitern in Familienärztlichen Teams in Baoding-Stadt zur Bereitschaft, Impf-Rezepte (strukturierte Aufklärung) auszustellen, und zu Lücken in Wissen, Kommunikation und digitalen Hilfsmitteln.",
-    result:"81,27% der Mitarbeiter zeigten Bereitschaft zur Ausstellung von Impf-Rezepten. Prädiktoren: frühere Immunisierungsarbeit (OR = 1,73; 95%-KI: 1,46–2,05) und pro Punkt höherer Impfwissens-Score (OR = 1,11; 95%-KI: 1,08–1,14). 89,33% führten proaktiv Impfaufklärung durch. Aber nur 32,01% fühlten sich vollständig kompetent zur Erklärung von Impfgründen; 81,95% sahen Lücken bei Impfstoffsicherheit und Nebenwirkungsmanagement.",
-    transfer:"China, aber Barrieren bei primärer Versorgung teilweise universal."
+    journal:"Am J Case Rep", year:"2026", pmid:"43239847",
+    author:"Cárdenas de Luna MJ et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.12659/AJCR.954333",
+    pubtype:["Journal Article", "Case Reports"], errata:[],
+    title:"Durchbruchmäsern bei vollständig geimpftem Arzt: Fallbericht aus Mexiko",
+    sum:"Fallbericht eines 30-jährigen Kinderarztes mit zwei Masern-Dosen und Auffrischimpfung 2017, der nach beruflicher Exposition mit laborbestätigten Durchbruchmäsern mit respiratorischen Symptomen erkrankte.",
+    result:"Patient entwickelte nach 6 Tagen Exposition Fieber und makulopapuläres Exanthem, gefolgt von Husten, Pharyngitis und milder Dyspnoe (O₂-Sättigung 92% an Raumluft). Masern-Virus-RNA mittels real-time RT-PCR in Rachenabstrich nachgewiesen. Nach 2 Tagen Hospitalisierung vollständige Genesung in 2 Wochen; keine Sekundärfälle unter Kontakten dokumentiert. Exakter Mechanismus des Impfversagens nicht geklärt (keine prä-Expositions-Serologie, keine Virusgenotypisierung).",
+    transfer:"Mexiko; zeigt Grenzen der Impfeffektivität im Einzelfall, aber kein systematisches Ergebnis"
   },
   {
-    journal:"Glob Health Res Policy", year:"2026", pmid:"43219596",
-    author:"Wang X et al.", pubdate:"01.12.2026",
-    added:"21.12.2026", doi:"10.1016/j.ghrp.2026.11.002",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Vertrauens-Framework für Impfungen bei älteren Erwachsenen validiert",
-    sum:"Psychometrische Validierungsstudie des 14-Item Chinese Vaccine Trust Framework (VTF-C) bei 476 Erwachsenen ab 60 Jahren in Shanghai zur Messung von Vertrauen in Gesundheitssystem, Impfdienstleistungen und Impfstoffe als Prädiktoren der Impfabsicht.",
-    result:"Das VTF-C zeigte gute strukturelle Validität (CFI = 0,983; RMSEA = 0,050), interne Konsistenz (Cronbachs α = 0,853), Test-Retest-Reliabilität (ICC = 0,880; 95%-KI: 0,818–0,923) und skalare Invarianz über Geschlecht und Alter. VTF-C-Werte waren positiv mit Impfabsicht assoziiert (Spearman ρ = 0,663). Nur 4,6% der Teilnehmer waren im Vorjahr geimpft.",
-    transfer:"China, aber Vertrauens-Messinstrument auf andere Länder übertragbar."
+    journal:"PLoS One", year:"2026", pmid:"43233241",
+    author:"Tahta T et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.1371/journal.pone.0364636",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Gewinn- vs. Verlustrahmen bei HPV-Impfung: Randomisierte Studie zu Risikowahrnehmung",
+    sum:"Randomisierte Studie an 927 Studierenden zur Wirksamkeit von Gewinn- und Verlustrahmen-Botschaften auf HPV-Impfbereitschaft, Risikokompetenz und Impfabsicht.",
+    result:"Verlustrahmen verringerten signifikant die Impfabsicht (aOR 0,51; 95% KI 0,35–0,74), während Gewinnrahmen sich nicht vom Kontrollgroup unterschieden (p=0,690 für Wissensscore; p=0,072 für Risikowahrnehmung). Verlustrahmen verstärkten eher Unsicherheit als Impfentschlossenheit.",
+    transfer:"Türkei, Hochschulsetting; Rahmen-Effekte schwächer als erwartet – für Deutsche Hochschulen relevant"
   },
   {
-    journal:"Expert Rev Pharmacoecon Outcomes Res", year:"2026", pmid:"42968591",
-    author:"Zarkadoulas E et al.", pubdate:"02.11.2026",
-    added:"02.11.2026", doi:"10.1080/14737167.2026.2753079",
+    journal:"Front Immunol", year:"2026", pmid:"43236181",
+    author:"Jiang X et al.", pubdate:"09.12.2026",
+    added:"24.12.2026", doi:"10.3389/fimmu.2026.2000806",
     pubtype:["Journal Article"], errata:[],
-    title:"Herpes-Zoster-Impfung in Spanien: Kosten-Nutzen und Return on Investment",
-    sum:"Kosten-Nutzen-Analyse der Herpes-Zoster-Impfung mit rekombinantem Zoster-Impfstoff (RZV) in Spanien über 50 Jahre mit Modellierung von Versorgungskosten, vermiedenen Krankheitskosten, QALYs und Produktivitätsgewinnen.",
-    result:"Bei Impfung von 65-Jährigen als aktuelles Programm: 49.955 QALYs (€1.653,5 Millionen), €899,0 Millionen vermiedene Gesundheitskosten, €354,0 Millionen BIP-Gewinne. Benefit-Cost-Ratio (BCR) = 1,21, also positive Rendite. Szenarien mit Impfung ab 55 oder 60 Jahren zeigten höhere Renditen durch größere Produktivitätsgewinne (BCR 1,26).",
-    transfer:"Spanien mit europäischem Versicherungssystem, Methodik auf deutsches NIP übertragbar."
+    title:"Zoster-Impfung bei älteren Erwachsenen: Immunantwort über zwei Dosen und Altersunterschiede",
+    sum:"Longitudinale Multimodal-Studie (Antikörper, Proteomik, single-cell RNA-seq) an 94 Erwachsenen (50–69 Jahre vs. ≥70 Jahre) zu zellulärer und systemischer Immunantwort auf zwei Dosen Recombinant Zoster Vaccine (RZV).",
+    result:"Nach Dosis 1: prominentes klassisches Monozyten-Remodeling und breites Interferon-assoziiertes Programm. Nach Dosis 2: T-Zell-Aktivierung und Effektorgedächtnis-Differenzierung stiegen an; B-Zell-Aktivierungssignale ebenfalls. Ausgewählte zelluläre und Serum-Protein-Features unterschieden sich zwischen Altersgruppen, aber keine statistisch signifikanten Unterschiede in antigen-spezifischen Antikörpern oder gE-spezifischen CD4+-T-Zell-Antworten (p&gt;0,05).",
+    transfer:"China; Immunogenität-Daten, aber keine klinischen Endpunkte – Mechanismus, nicht Effektivität"
+  },
+  {
+    journal:"Vaccine", year:"2027", pmid:"43118659",
+    author:"Postma MJ et al.", pubdate:"25.01.2027",
+    added:"01.12.2026", doi:"10.1016/j.vaccine.2026.129415",
+    pubtype:["Journal Article"], errata:[],
+    title:"Impfbewertung in vier Ländern: Barrieren bei Zugang und Zulassungsprozessen",
+    sum:"Expertengremium aus vier nordeuropäischen Ländern identifizierte Barrieren in der Gesundheitstechnologiebewertung (HTA) von Impfstoffen und entwickelte Handlungsempfehlungen für Entscheidungsträger.",
+    result:"Fünf Hauptbarrieren: Unterpriorisierung der Prävention, regulatorische Fragmentierung, unklare Verantwortlichkeiten, unzureichende Bewertung des Präventionsnutzens, Implementierungshürden nach Zulassung. Empfehlungen: gemeinsame Bewertungen fördern, frühe Dialoge formalisieren, Kosten-Nutzen-Rahmensysteme an Impfwert anpassen, Governance-Rollen klären, öffentliches Vertrauen stärken.",
+    transfer:"Niederlande, Skandinavien, Finnland; hohe Übertragbarkeit für deutsche HTA-Prozesse"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2539,7 +2549,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "26.12.2026";
+const NEWS_STAND = "27.12.2026";
 const NEWS = [
   {titel:"RSV-Prophylaxe wirkt: 61 Prozent weniger Säuglinge im Krankenhaus", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/rsv-prophylaxe-61-prozent-weniger-saeuglinge-im-krankenhaus/"},
   {titel:"RNA-basierte Medizin – Ansätze, Potenziale und Herausforderungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/rna-basierte-medizin-ansaetze-potenziale-und-herausforderungen/"},
