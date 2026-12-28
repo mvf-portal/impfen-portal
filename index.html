@@ -2463,7 +2463,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "28. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2477,6 +2477,16 @@ const STUDIES = [
     transfer:"Review-Material, keine quantitativen Versorgungsergebnisse, Transfer auf Deutschland bedingt durch Stillquoten relevant"
   },
   {
+    journal:"BMC Public Health", year:"2026", pmid:"43218456",
+    author:"Abhadionmhen AO et al.", pubdate:"30.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12889-026-29717-8",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"Kinderimpfungen in Nigeria: Fünf Barrieren-Cluster und wie sie abgebaut werden können",
+    sum:"Systematischer Review mit 21 Studien (29.321 Teilnehmer, Januar 2014 bis Juni 2024) zu Faktoren, die die Impfquoten bei unter 5-Jährigen in Nigeria beeinflussen.",
+    result:"Fünf zentrale Barrieren-Themen: (1) Wissen und Bewusstsein: unzureichende Kenntnisse, Desinformation, Angst, Kommunikationslücken; (2) Zugang und Verfügbarkeit: geografische und Versorgungsbarrieren, konkurrierende Anforderungen an Pflegepersonen; (3) Einstellungen und Überzeugungen: Sicherheitsbedenken, Misstrauen, traditionale und religiöse Überzeugungen; (4) Gesundheitssystemfaktoren: Fachkräftemangel, Schulungsdefizite, Infrastruktur- und Ressourcenengpässe; (5) Soziodemografische Faktoren: Bildung, Einkommen, Geschlecht, Alter und Sprache. Lösungsansätze: verbesserte Gesundheitskompetenz, gestärkte Infrastruktur, kulturell kompetente Versorgung, zielgerichtete Interventionen, verbesserte Kommunikationsstrategien, mobile Technologie für Erinnerungen.",
+    transfer:"Nigeria, typische Barrieren in subsaharischen Ländern, Multiplikatoransätze für Deutschland unterschiedlich"
+  },
+  {
     journal:"Med Oncol", year:"2026", pmid:"43216062",
     author:"Martínez-Zarco BA et al.", pubdate:"19.12.2026",
     added:"19.12.2026", doi:"10.1007/s12032-026-03610-1",
@@ -2485,6 +2495,16 @@ const STUDIES = [
     sum:"Narrativer Review über direkte Verabreichung von Krebsimpfstoffen in sekundäre lymphoide Organe (Lymphknoten, Milz) als Strategie zur Stärkung tumorspezifischer T-Zellantworten.",
     result:"Intranodal (IN) und intrasplenic (IS) Impfstrategien ermöglichen effiziente Antigenpräsentation und robuste T-Zell-Aktivierung. Review identifiziert präklinische und klinische Evidenz für diese Ansätze, einschließlich neuerer Variable-Epitope-Library (VEL)-basierter Impfstoffe via intrasplenischer Route. Die Zielrichtung auf sekundäre lymphoide Organe könnte antitumorale Immunantworten verbessern, aber weitere gut konzipierte klinische Studien sind notwendig, um zu bestimmen, ob diese Ansätze zu anhaltenden klinischen Vorteilen führen.",
     transfer:"Review ohne eigene empirische Daten, therapeutische Krebsimpfung außerhalb präventiver Versorgung"
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43212515",
+    author:"Ahmed M et al.", pubdate:"31.08.2026",
+    added:"18.12.2026", doi:"10.1186/s12889-026-28975-w",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ärzte als Multiplikatoren: HPV-Impfbereitschaft in Pakistan trotz Skepsis und Mythen",
+    sum:"Qualitative Studie mit 20 Ärzten in Pakistan während des nationalen HPV-Impfprogramms (September 2025) zu Barrieren und Strategien für die Impfempfehlung.",
+    result:"Sechs Themenbereiche identifiziert: Wissenslücken (mangelndes öffentliches Bewusstsein und ärztliche Defizite); Wahrnehmung von HPV als Gesundheitsproblem (eingeschränkt durch soziale Tabus); starkes Vertrauen in globale Sicherheitsdaten, aber fehlende lokale Evidenz; Barrieren (kulturelle/religiöse Vorbehalte, Infertilitätsmythen, Systemfehler); Motivation zur Empfehlung (Krebsprävention, professionelle Ethik); Strategien gegen Skepsis (Aufklärungskampagnen, Engagement von Religionsführern, Schulung von Leistungserbringern).",
+    transfer:"Pakistan, typische Barrieren in Ländern mit kulturellen und religiösen Vorbehalten, Transfer für kultursensibler ausgestaltete Kommunikation"
   },
   {
     journal:"BMJ Glob Health", year:"2026", pmid:"43212038",
@@ -2497,39 +2517,29 @@ const STUDIES = [
     transfer:"Afrika, vergleichbare Herausforderungen beim Zugang zu Impfstoffen und bei Implementierung in ressourcenbegrenzten Systemen"
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43218456",
-    author:"Abhadionmhen AO et al.", pubdate:"30.09.2026",
-    added:"20.12.2026", doi:"10.1186/s12889-026-29717-8",
-    pubtype:["Journal Article", "Systematic Review"], errata:[],
-    title:"Kinderimpfungen in Nigeria: Fünf Barrieren-Cluster und wie sie abgebaut werden können",
-    sum:"Systematischer Review mit 21 Studien (29.321 Teilnehmer, Januar 2014 bis Juni 2024) zu Faktoren, die die Impfquoten bei unter 5-Jährigen in Nigeria beeinflussen.",
-    result:"Fünf zentrale Barrieren-Themen: (1) Wissen und Bewusstsein: unzureichende Kenntnisse, Desinformation, Angst, Kommunikationslücken; (2) Zugang und Verfügbarkeit: geografische und Versorgungsbarrieren, konkurrierende Anforderungen an Pflegepersonen; (3) Einstellungen und Überzeugungen: Sicherheitsbedenken, Misstrauen, traditionale und religiöse Überzeugungen; (4) Gesundheitssystemfaktoren: Fachkräftemangel, Schulungsdefizite, Infrastruktur- und Ressourcenengpässe; (5) Soziodemografische Faktoren: Bildung, Einkommen, Geschlecht, Alter und Sprache. Lösungsansätze: verbesserte Gesundheitskompetenz, gestärkte Infrastruktur, kulturell kompetente Versorgung, zielgerichtete Interventionen, verbesserte Kommunikationsstrategien, mobile Technologie für Erinnerungen.",
-    transfer:"Nigeria, typische Barrieren in subsaharischen Ländern, Multiplikatoransätze für Deutschland unterschiedlich"
-  },
-  {
-    journal:"BMC Public Health", year:"2026", pmid:"43212515",
-    author:"Ahmed M et al.", pubdate:"31.08.2026",
-    added:"18.12.2026", doi:"10.1186/s12889-026-28975-w",
-    pubtype:["Journal Article"], errata:[],
-    title:"Ärzte als Multiplikatoren: HPV-Impfbereitschaft in Pakistan trotz Skepsis und Mythen",
-    sum:"Qualitative Studie mit 20 Ärzten in Pakistan während des nationalen HPV-Impfprogramms (September 2025) zu Barrieren und Strategien für die Impfempfehlung.",
-    result:"Sechs Themenbereiche identifiziert: Wissenslücken (mangelndes öffentliches Bewusstsein und ärztliche Defizite); Wahrnehmung von HPV als Gesundheitsproblem (eingeschränkt durch soziale Tabus); starkes Vertrauen in globale Sicherheitsdaten, aber fehlende lokale Evidenz; Barrieren (kulturelle/religiöse Vorbehalte, Infertilitätsmythen, Systemfehler); Motivation zur Empfehlung (Krebsprävention, professionelle Ethik); Strategien gegen Skepsis (Aufklärungskampagnen, Engagement von Religionsführern, Schulung von Leistungserbringern).",
-    transfer:"Pakistan, typische Barrieren in Ländern mit kulturellen und religiösen Vorbehalten, Transfer für kultursensibler ausgestaltete Kommunikation"
+    journal:"N Engl J Med", year:"2026", pmid:"43013837",
+    author:"Long GV et al.", pubdate:"17.12.2026",
+    added:"11.11.2026", doi:"10.1056/NEJMoa2609762",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Clinical Trial, Phase III", "Multicenter Study"], errata:[],
+    title:"Individualisierte Neoantigen-Impfstofftherapie verbessert rezidivfreies Überleben bei Melanom",
+    sum:"Randomisierte Phase-III-Studie bei 1.137 Patienten mit komplett reseziertem Melanom Stadium IIB-IV, die Intismeran (personalisierter neoantigen-basierter Impfstoff) plus Pembrolizumab oder Placebo plus Pembrolizumab erhielten.",
+    result:"Rezidivfreies Überleben nach 24 Monaten: 82,2 % (Intismeran-Pembrolizumab) vs. 70,0 % (Placebo-Pembrolizumab); Hazard Ratio nach 6 Monaten 0,42 (95%-KI 0,30–0,58; p &lt; 0,001). Fernmetastasenfreies Überleben: 88,5 % vs. 80,2 % (HR 0,50; p = 0,002). Nebenwirkungen Grad ≥3 in 23,6 % vs. 20,3 %. Die Kombinationstherapie verzögert klinisch signifikant Rezidive und Metastasen.",
+    transfer:"Internationale Phase-III-Studie mit europäischen Zentren; Vergleichbar mit deutschen Kliniken."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "24.12.2026";
+const RADAR_STAND = "28.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07", "2027-01-29", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-09"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "27.12.2026";
+const ZUL_STAND = "28.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;

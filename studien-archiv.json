@@ -94,6 +94,27 @@
   "aufgenommen": "2026-12-28"
  },
  {
+  "pmid": "43013837",
+  "journal": "N Engl J Med",
+  "year": "2026",
+  "author": "Long GV et al.",
+  "pubdate": "17.12.2026",
+  "added": "11.11.2026",
+  "doi": "10.1056/NEJMoa2609762",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial, Phase III",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Internationale Phase-III-Studie mit europäischen Zentren; Vergleichbar mit deutschen Kliniken.",
+  "title": "Individualisierte Neoantigen-Impfstofftherapie verbessert rezidivfreies Überleben bei Melanom",
+  "sum": "Randomisierte Phase-III-Studie bei 1.137 Patienten mit komplett reseziertem Melanom Stadium IIB-IV, die Intismeran (personalisierter neoantigen-basierter Impfstoff) plus Pembrolizumab oder Placebo plus Pembrolizumab erhielten.",
+  "result": "Rezidivfreies Überleben nach 24 Monaten: 82,2 % (Intismeran-Pembrolizumab) vs. 70,0 % (Placebo-Pembrolizumab); Hazard Ratio nach 6 Monaten 0,42 (95%-KI 0,30–0,58; p < 0,001). Fernmetastasenfreies Überleben: 88,5 % vs. 80,2 % (HR 0,50; p = 0,002). Nebenwirkungen Grad ≥3 in 23,6 % vs. 20,3 %. Die Kombinationstherapie verzögert klinisch signifikant Rezidive und Metastasen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43241338",
   "journal": "Expert Rev Vaccines",
   "year": "2026",
