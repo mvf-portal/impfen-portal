@@ -1,5 +1,99 @@
 [
  {
+  "pmid": "43234975",
+  "journal": "Clin Rev Allergy Immunol",
+  "year": "2026",
+  "author": "Bedeley E et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1007/s12016-026-09225-8",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Review-Material, keine quantitativen Versorgungsergebnisse, Transfer auf Deutschland bedingt durch Stillquoten relevant",
+  "title": "Muttermilch-Antikörper nach Impfung: Mechanismen des Säuglingsschutzes und Versorgungsimplikationen",
+  "sum": "Narrativer Review über Ursprung, Transfer und Funktion von Antikörpern in Muttermilch nach maternaler Infektion oder Impfung sowie deren Rolle im Infektionsschutz des Neugeborenen.",
+  "result": "Maternale Infektion und Impfung reshape dynamisch das Brustmilch-Immunglobulin-Repertoire (Isotyp, Subklasse, Spezifität, Funktion). Review synthetisiert Evidenz, wie Infektion und Impfung Antikörperzusammensetzung, Pathogen-Neutralisierung und Fc-vermittelte Effektorfunktionen verändern. Lücken identifiziert: Frühgeborenengruppe, funktionales Antibody-Profiling. Besseres Verständnis des Brustmilch-Immunglobulinoms kann maternale Impfstrategien informieren und Entwicklung antikörpergestützter Interventionen zur Überbrückung der Säuglingsimmunität in den frühen Lebensmonaten unterstützen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43218456",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Abhadionmhen AO et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12889-026-29717-8",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Nigeria, typische Barrieren in subsaharischen Ländern, Multiplikatoransätze für Deutschland unterschiedlich",
+  "title": "Kinderimpfungen in Nigeria: Fünf Barrieren-Cluster und wie sie abgebaut werden können",
+  "sum": "Systematischer Review mit 21 Studien (29.321 Teilnehmer, Januar 2014 bis Juni 2024) zu Faktoren, die die Impfquoten bei unter 5-Jährigen in Nigeria beeinflussen.",
+  "result": "Fünf zentrale Barrieren-Themen: (1) Wissen und Bewusstsein: unzureichende Kenntnisse, Desinformation, Angst, Kommunikationslücken; (2) Zugang und Verfügbarkeit: geografische und Versorgungsbarrieren, konkurrierende Anforderungen an Pflegepersonen; (3) Einstellungen und Überzeugungen: Sicherheitsbedenken, Misstrauen, traditionale und religiöse Überzeugungen; (4) Gesundheitssystemfaktoren: Fachkräftemangel, Schulungsdefizite, Infrastruktur- und Ressourcenengpässe; (5) Soziodemografische Faktoren: Bildung, Einkommen, Geschlecht, Alter und Sprache. Lösungsansätze: verbesserte Gesundheitskompetenz, gestärkte Infrastruktur, kulturell kompetente Versorgung, zielgerichtete Interventionen, verbesserte Kommunikationsstrategien, mobile Technologie für Erinnerungen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43216062",
+  "journal": "Med Oncol",
+  "year": "2026",
+  "author": "Martínez-Zarco BA et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1007/s12032-026-03610-1",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Review ohne eigene empirische Daten, therapeutische Krebsimpfung außerhalb präventiver Versorgung",
+  "title": "Krebsimpfstoffe direkt in Lymphknoten: Strategie zur Verbesserung der Immunantwort",
+  "sum": "Narrativer Review über direkte Verabreichung von Krebsimpfstoffen in sekundäre lymphoide Organe (Lymphknoten, Milz) als Strategie zur Stärkung tumorspezifischer T-Zellantworten.",
+  "result": "Intranodal (IN) und intrasplenic (IS) Impfstrategien ermöglichen effiziente Antigenpräsentation und robuste T-Zell-Aktivierung. Review identifiziert präklinische und klinische Evidenz für diese Ansätze, einschließlich neuerer Variable-Epitope-Library (VEL)-basierter Impfstoffe via intrasplenischer Route. Die Zielrichtung auf sekundäre lymphoide Organe könnte antitumorale Immunantworten verbessern, aber weitere gut konzipierte klinische Studien sind notwendig, um zu bestimmen, ob diese Ansätze zu anhaltenden klinischen Vorteilen führen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43212515",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Ahmed M et al.",
+  "pubdate": "31.08.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-28975-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Pakistan, typische Barrieren in Ländern mit kulturellen und religiösen Vorbehalten, Transfer für kultursensibler ausgestaltete Kommunikation",
+  "title": "Ärzte als Multiplikatoren: HPV-Impfbereitschaft in Pakistan trotz Skepsis und Mythen",
+  "sum": "Qualitative Studie mit 20 Ärzten in Pakistan während des nationalen HPV-Impfprogramms (September 2025) zu Barrieren und Strategien für die Impfempfehlung.",
+  "result": "Sechs Themenbereiche identifiziert: Wissenslücken (mangelndes öffentliches Bewusstsein und ärztliche Defizite); Wahrnehmung von HPV als Gesundheitsproblem (eingeschränkt durch soziale Tabus); starkes Vertrauen in globale Sicherheitsdaten, aber fehlende lokale Evidenz; Barrieren (kulturelle/religiöse Vorbehalte, Infertilitätsmythen, Systemfehler); Motivation zur Empfehlung (Krebsprävention, professionelle Ethik); Strategien gegen Skepsis (Aufklärungskampagnen, Engagement von Religionsführern, Schulung von Leistungserbringern).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43212038",
+  "journal": "BMJ Glob Health",
+  "year": "2026",
+  "author": "Ibeneme CU et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1136/bmjgh-2026-024434",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Afrika, vergleichbare Herausforderungen beim Zugang zu Impfstoffen und bei Implementierung in ressourcenbegrenzten Systemen",
+  "title": "Mpox-Impfkampagne in Afrika: Hürden bei Zugang, Zulassung und Umsetzung",
+  "sum": "Dokumentation der ersten Jahrbilanz der mpox-Impfung in 16 afrikanischen Ländern von August 2024 bis Dezember 2025 mit Analyse von Barrieren und Erfolgsfaktoren bei der Impfstoffeinführung.",
+  "result": "Über 5 Millionen Dosen wurden in 16 Länder geliefert, 14 Länder initierten Impfungen, über 2 Millionen Dosen wurden verabreicht. Die Nutzung variierte erheblich zwischen Ländern. Als Barrieren identifiziert: verspätete Zulassungen, begrenzte lokale Wirksamkeitsdaten, Überwachungslücken, Lieferunsicherheit und Finanzierungslücken. Regionale Koordination und technische Partnerschaften waren Erfolgsfaktoren.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43241338",
   "journal": "Expert Rev Vaccines",
   "year": "2026",
