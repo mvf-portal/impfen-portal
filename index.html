@@ -2463,7 +2463,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2475,6 +2475,26 @@ const STUDIES = [
     sum:"Auswertung von 192,8 Millionen Impfdaten aus dem nationalen brasilianischen Impfsystem (2021–2023) mit Analyse von Disparitäten nach Alter, Geschlecht, Ethnie, Region und Gemeinde-Index.",
     result:"91,5% der Bevölkerung erhielten ≥1 Dosis, 75,8% vollständige Primärimpfung, 46,9% ≥1 Auffrischimpfung. Frauen und Weiße zeigten höhere Quoten als Männer und Schwarze. Erhebliche regionale und kommunale Unterschiede, besonders bei Auffrischimpfungen. Multivariable Analyse: niedrigere Odds für Männer, Erwachsene und Kinder; mittlerer/hoher HDI-Index assoziiert mit höherer Quote.",
     transfer:"Brasilien mit Impfregister; Methodik übertragbar, aber Ausgangslage und Disparitätsmuster andersartig als Deutschland."
+  },
+  {
+    journal:"Ann Agric Environ Med", year:"2026", pmid:"43256855",
+    author:"Nowicka PM et al.", pubdate:"17.12.2026",
+    added:"30.12.2026", doi:"10.26444/aaem/211389",
+    pubtype:["Journal Article"], errata:[],
+    title:"Masernimpflücken in Polen durch räumliche Datenanalyse sichtbar gemacht",
+    sum:"Räumliche Analyse der Masernimpfquoten in Polen 2014-2018 auf Voivodeship- und Poviat-Ebene zeigte erhebliche lokale Disparitäten, die auf Bundeslandebene verborgen blieben.",
+    result:"MCV1-Quote Bereich 89–99% auf Voivodeship-Ebene, 80–100% auf Poviat-Ebene; MCV2 84–99% bzw. 32,3–100%. Statistisch signifikante räumliche Cluster nahmen für MCV1 von 14 Poviaten (2014) auf 47 (2018) zu. Feinkörnige Daten offenbarten Lücken, die Aggregatsdaten verbargen.",
+    transfer:"Polen, vergleichbares Registersystem; Aussage zu räumlicher Ungleichheit übertragbar auf deutsche Bundesländer und Landkreise."
+  },
+  {
+    journal:"Asian Pac J Cancer Prev", year:"2026", pmid:"43254901",
+    author:"Askarova KS et al.", pubdate:"01.12.2026",
+    added:"30.12.2026", doi:"10.31557/APJCP.2026.27.12.4503",
+    pubtype:["Journal Article"], errata:[],
+    title:"HPV-Impfakzeptanz bei Frauen in Usbekistan: Wissen und Barrieren",
+    sum:"Umfrage zu HPV-Impfbewusstsein, Wissen und Bereitschaft unter 556 Frauen in Usbekistan mittels Web-Fragebogen in russischer und usbekischer Sprache.",
+    result:"66,4% kannten den HPV-Impfstoff, 46,4% besaßen gutes Wissen, 69,6% hatten positive Einstellung, 70,9% hielten Impfstoff für sicher. Höhere Bildung und urbaner Wohnort assoziiert mit besserem Wissen. Angst vor Nebenwirkungen war Hauptbarriere. Internet dominante Informationsquelle.",
+    transfer:"Usbekistan; Barrieren und Vertrauensfaktoren teilweise generalisierbar, aber Datengrundlage digital vernetzt und bildungsnah."
   },
   {
     journal:"Expert Rev Vaccines", year:"2026", pmid:"43254871",
@@ -2497,39 +2517,29 @@ const STUDIES = [
     transfer:"Europäische Multiprofessional-Expertise; übertragbar auf deutsches Transplantationssystem mit Vergleichbarkeit bei Immunosuppressionsmanagement."
   },
   {
-    journal:"Asian Pac J Cancer Prev", year:"2026", pmid:"43254901",
-    author:"Askarova KS et al.", pubdate:"01.12.2026",
-    added:"30.12.2026", doi:"10.31557/APJCP.2026.27.12.4503",
-    pubtype:["Journal Article"], errata:[],
-    title:"HPV-Impfakzeptanz bei Frauen in Usbekistan: Wissen und Barrieren",
-    sum:"Umfrage zu HPV-Impfbewusstsein, Wissen und Bereitschaft unter 556 Frauen in Usbekistan mittels Web-Fragebogen in russischer und usbekischer Sprache.",
-    result:"66,4% kannten den HPV-Impfstoff, 46,4% besaßen gutes Wissen, 69,6% hatten positive Einstellung, 70,9% hielten Impfstoff für sicher. Höhere Bildung und urbaner Wohnort assoziiert mit besserem Wissen. Angst vor Nebenwirkungen war Hauptbarriere. Internet dominante Informationsquelle.",
-    transfer:"Usbekistan; Barrieren und Vertrauensfaktoren teilweise generalisierbar, aber Datengrundlage digital vernetzt und bildungsnah."
-  },
-  {
-    journal:"Ann Agric Environ Med", year:"2026", pmid:"43256855",
-    author:"Nowicka PM et al.", pubdate:"17.12.2026",
-    added:"30.12.2026", doi:"10.26444/aaem/211389",
-    pubtype:["Journal Article"], errata:[],
-    title:"Masernimpflücken in Polen durch räumliche Datenanalyse sichtbar gemacht",
-    sum:"Räumliche Analyse der Masernimpfquoten in Polen 2014-2018 auf Voivodeship- und Poviat-Ebene zeigte erhebliche lokale Disparitäten, die auf Bundeslandebene verborgen blieben.",
-    result:"MCV1-Quote Bereich 89–99% auf Voivodeship-Ebene, 80–100% auf Poviat-Ebene; MCV2 84–99% bzw. 32,3–100%. Statistisch signifikante räumliche Cluster nahmen für MCV1 von 14 Poviaten (2014) auf 47 (2018) zu. Feinkörnige Daten offenbarten Lücken, die Aggregatsdaten verbargen.",
-    transfer:"Polen, vergleichbares Registersystem; Aussage zu räumlicher Ungleichheit übertragbar auf deutsche Bundesländer und Landkreise."
+    journal:"Ann Agric Environ Med", year:"2026", pmid:"43256842",
+    author:"Nowicka PM", pubdate:"17.12.2026",
+    added:"30.12.2026", doi:"10.26444/aaem/211083",
+    pubtype:["Scoping Review", "Journal Article", "Review"], errata:[],
+    title:"Sozioökonomische Faktoren der Impfquoten bei Kindern in Industrieländern",
+    sum:"Scoping Review von 39 Studien (2016–2025) zur Rolle von Bildung, Einkommen, ethnischer Herkunft, Versicherungsstatus und Wohnort als Determinanten der Kinderimpfquoten in Hocheinkommensländern.",
+    result:"Höhere Bildung und Einkommen waren generell mit besserer Abdeckung assoziiert, aber auch gebildete und wohlhabendere Gruppen zeigten teilweise Impfskepsis. Niedrigere Quote bei größeren Familien, Minderheiten, Alleinerziehenden, Versicherungslücken und ländlichem Wohnort. Die Review zeigt, dass Impfquoten strukturelle Unterschiede in Wirtschaftssicherheit, Gesundheitsinfrastruktur, Kulturkontext und Vertrauen in Institutionen widerspiegeln.",
+    transfer:"Industrieländer, vergleichbare Versorgungssysteme; Deutschland gehört zur Gruppe mit möglichen Ungleichheitsmustern."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "28.12.2026";
+const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#impfen";
 const RADAR_EIGENES = 6;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "30.12.2026";
+const ZUL_STAND = "31.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;
