@@ -1,5 +1,98 @@
 [
  {
+  "pmid": "43256879",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Julian GS et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.7189/jogh.16.04416",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Brasilien mit Impfregister; Methodik übertragbar, aber Ausgangslage und Disparitätsmuster andersartig als Deutschland.",
+  "title": "COVID-19-Impfquoten in Brasilien: Ungleichheit nach Geschlecht, Ethnizität und Region",
+  "sum": "Auswertung von 192,8 Millionen Impfdaten aus dem nationalen brasilianischen Impfsystem (2021–2023) mit Analyse von Disparitäten nach Alter, Geschlecht, Ethnie, Region und Gemeinde-Index.",
+  "result": "91,5% der Bevölkerung erhielten ≥1 Dosis, 75,8% vollständige Primärimpfung, 46,9% ≥1 Auffrischimpfung. Frauen und Weiße zeigten höhere Quoten als Männer und Schwarze. Erhebliche regionale und kommunale Unterschiede, besonders bei Auffrischimpfungen. Multivariable Analyse: niedrigere Odds für Männer, Erwachsene und Kinder; mittlerer/hoher HDI-Index assoziiert mit höherer Quote.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256855",
+  "journal": "Ann Agric Environ Med",
+  "year": "2026",
+  "author": "Nowicka PM et al.",
+  "pubdate": "17.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.26444/aaem/211389",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, vergleichbares Registersystem; Aussage zu räumlicher Ungleichheit übertragbar auf deutsche Bundesländer und Landkreise.",
+  "title": "Masernimpflücken in Polen durch räumliche Datenanalyse sichtbar gemacht",
+  "sum": "Räumliche Analyse der Masernimpfquoten in Polen 2014-2018 auf Voivodeship- und Poviat-Ebene zeigte erhebliche lokale Disparitäten, die auf Bundeslandebene verborgen blieben.",
+  "result": "MCV1-Quote Bereich 89–99% auf Voivodeship-Ebene, 80–100% auf Poviat-Ebene; MCV2 84–99% bzw. 32,3–100%. Statistisch signifikante räumliche Cluster nahmen für MCV1 von 14 Poviaten (2014) auf 47 (2018) zu. Feinkörnige Daten offenbarten Lücken, die Aggregatsdaten verbargen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254901",
+  "journal": "Asian Pac J Cancer Prev",
+  "year": "2026",
+  "author": "Askarova KS et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.31557/APJCP.2026.27.12.4503",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Usbekistan; Barrieren und Vertrauensfaktoren teilweise generalisierbar, aber Datengrundlage digital vernetzt und bildungsnah.",
+  "title": "HPV-Impfakzeptanz bei Frauen in Usbekistan: Wissen und Barrieren",
+  "sum": "Umfrage zu HPV-Impfbewusstsein, Wissen und Bereitschaft unter 556 Frauen in Usbekistan mittels Web-Fragebogen in russischer und usbekischer Sprache.",
+  "result": "66,4% kannten den HPV-Impfstoff, 46,4% besaßen gutes Wissen, 69,6% hatten positive Einstellung, 70,9% hielten Impfstoff für sicher. Höhere Bildung und urbaner Wohnort assoziiert mit besserem Wissen. Angst vor Nebenwirkungen war Hauptbarriere. Internet dominante Informationsquelle.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254871",
+  "journal": "Expert Rev Vaccines",
+  "year": "2026",
+  "author": "Dos Santos LFT et al.",
+  "pubdate": "29.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1080/14760584.2026.2783905",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien mit Schulsurveysystem; Rolle von Bildung und digitaler Erreichbarkeit teilweise auf Deutschland übertragbar.",
+  "title": "HPV-Impfquoten bei brasilianischen Jugendlichen: Sexualunterricht und Mütterausbildung als Hebel",
+  "sum": "Vergleichende Auswertung von zwei nationalen Schulbefragungen (PeNSE 2019 und 2024) mit insgesamt 242.949 Schülerdatensätzen zu HPV-Impfaktion und zugeordneten Merkmalen.",
+  "result": "Sexualunterricht assoziiert mit höherer Impfquote. Schulabschluss der Mutter assoziiert mit besseren Odds. Zugang zu Information via Mobiltelefon positiv für beide Geschlechter in beiden Jahren. Unterschiede zwischen 2019 und 2024 in Impfquoten und Barrierenprofilen dokumentiert.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43249628",
+  "journal": "Transpl Int",
+  "year": "2026",
+  "author": "Epaulard O et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/ti.2026.17959",
+  "pubtype": [
+   "Journal Article",
+   "Practice Guideline",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multiprofessional-Expertise; übertragbar auf deutsches Transplantationssystem mit Vergleichbarkeit bei Immunosuppressionsmanagement.",
+  "title": "Impfempfehlungen für Organtransplantatempfänger: 43 Handlungsempfehlungen",
+  "sum": "ESCMID-Leitlinie mit systematischer Literaturübersicht und Experteneinigung zu Immunogenität, Effektivität und Sicherheit von 24 Impfstoffen bei erwachsenen Organtransplantatempfängern.",
+  "result": "Immunantwort gegenüber Impfstoffen reduziert, aber Antikörperanstieg und Seroprotection bei erheblichem Anteil erreichbar. Effektivität gesteigert durch wiederholte Dosen (COVID-19, Hepatitis B), adjuvantierte Impfstoffe (Hepatitis B, Influenza, RSV) und Impfung nach 6–12 Monaten post-Transplantation. 43 Empfehlungen für Einzelimpfstoffe mit angepassten Schemata. Ernsthafte transplantatabgestoßungs-assoziierte Ereignisse nicht vermehrt berichtet, aber Monitoring nicht standardisiert.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43227577",
   "journal": "Vaccine",
   "year": "2027",
