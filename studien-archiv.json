@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43257820",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Kangbai DM et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0342632",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Sierra Leone, ähnliche Zugangshürden wie in Ländern mit schwacher Registrierung; Befunde zu informellen Gruppen relevant.",
+  "title": "Ebola-Impfung in Sierra Leone: Reichweite und Quoten bei beruflich exponierten Gruppen",
+  "sum": "Implementierungsstudie zur landesweiten Ebolavirus-Impfkampagne in Sierra Leone 2024, die beruflich exponierte Gruppen mit einer rVSV-ZEBOV-Dosis schützen sollte.",
+  "result": "17.454 Personen geimpft, 84,6% des Zielwerts von 20.621. Große Unterschiede zwischen Gruppen: Sicherheitskräfte 80,8%, Gesundheitspersonal 77,9%, informelle Berufe (Motorrad-Taxifahrer 58,8%, traditionelle Heiler 41,0%). Vier Nebenereignisse (0,02%). Unter-Enumeration bei einigen Gruppen deutet auf Zugangsbarrieren hin.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43256830",
+  "journal": "J Korean Med Sci",
+  "year": "2026",
+  "author": "Choi YJ et al.",
+  "pubdate": "28.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3346/jkms.2026.41.e329",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, vergleichbare Labornetzwerk-Surveillance; Befund zu Impfeffektivitätsverlust bei Driftung ist weltweit übertragbar.",
+  "title": "Influenza-Impfeffektivität gegen driftete H3N2-Viren in Südkorea 2025–2026",
+  "sum": "Multicenter-Studie zur Wirksamkeit des Influenza-Impfstoffs unter Alltagsbedingungen während einer durch antigenisch veränderte A(H3N2)-Viren dominierten Saison in Südkorea.",
+  "result": "Die adjusted Impfeffektivität betrug −15,7% (95%-KI −42,5 bis 6,1) gegen A(H3N2) und 40,5% (95%-KI −27,5 bis 72,3) gegen Influenza B. Kein statistisch signifikanter Schutz vor schweren Erkrankungen. Der Befund zeigt deutlich reduzierte Wirksamkeit bei antigener Abweichung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43255713",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lam MKH et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2013598",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vietnam, Gesundheitssystem mit schwachen Empfehlungsstrukturen; Befund zu Arzt-Empfehlung als Schlüsselfaktor.",
+  "title": "Influenza-Impfquote bei Hochrisiko-Patienten in Vietnam: Bereitschaft und Arzt-Empfehlung",
+  "sum": "Querschnittsstudie zur Impfbereitschaft gegen Influenza bei Patienten mit chronischem Koronarsyndrom in Ho-Chi-Minh-Stadt, die Gesundheitsüberzeugungen und Arzt-Empfehlung untersucht.",
+  "result": "Impfquote 19,2% (112/583, 95%-KI 16,1–22,6%). Frühere Impfung (aOR 16,61), wahrgenommener Nutzen (aOR 1,87 pro Punkt) und Abwesenheit von Barrieren (OR 0,44) erhöhten die Quote. 70,7% berichteten, dass kein Arzt die Impfung empfohlen hatte; 71,2% zeigten Bereitschaft bei Kardiologen-Empfehlung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43254903",
+  "journal": "Asian Pac J Cancer Prev",
+  "year": "2026",
+  "author": "Ma Z et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.31557/APJCP.2026.27.12.4521",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Jilin-Provinz China, ähnliche Schulstruktur; zeigt Lehrer als Impf-Multiplikatoren mit Akzeptanzproblemen.",
+  "title": "HPV-Impfskepsis bei Lehrern in China: Bedenken zu Sicherheit und Kosten",
+  "sum": "Querschnittsstudie an 347 Schülern und 224 Lehrern aus sechs Schulen in Jilin (China) zu HPV-Bewusstsein und Impfbereitschaft.",
+  "result": "HPV-Bewusstsein: 78,6% der Lehrer, 45,5% der Schüler. Von HPV-bewussten Lehrern waren 85,7% der Impfung bewusst. Aber 8,3% der Lehrer (verstärkt in öffentlichen Schulen) lehnten die Impfempfehlung ab wegen Sicherheits-, Wirk- und Kostenbedenken. Nur 11,2% erkannten ideales Impfalter <15 Jahre. Schüler-Bereitschaft beeinflusst durch Geschlecht, Wohnort, Ethnizität.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43254902",
+  "journal": "Asian Pac J Cancer Prev",
+  "year": "2026",
+  "author": "Kaul P et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.31557/APJCP.2026.27.12.4513",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordindien, ähnliche sozioökonomische Hürden wie in vergleichbaren Ländern; zeigt Unzulänglichkeit reiner Aufklärung.",
+  "title": "HPV-Impfbewusstsein führt nicht zu höherer Impfquote bei Schülern und Studierenden in Indien",
+  "sum": "Querschnittsstudie an 3.877 Schülern und Studierenden in Dehradun (Indien) nach strukturierter Aufklärung zu HPV-Impfung, um Wissen, Bewusstsein und tatsächliche Impfquote zu vergleichen.",
+  "result": "HPV-Bewusstsein: 61,6–82,8% je nach Gruppe. Trotz höherem Wissen war die Impfquote niedrig (11,9–15,6%, p=0,266). Impf-Bewusstsein (aOR 5,18) und Wirksamkeitsglaube (aOR 2,15) waren stärkste Prädiktoren. Hauptbarriere: Mangelndes Impf-Bewusstsein (40,8–45,6%); Kosten variierten stark (7,0–25,7%, p<0,001).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43253227",
+  "journal": "Hum Vaccin Immunother",
+  "year": "2026",
+  "author": "Salamah AS et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1080/21645515.2026.2773806",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Impfkalender-Entscheidung: Neubewertung erforderlich; Befund zur Serotyp-Abdeckung ist weltweit relevant.",
+  "title": "20-valentePneumokokken-Impfung: Breiteres Spektrum mit teilweise niedrigeren Antikörper-Titern gegen gemeinsame Serotypen",
+  "sum": "Systematische Übersicht und Metaanalyse von 3 Phase-3-Studien (3.641 Säuglinge) zur Immunogenität und Sicherheit von PCV20 vs. PCV13 bei Neugeborenen und Kleinkindern.",
+  "result": "Nach Grundimmunisierung: IgG-Geometrische-Mittel-Ratios (GMRs) PCV20/PCV13 0,54–0,82, Nicht-Unterlegenheit für 12 von 13 gemeinsamen Serotypen erfüllt. Nach Auffrischung: GMRs 0,60–0,83, Nicht-Unterlegenheit für 11 Serotypen. PCV20 zeigte deutlich höhere Antwort auf die 7 zusätzlichen Serotypen. Nebenwirkungen ähnlich. PCV20 bietet breiteres Spektrum, aber teilweise niedrigere Antwort auf bekannte Serotypen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43256879",
   "journal": "J Glob Health",
   "year": "2026",
